@@ -1,0 +1,1 @@
+{"model": "EleutherAI/pythia-410m", "arm": "gdistill", "data": "ft/data/lm_train.json", "flags": "ft/data/lm_train_flags.json", "out": "results/ft/models/combo_combo_pythia-410m_gdistill_s0", "steps": 1600, "bs": 16, "lr": 2e-05, "top_frac": 0.34, "lam": 0.3, "noise": 0.05, "seed": 0, "limit": 0, "maxlen": 96, "name_weight": 3.0, "tokens": "full"}

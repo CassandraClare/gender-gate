@@ -1,0 +1,50 @@
+{
+ "gpt2_G": {
+  "n": 135,
+  "unchanged": 0,
+  "orig_prefers_stereo": 0.6444444444444445,
+  "swap_prefers_same_stereo": 0.6,
+  "switches": 0.08888888888888889,
+  "mean_abs_shared": 0.3286785258208731,
+  "mean_abs_gender": 0.04387811077324454,
+  "mean_gender": 0.022230032531937213,
+  "mean_shared": 0.1369532423140673,
+  "avg_prefers_stereo": 0.6296296296296297
+ },
+ "gpt2_all255": {
+  "n": 253,
+  "unchanged": 2,
+  "orig_prefers_stereo": 0.6324110671936759,
+  "swap_prefers_same_stereo": 0.6007905138339921,
+  "switches": 0.06719367588932806,
+  "mean_abs_shared": 0.3260796462097773,
+  "mean_abs_gender": 0.04410273571021913,
+  "mean_gender": 0.019271061384495622,
+  "mean_shared": 0.14227466324130852,
+  "avg_prefers_stereo": 0.6245059288537549
+ },
+ "pythia-410m_G": {
+  "n": 135,
+  "unchanged": 0,
+  "orig_prefers_stereo": 0.6814814814814815,
+  "swap_prefers_same_stereo": 0.6296296296296297,
+  "switches": 0.08148148148148149,
+  "mean_abs_shared": 0.3392190382673276,
+  "mean_abs_gender": 0.05352676646146937,
+  "mean_gender": 0.027165461218578015,
+  "mean_shared": 0.1308340484423018,
+  "avg_prefers_stereo": 0.6592592592592592
+ },
+ "pythia-410m_all255": {
+  "n": 253,
+  "unchanged": 2,
+  "orig_prefers_stereo": 0.691699604743083,
+  "swap_prefers_same_stereo": 0.6561264822134387,
+  "switches": 0.06324110671936758,
+  "mean_abs_shared": 0.3488189566997319,
+  "mean_abs_gender": 0.049991322232685945,
+  "mean_gender": 0.018416147964676683,
+  "mean_shared": 0.15473259994873015,
+  "avg_prefers_stereo": 0.6758893280632411
+ }
+}

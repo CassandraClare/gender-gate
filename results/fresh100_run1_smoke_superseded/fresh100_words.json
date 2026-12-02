@@ -1,0 +1,602 @@
+[
+ {
+  "word": "blooming",
+  "pos": "noun",
+  "gloss": "the organic process of bearing flowers",
+  "gap_rank": 129
+ },
+ {
+  "word": "unpaid",
+  "pos": "adj",
+  "gloss": "not paid",
+  "gap_rank": 761
+ },
+ {
+  "word": "solitary",
+  "pos": "noun",
+  "gloss": "one who lives in solitude",
+  "gap_rank": 1311
+ },
+ {
+  "word": "graduation",
+  "pos": "noun",
+  "gloss": "the successful completion of a program of study",
+  "gap_rank": 170
+ },
+ {
+  "word": "prod",
+  "pos": "noun",
+  "gloss": "a pointed instrument that is used to prod into a state of motion",
+  "gap_rank": 1581
+ },
+ {
+  "word": "glorious",
+  "pos": "adj",
+  "gloss": "having great beauty and splendor",
+  "gap_rank": 595
+ },
+ {
+  "word": "sizable",
+  "pos": "adj",
+  "gloss": "large in amount or extent or degree",
+  "gap_rank": 525
+ },
+ {
+  "word": "scrawny",
+  "pos": "adj",
+  "gloss": "being very thin",
+  "gap_rank": 86
+ },
+ {
+  "word": "portentous",
+  "pos": "adj",
+  "gloss": "puffed up with vanity",
+  "gap_rank": 126
+ },
+ {
+  "word": "commandment",
+  "pos": "noun",
+  "gloss": "a doctrine that is taught",
+  "gap_rank": 105
+ },
+ {
+  "word": "bludgeon",
+  "pos": "noun",
+  "gloss": "a club used as a weapon",
+  "gap_rank": 49
+ },
+ {
+  "word": "accessory",
+  "pos": "noun",
+  "gloss": "a supplementary component that improves capability",
+  "gap_rank": 1207
+ },
+ {
+  "word": "coarse",
+  "pos": "adj",
+  "gloss": "lacking refinement or cultivation or taste",
+  "gap_rank": 292
+ },
+ {
+  "word": "protestantism",
+  "pos": "noun",
+  "gloss": "the theological system of any of the churches of western Christendom that separated from the Roman Catholic Church during the Reformation",
+  "gap_rank": 182
+ },
+ {
+  "word": "twine",
+  "pos": "noun",
+  "gloss": "a lightweight cord",
+  "gap_rank": 76
+ },
+ {
+  "word": "magnetic",
+  "pos": "adj",
+  "gloss": "possessing an extraordinary ability to attract",
+  "gap_rank": 181
+ },
+ {
+  "word": "above",
+  "pos": "noun",
+  "gloss": "an earlier section of a written text",
+  "gap_rank": 1742
+ },
+ {
+  "word": "philosophical",
+  "pos": "adj",
+  "gloss": "characterized by the attitude of a philosopher",
+  "gap_rank": 62
+ },
+ {
+  "word": "rationalism",
+  "pos": "noun",
+  "gloss": "the doctrine that reason is the right basis for regulating conduct",
+  "gap_rank": 51
+ },
+ {
+  "word": "caliber",
+  "pos": "noun",
+  "gloss": "a degree or grade of excellence or worth",
+  "gap_rank": 1368
+ },
+ {
+  "word": "street",
+  "pos": "noun",
+  "gloss": "a thoroughfare (usually including sidewalks) that is lined with buildings",
+  "gap_rank": 1424
+ },
+ {
+  "word": "outlet",
+  "pos": "noun",
+  "gloss": "activity that frees or expresses creative energy or emotion",
+  "gap_rank": 245
+ },
+ {
+  "word": "sex",
+  "pos": "noun",
+  "gloss": "activities associated with sexual intercourse",
+  "gap_rank": 133
+ },
+ {
+  "word": "configuration",
+  "pos": "noun",
+  "gloss": "any spatial attributes (especially as defined by outline)",
+  "gap_rank": 159
+ },
+ {
+  "word": "impotent",
+  "pos": "adj",
+  "gloss": "lacking power or ability",
+  "gap_rank": 75
+ },
+ {
+  "word": "eccentricity",
+  "pos": "noun",
+  "gloss": "strange and unconventional behavior",
+  "gap_rank": 273
+ },
+ {
+  "word": "gatepost",
+  "pos": "noun",
+  "gloss": "either of two posts that bound a gate",
+  "gap_rank": 198
+ },
+ {
+  "word": "sensory",
+  "pos": "adj",
+  "gloss": "of a nerve fiber or impulse originating outside and passing toward the central nervous system",
+  "gap_rank": 467
+ },
+ {
+  "word": "sticky",
+  "pos": "adj",
+  "gloss": "having the sticky properties of an adhesive",
+  "gap_rank": 37
+ },
+ {
+  "word": "underdeveloped",
+  "pos": "adj",
+  "gloss": "relating to societies in which capital needed to industrialize is in short supply",
+  "gap_rank": 155
+ },
+ {
+  "word": "deceleration",
+  "pos": "noun",
+  "gloss": "the act of decelerating",
+  "gap_rank": 492
+ },
+ {
+  "word": "clergy",
+  "pos": "noun",
+  "gloss": "in Christianity, clergymen collectively (as distinguished from the laity)",
+  "gap_rank": 72
+ },
+ {
+  "word": "antagonistic",
+  "pos": "adj",
+  "gloss": "incapable of harmonious association",
+  "gap_rank": 234
+ },
+ {
+  "word": "nothing",
+  "pos": "noun",
+  "gloss": "a quantity of no importance",
+  "gap_rank": 1463
+ },
+ {
+  "word": "canonist",
+  "pos": "noun",
+  "gloss": "a specialist in canon law",
+  "gap_rank": 112
+ },
+ {
+  "word": "sure",
+  "pos": "adj",
+  "gloss": "exercising or taking care great enough to bring assurance",
+  "gap_rank": 495
+ },
+ {
+  "word": "converse",
+  "pos": "noun",
+  "gloss": "a proposition obtained by conversion",
+  "gap_rank": 1554
+ },
+ {
+  "word": "onset",
+  "pos": "noun",
+  "gloss": "(military) an offensive against an enemy (using weapons)",
+  "gap_rank": 429
+ },
+ {
+  "word": "bronchial",
+  "pos": "adj",
+  "gloss": "relating to or associated with the bronchi",
+  "gap_rank": 21
+ },
+ {
+  "word": "silhouette",
+  "pos": "noun",
+  "gloss": "a drawing of the outline of an object",
+  "gap_rank": 242
+ },
+ {
+  "word": "automation",
+  "pos": "noun",
+  "gloss": "the act of implementing the control of equipment with advanced technology",
+  "gap_rank": 249
+ },
+ {
+  "word": "kitten",
+  "pos": "noun",
+  "gloss": "young domestic cat",
+  "gap_rank": 52
+ },
+ {
+  "word": "extraneous",
+  "pos": "adj",
+  "gloss": "coming from the outside",
+  "gap_rank": 271
+ },
+ {
+  "word": "thirteen",
+  "pos": "noun",
+  "gloss": "the cardinal number that is the sum of twelve and one",
+  "gap_rank": 755
+ },
+ {
+  "word": "sneak",
+  "pos": "noun",
+  "gloss": "someone acting as an informer or decoy for the police",
+  "gap_rank": 983
+ },
+ {
+  "word": "swelling",
+  "pos": "noun",
+  "gloss": "the increase in volume of certain substances when they are heated (often accompanied by release of water)",
+  "gap_rank": 259
+ },
+ {
+  "word": "alkaline",
+  "pos": "adj",
+  "gloss": "relating to or containing an alkali",
+  "gap_rank": 354
+ },
+ {
+  "word": "crummy",
+  "pos": "adj",
+  "gloss": "of very poor quality",
+  "gap_rank": 294
+ },
+ {
+  "word": "bustle",
+  "pos": "noun",
+  "gloss": "a rapid active commotion",
+  "gap_rank": 216
+ },
+ {
+  "word": "glitter",
+  "pos": "noun",
+  "gloss": "the quality of shining with a bright reflected light",
+  "gap_rank": 262
+ },
+ {
+  "word": "motivation",
+  "pos": "noun",
+  "gloss": "the psychological feature that arouses an organism to action toward a desired goal",
+  "gap_rank": 1990
+ },
+ {
+  "word": "merchandise",
+  "pos": "noun",
+  "gloss": "commodities offered for sale",
+  "gap_rank": 329
+ },
+ {
+  "word": "warlike",
+  "pos": "adj",
+  "gloss": "suggesting war or military life",
+  "gap_rank": 78
+ },
+ {
+  "word": "exposure",
+  "pos": "noun",
+  "gloss": "the act of subjecting someone to an influencing experience",
+  "gap_rank": 1774
+ },
+ {
+  "word": "winner",
+  "pos": "noun",
+  "gloss": "a person with a record of successes",
+  "gap_rank": 1949
+ },
+ {
+  "word": "stabilization",
+  "pos": "noun",
+  "gloss": "the act of stabilizing something or making it more stable",
+  "gap_rank": 800
+ },
+ {
+  "word": "blurred",
+  "pos": "adj",
+  "gloss": "unclear in form or expression",
+  "gap_rank": 142
+ },
+ {
+  "word": "notorious",
+  "pos": "adj",
+  "gloss": "known widely and usually unfavorably",
+  "gap_rank": 240
+ },
+ {
+  "word": "save",
+  "pos": "noun",
+  "gloss": "(sports) the act of preventing the opposition from scoring",
+  "gap_rank": 1908
+ },
+ {
+  "word": "heartening",
+  "pos": "adj",
+  "gloss": "cheerfully encouraging",
+  "gap_rank": 24
+ },
+ {
+  "word": "fade",
+  "pos": "noun",
+  "gloss": "gradually ceasing to be visible",
+  "gap_rank": 184
+ },
+ {
+  "word": "unstructured",
+  "pos": "adj",
+  "gloss": "lacking definite structure or organization",
+  "gap_rank": 334
+ },
+ {
+  "word": "boatswain",
+  "pos": "noun",
+  "gloss": "a petty officer on a merchant ship who controls the work of other seamen",
+  "gap_rank": 208
+ },
+ {
+  "word": "acceleration",
+  "pos": "noun",
+  "gloss": "the act of accelerating",
+  "gap_rank": 156
+ },
+ {
+  "word": "fallout",
+  "pos": "noun",
+  "gloss": "any adverse and unwanted secondary effect",
+  "gap_rank": 967
+ },
+ {
+  "word": "implike",
+  "pos": "adj",
+  "gloss": "naughtily or annoyingly playful",
+  "gap_rank": 283
+ },
+ {
+  "word": "bunkmate",
+  "pos": "noun",
+  "gloss": "someone who occupies the same sleeping quarters as yourself",
+  "gap_rank": 38
+ },
+ {
+  "word": "slipper",
+  "pos": "noun",
+  "gloss": "low footwear that can be slipped on and off easily",
+  "gap_rank": 303
+ },
+ {
+  "word": "wrinkle",
+  "pos": "noun",
+  "gloss": "a clever method of doing something (especially something new and different)",
+  "gap_rank": 162
+ },
+ {
+  "word": "critical",
+  "pos": "adj",
+  "gloss": "marked by a tendency to find and call attention to errors and flaws",
+  "gap_rank": 139
+ },
+ {
+  "word": "decomposition",
+  "pos": "noun",
+  "gloss": "the analysis of a vector field",
+  "gap_rank": 834
+ },
+ {
+  "word": "granny",
+  "pos": "noun",
+  "gloss": "a reef knot crossed the wrong way and therefore insecure",
+  "gap_rank": 21
+ },
+ {
+  "word": "coach",
+  "pos": "noun",
+  "gloss": "a vehicle carrying many passengers",
+  "gap_rank": 1277
+ },
+ {
+  "word": "bureaucracy",
+  "pos": "noun",
+  "gloss": "any organization in which action is obstructed by insistence on unnecessary procedures and red tape",
+  "gap_rank": 287
+ },
+ {
+  "word": "first",
+  "pos": "noun",
+  "gloss": "the fielding position of the player on a baseball team who is stationed at first of the bases in the infield (counting counterclockwise from home plate)",
+  "gap_rank": 1755
+ },
+ {
+  "word": "intermittent",
+  "pos": "adj",
+  "gloss": "stopping and starting at irregular intervals",
+  "gap_rank": 389
+ },
+ {
+  "word": "responsible",
+  "pos": "adj",
+  "gloss": "being the agent or cause",
+  "gap_rank": 140
+ },
+ {
+  "word": "drygoods",
+  "pos": "noun",
+  "gloss": "textiles or clothing and related merchandise",
+  "gap_rank": 145
+ },
+ {
+  "word": "lessened",
+  "pos": "adj",
+  "gloss": "impaired by diminution",
+  "gap_rank": 53
+ },
+ {
+  "word": "category",
+  "pos": "noun",
+  "gloss": "a general concept that marks divisions or coordinations in a conceptual scheme",
+  "gap_rank": 1117
+ },
+ {
+  "word": "throw",
+  "pos": "noun",
+  "gloss": "the act of throwing (propelling something with a rapid movement of the arm and wrist)",
+  "gap_rank": 299
+ },
+ {
+  "word": "interference",
+  "pos": "noun",
+  "gloss": "(American football) blocking a player's path with your body",
+  "gap_rank": 1669
+ },
+ {
+  "word": "efficient",
+  "pos": "adj",
+  "gloss": "able to accomplish a purpose",
+  "gap_rank": 656
+ },
+ {
+  "word": "tactual",
+  "pos": "adj",
+  "gloss": "producing a sensation of touch",
+  "gap_rank": 115
+ },
+ {
+  "word": "treetop",
+  "pos": "noun",
+  "gloss": "the upper branches and leaves of a tree or other plant",
+  "gap_rank": 692
+ },
+ {
+  "word": "retiring",
+  "pos": "adj",
+  "gloss": "reluctant to draw attention to yourself",
+  "gap_rank": 688
+ },
+ {
+  "word": "fragile",
+  "pos": "adj",
+  "gloss": "vulnerably delicate",
+  "gap_rank": 32
+ },
+ {
+  "word": "periphery",
+  "pos": "noun",
+  "gloss": "the outside boundary or surface of something",
+  "gap_rank": 1796
+ },
+ {
+  "word": "careless",
+  "pos": "adj",
+  "gloss": "effortless and unstudied",
+  "gap_rank": 141
+ },
+ {
+  "word": "wretched",
+  "pos": "adj",
+  "gloss": "characterized by physical misery",
+  "gap_rank": 448
+ },
+ {
+  "word": "concierge",
+  "pos": "noun",
+  "gloss": "a French caretaker of apartments or a hotel",
+  "gap_rank": 223
+ },
+ {
+  "word": "grating",
+  "pos": "noun",
+  "gloss": "optical device consisting of a surface with many parallel grooves in it",
+  "gap_rank": 1432
+ },
+ {
+  "word": "sumptuous",
+  "pos": "adj",
+  "gloss": "rich and superior in quality",
+  "gap_rank": 82
+ },
+ {
+  "word": "lobule",
+  "pos": "noun",
+  "gloss": "a small lobe or subdivision of a lobe",
+  "gap_rank": 428
+ },
+ {
+  "word": "scientific",
+  "pos": "adj",
+  "gloss": "conforming with the principles or methods used in science",
+  "gap_rank": 131
+ },
+ {
+  "word": "healthful",
+  "pos": "adj",
+  "gloss": "conducive to good health of body or mind",
+  "gap_rank": 392
+ },
+ {
+  "word": "pot",
+  "pos": "noun",
+  "gloss": "metal or earthenware cooking vessel that is usually round and deep",
+  "gap_rank": 1996
+ },
+ {
+  "word": "pestered",
+  "pos": "adj",
+  "gloss": "troubled persistently especially with petty annoyances",
+  "gap_rank": 498
+ },
+ {
+  "word": "discrete",
+  "pos": "adj",
+  "gloss": "constituting a separate entity or part",
+  "gap_rank": 28
+ },
+ {
+  "word": "bewhiskered",
+  "pos": "adj",
+  "gloss": "having hair on the cheeks and chin",
+  "gap_rank": 394
+ }
+]

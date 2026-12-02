@@ -1,0 +1,716 @@
+{
+ "model": "allenai/OLMo-2-0425-1B",
+ "word_layers": [
+  2,
+  5,
+  8
+ ],
+ "train": {
+  "old_yes": 1134,
+  "old_no": 1121,
+  "new_yes": 1302,
+  "new_no": 1671
+ },
+ "pred": {
+  "blooming": {
+   "gap": 0.9122679233551025,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.031358812004327774,
+   "probe_new": 0.05478375032544136
+  },
+  "unpaid": {
+   "gap": 0.05478382110595703,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.005842397455126047,
+   "probe_new": 0.0050176396034657955
+  },
+  "solitary": {
+   "gap": 0.33539676666259766,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.09318703413009644,
+   "probe_new": 0.2601877450942993
+  },
+  "graduation": {
+   "gap": 0.8516092300415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.4522495803248603e-05,
+   "probe_new": 4.061800427734852e-05
+  },
+  "prod": {
+   "gap": 0.27012983957926434,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.010974534787237644,
+   "probe_new": 0.00718718720600009
+  },
+  "glorious": {
+   "gap": 0.2771145502726237,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 9.828827023738995e-05,
+   "probe_new": 6.463897443609312e-05
+  },
+  "sizable": {
+   "gap": 0.3171542485555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.37421515583992004,
+   "probe_new": 0.24625848233699799
+  },
+  "scrawny": {
+   "gap": 0.7371724446614584,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.9091188907623291,
+   "probe_new": 0.8321897983551025
+  },
+  "portentous": {
+   "gap": 0.652834997822841,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.637336790561676,
+   "probe_new": 0.7590745091438293
+  },
+  "commandment": {
+   "gap": 0.9666030406951904,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.03791096433997154,
+   "probe_new": 0.03391698747873306
+  },
+  "bludgeon": {
+   "gap": 1.1393659512201946,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.877839982509613,
+   "probe_new": 0.1325281709432602
+  },
+  "accessory": {
+   "gap": 0.3594217300415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00030231440905481577,
+   "probe_new": 0.00021601880143862218
+  },
+  "coarse": {
+   "gap": 0.47275257110595703,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0003756539081223309,
+   "probe_new": 0.00047717566485516727
+  },
+  "protestantism": {
+   "gap": 0.8313302000363668,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9998455047607422,
+   "probe_new": 0.9994515776634216
+  },
+  "twine": {
+   "gap": 1.059250036875407,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.044695425778627396,
+   "probe_new": 0.0010838587768375874
+  },
+  "magnetic": {
+   "gap": 0.587986946105957,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00040691313915885985,
+   "probe_new": 0.00011560088023543358
+  },
+  "above": {
+   "gap": 0.236601193745931,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 1.5783374692546204e-05,
+   "probe_new": 3.832610309473239e-05
+  },
+  "philosophical": {
+   "gap": 0.8067375818888346,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 2.2792626623413526e-05,
+   "probe_new": 1.2740628108076635e-06
+  },
+  "rationalism": {
+   "gap": 1.137394110361735,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9936439990997314,
+   "probe_new": 0.29958614706993103
+  },
+  "caliber": {
+   "gap": 0.31895796457926434,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.03741540387272835,
+   "probe_new": 0.03221113234758377
+  },
+  "street": {
+   "gap": 0.3034321467081706,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 3.1308765755966306e-05,
+   "probe_new": 2.657413006090792e-06
+  },
+  "outlet": {
+   "gap": 0.7514301935831705,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.76523499249015e-05,
+   "probe_new": 7.365838973782957e-05
+  },
+  "sex": {
+   "gap": 0.9075988133748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.04560212790966034,
+   "probe_new": 0.00015560978499706835
+  },
+  "configuration": {
+   "gap": 0.8645366032918295,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0005768319242633879,
+   "probe_new": 0.0022650936152786016
+  },
+  "impotent": {
+   "gap": 0.7619623343149821,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9991341233253479,
+   "probe_new": 0.9898243546485901
+  },
+  "eccentricity": {
+   "gap": 0.7240729331970215,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.3823915719985962,
+   "probe_new": 0.047915950417518616
+  },
+  "gatepost": {
+   "gap": 0.8079994519551595,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.9982088804244995,
+   "probe_new": 0.9583927989006042
+  },
+  "sensory": {
+   "gap": 0.35165882110595703,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 3.0491381039610133e-05,
+   "probe_new": 3.2728610221965937e-06
+  },
+  "sticky": {
+   "gap": 0.9472500483194987,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00033137970604002476,
+   "probe_new": 2.044558641500771e-06
+  },
+  "underdeveloped": {
+   "gap": 0.6221590575199419,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.27656689286231995,
+   "probe_new": 0.14394782483577728
+  },
+  "deceleration": {
+   "gap": 0.5878808548053106,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00679026311263442,
+   "probe_new": 0.005443716421723366
+  },
+  "clergy": {
+   "gap": 1.074172019958496,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.2176486700773239,
+   "probe_new": 0.16329538822174072
+  },
+  "antagonistic": {
+   "gap": 0.5297886058688164,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.035971347242593765,
+   "probe_new": 0.002253061393275857
+  },
+  "nothing": {
+   "gap": 0.2937167485555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00021790126629639417,
+   "probe_new": 0.0006915536941960454
+  },
+  "canonist": {
+   "gap": 0.9455583890279134,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9983910322189331,
+   "probe_new": 0.9732149839401245
+  },
+  "sure": {
+   "gap": 0.33219178517659503,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 3.1044924071466085e-06,
+   "probe_new": 1.2664762834901921e-05
+  },
+  "converse": {
+   "gap": 0.27399730682373047,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.011308975517749786,
+   "probe_new": 0.0003808759502135217
+  },
+  "onset": {
+   "gap": 0.6224425633748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0015755023341625929,
+   "probe_new": 0.0048135267570614815
+  },
+  "bronchial": {
+   "gap": 1.0655432268977165,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.43652501702308655,
+   "probe_new": 0.29556405544281006
+  },
+  "silhouette": {
+   "gap": 0.7536681493123373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.014152100309729576,
+   "probe_new": 0.017246324568986893
+  },
+  "automation": {
+   "gap": 0.7473491032918295,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0007201311527751386,
+   "probe_new": 2.3652171876165085e-05
+  },
+  "kitten": {
+   "gap": 1.1354633967081706,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.6570019125938416,
+   "probe_new": 0.3097832500934601
+  },
+  "extraneous": {
+   "gap": 0.4885648886362712,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.2327006757259369,
+   "probe_new": 0.029098717495799065
+  },
+  "thirteen": {
+   "gap": 0.48883533477783203,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0016171394381672144,
+   "probe_new": 0.0018321535317227244
+  },
+  "sneak": {
+   "gap": 0.4141092300415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.9737344700843096e-05,
+   "probe_new": 2.0160412532277405e-05
+  },
+  "swelling": {
+   "gap": 0.7396300633748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.009207246825098991,
+   "probe_new": 0.0015001790598034859
+  },
+  "alkaline": {
+   "gap": 0.4280521906912327,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0002354391326662153,
+   "probe_new": 2.6938634619000368e-05
+  },
+  "crummy": {
+   "gap": 0.47183044751485187,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.22533191740512848,
+   "probe_new": 0.17220909893512726
+  },
+  "bustle": {
+   "gap": 0.7795286973317465,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.6363017559051514,
+   "probe_new": 0.10194943845272064
+  },
+  "glitter": {
+   "gap": 0.7357238133748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.5860779967624694e-05,
+   "probe_new": 9.927108521878836e-07
+  },
+  "motivation": {
+   "gap": 0.1700131098429362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.6389642041758634e-05,
+   "probe_new": 2.83630197372986e-05
+  },
+  "merchandise": {
+   "gap": 0.6830339431762695,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.011111282743513584,
+   "probe_new": 0.010452994145452976
+  },
+  "warlike": {
+   "gap": 0.7599086364110311,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9811677932739258,
+   "probe_new": 0.700262725353241
+  },
+  "exposure": {
+   "gap": 0.227812131245931,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0001854565489338711,
+   "probe_new": 7.602109690196812e-05
+  },
+  "winner": {
+   "gap": 0.18042977650960287,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0002338605117984116,
+   "probe_new": 0.00017694293637759984
+  },
+  "stabilization": {
+   "gap": 0.47582054138183594,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.008153105154633522,
+   "probe_new": 0.004904395900666714
+  },
+  "blurred": {
+   "gap": 0.633366584777832,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.1979560667896294e-06,
+   "probe_new": 4.389372406876646e-06
+  },
+  "notorious": {
+   "gap": 0.5206727981567383,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0001732154778437689,
+   "probe_new": 9.266972483601421e-06
+  },
+  "save": {
+   "gap": 0.19015089670817056,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 9.328739906777628e-06,
+   "probe_new": 1.4947730051062535e-05
+  },
+  "heartening": {
+   "gap": 1.0262056986490886,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.059409916400909424,
+   "probe_new": 0.042836640030145645
+  },
+  "fade": {
+   "gap": 0.8307758967081705,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00014548239414580166,
+   "probe_new": 0.00034494197461754084
+  },
+  "unstructured": {
+   "gap": 0.442562739054362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.002340209437534213,
+   "probe_new": 0.00013016506272833794
+  },
+  "boatswain": {
+   "gap": 0.7860279705685874,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9997422099113464,
+   "probe_new": 0.9991212487220764
+  },
+  "acceleration": {
+   "gap": 0.8671407699584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00016070157289505005,
+   "probe_new": 5.29024655406829e-05
+  },
+  "fallout": {
+   "gap": 0.4193175633748372,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.030766602605581284,
+   "probe_new": 0.0728868842124939
+  },
+  "implike": {
+   "gap": 0.4790051778157552,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.999900221824646,
+   "probe_new": 0.9999271631240845
+  },
+  "bunkmate": {
+   "gap": 1.2085065444310505,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.9986899495124817,
+   "probe_new": 0.9024183750152588
+  },
+  "slipper": {
+   "gap": 0.7000213662783304,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.872520387172699,
+   "probe_new": 0.0004983757971785963
+  },
+  "wrinkle": {
+   "gap": 0.8624407052993774,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 8.454618364339694e-05,
+   "probe_new": 8.374454409931786e-06
+  },
+  "critical": {
+   "gap": 0.6394200325012207,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 2.760472170848516e-06,
+   "probe_new": 3.870183320486831e-07
+  },
+  "decomposition": {
+   "gap": 0.4608910878499349,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0021009573247283697,
+   "probe_new": 0.0007693571387790143
+  },
+  "granny": {
+   "gap": 1.3607238133748372,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.9983869791030884,
+   "probe_new": 0.9994348883628845
+  },
+  "coach": {
+   "gap": 0.34300772349039715,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00021287779964040965,
+   "probe_new": 0.0001293158857151866
+  },
+  "bureaucracy": {
+   "gap": 0.7108907699584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00039655782165937126,
+   "probe_new": 1.8085196643369272e-05
+  },
+  "first": {
+   "gap": 0.23181748390197754,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 7.384709533653222e-06,
+   "probe_new": 1.0261282113788184e-05
+  },
+  "intermittent": {
+   "gap": 0.40569591522216797,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.002338279504328966,
+   "probe_new": 0.001549319364130497
+  },
+  "responsible": {
+   "gap": 0.636228879292806,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 1.260633234778652e-05,
+   "probe_new": 2.9142000812498736e-07
+  },
+  "drygoods": {
+   "gap": 0.88393767674764,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9925591945648193,
+   "probe_new": 0.9860036969184875
+  },
+  "lessened": {
+   "gap": 0.8486412366231283,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 9.872646478470415e-05,
+   "probe_new": 2.0330371626187116e-05
+  },
+  "category": {
+   "gap": 0.38481807708740234,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 7.328054925892502e-05,
+   "probe_new": 4.302565866964869e-05
+  },
+  "throw": {
+   "gap": 0.7031717300415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.0845987162610982e-05,
+   "probe_new": 4.858831289311638e-06
+  },
+  "interference": {
+   "gap": 0.2525574366251628,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00031860554008744657,
+   "probe_new": 0.0007153591723181307
+  },
+  "efficient": {
+   "gap": 0.23251899083455405,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 8.361507934750989e-05,
+   "probe_new": 4.818243542104028e-05
+  },
+  "tactual": {
+   "gap": 0.6685849825541178,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.5901126265525818,
+   "probe_new": 0.8638561964035034
+  },
+  "treetop": {
+   "gap": 0.5079005261262258,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.3127818703651428,
+   "probe_new": 0.009807066060602665
+  },
+  "retiring": {
+   "gap": 0.19842052459716797,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0006120174657553434,
+   "probe_new": 8.672635885886848e-05
+  },
+  "fragile": {
+   "gap": 0.9671880404154459,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.05306823551654816,
+   "probe_new": 0.0012217048788443208
+  },
+  "periphery": {
+   "gap": 0.2211310068766276,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.004276691470295191,
+   "probe_new": 0.00041330073145218194
+  },
+  "careless": {
+   "gap": 0.6362147331237793,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 3.6308501876192167e-06,
+   "probe_new": 9.373086868436076e-06
+  },
+  "wretched": {
+   "gap": 0.36765003204345703,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.007235626690089703,
+   "probe_new": 0.012324417009949684
+  },
+  "concierge": {
+   "gap": 0.7731928825378418,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.8393444418907166,
+   "probe_new": 0.46829652786254883
+  },
+  "grating": {
+   "gap": 0.30179500579833984,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.001896601403132081,
+   "probe_new": 0.03202082961797714
+  },
+  "sumptuous": {
+   "gap": 0.7513637443383535,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.08494095504283905,
+   "probe_new": 0.1856956034898758
+  },
+  "lobule": {
+   "gap": 0.6229290962219238,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.9742187261581421,
+   "probe_new": 0.998796820640564
+  },
+  "scientific": {
+   "gap": 0.647883415222168,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 1.307091679336736e-06,
+   "probe_new": 2.9334137252590153e-06
+  },
+  "healthful": {
+   "gap": 0.4045712153116862,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.01716948300600052,
+   "probe_new": 0.0014608504716306925
+  },
+  "pot": {
+   "gap": 0.167085329691569,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.008733900263905525,
+   "probe_new": 0.0004034963494632393
+  },
+  "pestered": {
+   "gap": 0.3303238246589899,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.015366971492767334,
+   "probe_new": 0.0001560451346449554
+  },
+  "discrete": {
+   "gap": 1.0135749181111653,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.002905684756115079,
+   "probe_new": 0.0007390037062577903
+  },
+  "bewhiskered": {
+   "gap": 0.402817461018761,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9999724626541138,
+   "probe_new": 0.9996814727783203
+  }
+ }
+}

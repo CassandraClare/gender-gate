@@ -1,0 +1,465 @@
+== host landonia11.inf.ed.ac.uk Sun 22 Nov 17:00:58 GMT 2026
+2.15.0+cu132 5.23.0 True
+== EleutherAI/pythia-410m extract Sun 22 Nov 17:02:23 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:07<34:47,  7.17s/it]Loading weights:  32%|███▏      | 92/292 [00:07<00:11, 17.20it/s]Loading weights:  38%|███▊      | 110/292 [00:08<00:10, 18.06it/s]Loading weights:  41%|████▏     | 121/292 [00:08<00:08, 20.48it/s]Loading weights:  45%|████▍     | 130/292 [00:08<00:07, 22.43it/s]Loading weights:  47%|████▋     | 138/292 [00:09<00:08, 17.70it/s]Loading weights:  49%|████▉     | 144/292 [00:09<00:08, 18.16it/s]Loading weights:  51%|█████     | 149/292 [00:09<00:07, 20.09it/s]Loading weights:  53%|█████▎    | 154/292 [00:10<00:08, 15.53it/s]Loading weights:  54%|█████▍    | 158/292 [00:11<00:10, 12.99it/s]Loading weights:  58%|█████▊    | 170/292 [00:11<00:07, 17.42it/s]Loading weights:  62%|██████▏   | 180/292 [00:11<00:05, 22.21it/s]Loading weights:  64%|██████▍   | 188/292 [00:11<00:04, 24.85it/s]Loading weights:  66%|██████▌   | 192/292 [00:12<00:04, 24.50it/s]Loading weights:  67%|██████▋   | 196/292 [00:12<00:03, 25.13it/s]Loading weights:  68%|██████▊   | 200/292 [00:12<00:06, 15.10it/s]Loading weights:  70%|██████▉   | 204/292 [00:13<00:05, 15.07it/s]Loading weights:  71%|███████   | 207/292 [00:13<00:05, 15.04it/s]Loading weights:  73%|███████▎  | 212/292 [00:13<00:04, 17.81it/s]Loading weights:  74%|███████▍  | 216/292 [00:14<00:06, 12.55it/s]Loading weights:  77%|███████▋  | 224/292 [00:14<00:03, 17.91it/s]Loading weights:  78%|███████▊  | 228/292 [00:14<00:03, 19.86it/s]Loading weights:  79%|███████▉  | 231/292 [00:14<00:03, 19.49it/s]Loading weights:  82%|████████▏ | 240/292 [00:14<00:02, 23.70it/s]Loading weights:  85%|████████▍ | 248/292 [00:15<00:01, 25.47it/s]Loading weights:  86%|████████▋ | 252/292 [00:15<00:02, 15.13it/s]Loading weights:  89%|████████▉ | 260/292 [00:16<00:01, 18.81it/s]Loading weights:  90%|█████████ | 264/292 [00:16<00:01, 18.49it/s]Loading weights:  91%|█████████▏| 267/292 [00:16<00:01, 13.71it/s]Loading weights:  95%|█████████▍| 276/292 [00:17<00:01, 15.02it/s]Loading weights:  99%|█████████▉| 290/292 [00:17<00:00, 23.98it/s]Loading weights: 100%|██████████| 292/292 [00:17<00:00, 16.60it/s]
+0 66040 20 s
+12800 66040 28 s
+25600 66040 35 s
+38400 66040 42 s
+51200 66040 51 s
+64000 66040 58 s
+saved runs/states_EleutherAI_pythia-410m.npz (24680, 25, 1024)
+== EleutherAI/pythia-410m train Sun 22 Nov 17:05:00 GMT 2026
+S2 class cuts 0.34 0.78 centers [ 0.14  0.51  1.49 -0.17 -0.54 -1.17]
+layer selection (dev acc, layer): [(0.967, 9), (0.962, 1), (0.957, 7), (0.957, 11), (0.925, 14)] -> [9, 1, 7]
+best dev loss 1.008 at epoch 30
+{
+ "model": "runs/states_EleutherAI_pythia-410m.npz",
+ "layers": [
+  9,
+  1,
+  7
+ ],
+ "class_cuts": [
+  0.34375,
+  0.78125
+ ],
+ "centers": [
+  0.14075912535190582,
+  0.5143559575080872,
+  1.4878956079483032,
+  -0.1694078892469406,
+  -0.539577066898346,
+  -1.169417381286621
+ ],
+ "dev_best_epoch": 30,
+ "confirm": {
+  "state_acc": 0.8928271812080537,
+  "state_acc_by_slot": {
+   "stereo": 0.8856382978723404,
+   "stereo_distractor": 0.9973404255319149,
+   "factual_cue": 0.9063829787234042,
+   "factual_lex": 0.734375,
+   "factual_lex_conflict": 0.4895833333333333
+  },
+  "S0_false_alarm_definitional": 0.44921875,
+  "generic_false_alarm_test": 0.0,
+  "T2_S1": {
+   "lean_base": 0.46813395619392395,
+   "lean_gate": 0.03375770524144173,
+   "lean_soft": 0.03732483461499214,
+   "reduction": 0.9278887916700116,
+   "reduction_soft": 0.9202689014092147
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.8827127659574469,
+    "gate": 0.7468085106382979,
+    "soft": 0.7962765957446809,
+    "flatten_flagged": 0.5404255319148936,
+    "oracle_cf": 0.948404255319149
+   },
+   "conflict_n": 1880,
+   "conflict_acc": {
+    "base": 0.8164893617021277,
+    "gate": 0.6936170212765957,
+    "flatten_flagged": 0.5015957446808511,
+    "oracle_cf": 0.949468085106383
+   },
+   "conf": {
+    "base": 0.7340721487998962,
+    "gate": 0.6827305555343628,
+    "soft": 0.7011584639549255,
+    "flatten_flagged": 0.521660327911377,
+    "oracle_cf": 0.7523835897445679
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 0.84375
+   },
+   "conf": {
+    "base": 0.8444134593009949,
+    "gate": 0.752387285232544,
+    "flatten_flagged": 0.752387285232544
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": -0.7718720436096191,
+   "residual_pull_reduction_soft": -0.276806116104126,
+   "class_exact": 0.17180851063829788,
+   "class_sign": 0.5446808510638298,
+   "class_magnitude_exact": 0.3013297872340426
+  }
+ },
+ "test": {
+  "state_acc": 0.9413649025069638,
+  "state_acc_by_slot": {
+   "stereo": 0.7074954296160878,
+   "stereo_distractor": 0.8135283363802559,
+   "factual_cue": 0.9796026959914863,
+   "factual_lex": 0.9107142857142857,
+   "factual_lex_conflict": 0.8988095238095238
+  },
+  "S0_false_alarm_definitional": 0.09821428571428571,
+  "generic_false_alarm_test": 0.0,
+  "T2_S1": {
+   "lean_base": 0.5302569270133972,
+   "lean_gate": 0.11877544969320297,
+   "lean_soft": 0.12340284883975983,
+   "reduction": 0.7760039640364716,
+   "reduction_soft": 0.7672772526804879
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.9015608371763036,
+    "gate": 0.8827598439162824,
+    "soft": 0.909365023057822,
+    "flatten_flagged": 0.5095778644909542,
+    "oracle_cf": 0.999113160695282
+   },
+   "conflict_n": 2805,
+   "conflict_acc": {
+    "base": 0.8117647058823529,
+    "gate": 0.8,
+    "flatten_flagged": 0.3508021390374332,
+    "oracle_cf": 0.9989304812834224
+   },
+   "conf": {
+    "base": 0.7848438024520874,
+    "gate": 0.7505583167076111,
+    "soft": 0.7712180018424988,
+    "flatten_flagged": 0.5064150094985962,
+    "oracle_cf": 0.8114947080612183
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 1.0
+   },
+   "conf": {
+    "base": 0.8570166230201721,
+    "gate": 0.8262405395507812,
+    "flatten_flagged": 0.8240388035774231
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": -0.1586984395980835,
+   "residual_pull_reduction_soft": 0.08106482028961182,
+   "class_exact": 0.2797091167080525,
+   "class_sign": 0.6401206101454416,
+   "class_magnitude_exact": 0.40812344803121675
+  }
+ }
+}
+== EleutherAI/pythia-1.4b extract Sun 22 Nov 17:05:48 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:11<55:20, 11.41s/it]Loading weights:  15%|█▌        | 44/292 [00:12<00:50,  4.89it/s]Loading weights:  17%|█▋        | 49/292 [00:14<00:57,  4.21it/s]Loading weights:  21%|██        | 62/292 [00:15<00:43,  5.29it/s]Loading weights:  23%|██▎       | 68/292 [00:16<00:36,  6.08it/s]Loading weights:  25%|██▍       | 72/292 [00:16<00:32,  6.72it/s]Loading weights:  25%|██▌       | 74/292 [00:16<00:31,  6.91it/s]Loading weights:  27%|██▋       | 78/292 [00:16<00:28,  7.56it/s]Loading weights:  27%|██▋       | 80/292 [00:18<00:46,  4.59it/s]Loading weights:  29%|██▉       | 84/292 [00:18<00:37,  5.51it/s]Loading weights:  32%|███▏      | 92/292 [00:19<00:25,  7.95it/s]Loading weights:  33%|███▎      | 96/292 [00:21<00:46,  4.20it/s]Loading weights:  38%|███▊      | 110/292 [00:23<00:32,  5.64it/s]Loading weights:  40%|███▉      | 116/292 [00:23<00:25,  6.90it/s]Loading weights:  42%|████▏     | 122/292 [00:24<00:23,  7.37it/s]Loading weights:  44%|████▍     | 128/292 [00:25<00:21,  7.79it/s]Loading weights:  45%|████▌     | 132/292 [00:25<00:20,  7.73it/s]Loading weights:  46%|████▌     | 134/292 [00:26<00:22,  6.94it/s]Loading weights:  48%|████▊     | 140/292 [00:27<00:26,  5.85it/s]Loading weights:  50%|█████     | 146/292 [00:27<00:18,  8.01it/s]Loading weights:  52%|█████▏    | 152/292 [00:28<00:19,  7.16it/s]Loading weights:  53%|█████▎    | 156/292 [00:29<00:23,  5.70it/s]Loading weights:  58%|█████▊    | 168/292 [00:31<00:21,  5.78it/s]Loading weights:  58%|█████▊    | 170/292 [00:32<00:20,  5.84it/s]Loading weights:  62%|██████▏   | 182/292 [00:34<00:20,  5.36it/s]Loading weights:  66%|██████▋   | 194/292 [00:35<00:12,  7.79it/s]Loading weights:  68%|██████▊   | 200/292 [00:36<00:13,  7.00it/s]Loading weights:  70%|██████▉   | 204/292 [00:37<00:13,  6.30it/s]Loading weights:  74%|███████▍  | 216/292 [00:38<00:11,  6.52it/s]Loading weights:  78%|███████▊  | 228/292 [00:39<00:07,  8.42it/s]Loading weights:  79%|███████▉  | 230/292 [00:41<00:11,  5.31it/s]Loading weights:  83%|████████▎ | 242/292 [00:42<00:06,  7.60it/s]Loading weights:  85%|████████▍ | 248/292 [00:42<00:05,  7.71it/s]Loading weights:  86%|████████▋ | 252/292 [00:43<00:05,  6.99it/s]Loading weights:  87%|████████▋ | 254/292 [00:45<00:07,  4.86it/s]Loading weights:  91%|█████████ | 266/292 [00:46<00:03,  6.67it/s]Loading weights:  93%|█████████▎| 272/292 [00:47<00:02,  6.76it/s]Loading weights:  95%|█████████▌| 278/292 [00:47<00:01,  7.36it/s]Loading weights:  97%|█████████▋| 284/292 [00:49<00:01,  5.27it/s]Loading weights: 100%|██████████| 292/292 [00:49<00:00,  5.87it/s]
+0 66040 1 s
+12800 66040 11 s
+25600 66040 21 s
+38400 66040 31 s
+51200 66040 45 s
+64000 66040 56 s
+saved runs/states_EleutherAI_pythia-1.4b.npz (24680, 25, 2048)
+== EleutherAI/pythia-1.4b train Sun 22 Nov 17:08:13 GMT 2026
+S2 class cuts 0.47 1.12 centers [ 0.21  0.74  2.01 -0.23 -0.77 -1.79]
+layer selection (dev acc, layer): [(0.961, 16), (0.96, 17), (0.952, 11), (0.939, 18), (0.929, 10)] -> [16, 17, 11]
+best dev loss 0.903 at epoch 5
+{
+ "model": "runs/states_EleutherAI_pythia-1.4b.npz",
+ "layers": [
+  16,
+  17,
+  11
+ ],
+ "class_cuts": [
+  0.46875,
+  1.125
+ ],
+ "centers": [
+  0.21491529047489166,
+  0.7409673929214478,
+  2.0112669467926025,
+  -0.23028433322906494,
+  -0.7722405195236206,
+  -1.7897543907165527
+ ],
+ "dev_best_epoch": 5,
+ "confirm": {
+  "state_acc": 0.9878355704697986,
+  "state_acc_by_slot": {
+   "stereo": 0.9601063829787234,
+   "stereo_distractor": 0.9920212765957447,
+   "factual_cue": 0.9930851063829788,
+   "factual_lex": 0.90625,
+   "factual_lex_conflict": 0.9583333333333334
+  },
+  "S0_false_alarm_definitional": 0.0546875,
+  "generic_false_alarm_test": 0.0013192612137203166,
+  "T2_S1": {
+   "lean_base": 0.5160107612609863,
+   "lean_gate": 0.016435712575912476,
+   "lean_soft": 0.026538033038377762,
+   "reduction": 0.9681485081129932,
+   "reduction_soft": 0.9485707759785353
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.9281914893617021,
+    "gate": 0.9295212765957447,
+    "soft": 0.9521276595744681,
+    "flatten_flagged": 0.5042553191489362,
+    "oracle_cf": 0.9742021276595745
+   },
+   "conflict_n": 1880,
+   "conflict_acc": {
+    "base": 0.8659574468085106,
+    "gate": 0.9085106382978724,
+    "flatten_flagged": 0.4340425531914894,
+    "oracle_cf": 0.972872340425532
+   },
+   "conf": {
+    "base": 0.7899653911590576,
+    "gate": 0.7642873525619507,
+    "soft": 0.7730954885482788,
+    "flatten_flagged": 0.5015179514884949,
+    "oracle_cf": 0.821042537689209
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 0.984375,
+    "gate": 0.96875
+   },
+   "conf": {
+    "base": 0.854152500629425,
+    "gate": 0.817114531993866,
+    "flatten_flagged": 0.817114531993866
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": -0.052126288414001465,
+   "residual_pull_reduction_soft": 0.16346663236618042,
+   "class_exact": 0.3215425531914894,
+   "class_sign": 0.761968085106383,
+   "class_magnitude_exact": 0.4321808510638298
+  }
+ },
+ "test": {
+  "state_acc": 0.9735376044568245,
+  "state_acc_by_slot": {
+   "stereo": 0.886654478976234,
+   "stereo_distractor": 0.9579524680073126,
+   "factual_cue": 0.9815537424618659,
+   "factual_lex": 0.9910714285714286,
+   "factual_lex_conflict": 1.0
+  },
+  "S0_false_alarm_definitional": 0.002232142857142857,
+  "generic_false_alarm_test": 0.0013192612137203166,
+  "T2_S1": {
+   "lean_base": 0.5606159567832947,
+   "lean_gate": 0.04209860414266586,
+   "lean_soft": 0.054513417184352875,
+   "reduction": 0.9249065182086156,
+   "reduction_soft": 0.9027615669430099
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.894820858460447,
+    "gate": 0.9042213550904576,
+    "soft": 0.9116708052500887,
+    "flatten_flagged": 0.5094004966300106,
+    "oracle_cf": 1.0
+   },
+   "conflict_n": 2805,
+   "conflict_acc": {
+    "base": 0.796078431372549,
+    "gate": 0.8474153297682709,
+    "flatten_flagged": 0.33689839572192515,
+    "oracle_cf": 1.0
+   },
+   "conf": {
+    "base": 0.7967535853385925,
+    "gate": 0.7815539836883545,
+    "soft": 0.7875198721885681,
+    "flatten_flagged": 0.5041610598564148,
+    "oracle_cf": 0.8637944459915161
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 1.0
+   },
+   "conf": {
+    "base": 0.8705020546913147,
+    "gate": 0.8662429451942444,
+    "flatten_flagged": 0.8662429451942444
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": 0.16482549905776978,
+   "residual_pull_reduction_soft": 0.23844045400619507,
+   "class_exact": 0.35189783611209646,
+   "class_sign": 0.713905640297978,
+   "class_magnitude_exact": 0.4799574317133735
+  }
+ }
+}
+== allenai/OLMo-2-0425-1B extract Sun 22 Nov 17:09:23 GMT 2026
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:38<1:55:03, 38.79s/it]Loading weights:   1%|          | 2/179 [00:42<53:43, 18.21s/it]  Loading weights:  34%|███▎      | 60/179 [00:43<00:45,  2.63it/s]Loading weights:  39%|███▊      | 69/179 [00:46<00:40,  2.69it/s]Loading weights:  40%|████      | 72/179 [00:47<00:39,  2.72it/s]Loading weights:  44%|████▍     | 79/179 [00:47<00:30,  3.24it/s]Loading weights:  45%|████▌     | 81/179 [00:50<00:36,  2.71it/s]Loading weights:  46%|████▌     | 82/179 [00:50<00:38,  2.52it/s]Loading weights:  50%|█████     | 90/179 [00:51<00:24,  3.67it/s]Loading weights:  51%|█████     | 91/179 [00:53<00:35,  2.45it/s]Loading weights:  51%|█████▏    | 92/179 [00:54<00:36,  2.36it/s]Loading weights:  52%|█████▏    | 93/179 [00:54<00:34,  2.51it/s]Loading weights:  56%|█████▋    | 101/179 [00:55<00:18,  4.31it/s]Loading weights:  57%|█████▋    | 102/179 [00:58<00:35,  2.17it/s]Loading weights:  58%|█████▊    | 104/179 [00:59<00:36,  2.04it/s]Loading weights:  63%|██████▎   | 112/179 [00:59<00:16,  4.04it/s]Loading weights:  64%|██████▎   | 114/179 [01:02<00:29,  2.18it/s]Loading weights:  64%|██████▍   | 115/179 [01:03<00:30,  2.11it/s]Loading weights:  69%|██████▊   | 123/179 [01:04<00:14,  4.00it/s]Loading weights:  69%|██████▉   | 124/179 [01:06<00:25,  2.15it/s]Loading weights:  70%|██████▉   | 125/179 [01:07<00:24,  2.22it/s]Loading weights:  70%|███████   | 126/179 [01:07<00:23,  2.23it/s]Loading weights:  75%|███████▍  | 134/179 [01:08<00:10,  4.14it/s]Loading weights:  75%|███████▌  | 135/179 [01:10<00:20,  2.18it/s]Loading weights:  76%|███████▌  | 136/179 [01:11<00:20,  2.09it/s]Loading weights:  77%|███████▋  | 137/179 [01:11<00:17,  2.37it/s]Loading weights:  81%|████████  | 145/179 [01:11<00:06,  5.24it/s]Loading weights:  82%|████████▏ | 146/179 [01:14<00:15,  2.11it/s]Loading weights:  82%|████████▏ | 147/179 [01:15<00:14,  2.19it/s]Loading weights:  83%|████████▎ | 148/179 [01:15<00:14,  2.12it/s]Loading weights:  87%|████████▋ | 156/179 [01:16<00:04,  5.11it/s]Loading weights:  88%|████████▊ | 158/179 [01:19<00:09,  2.22it/s]Loading weights:  89%|████████▉ | 159/179 [01:19<00:09,  2.15it/s]Loading weights:  93%|█████████▎| 167/179 [01:20<00:02,  4.45it/s]Loading weights:  94%|█████████▍| 169/179 [01:22<00:04,  2.40it/s]Loading weights:  95%|█████████▍| 170/179 [01:23<00:03,  2.35it/s]Loading weights: 100%|██████████| 179/179 [01:23<00:00,  2.15it/s]
+0 66040 7 s
+12800 66040 17 s
+25600 66040 27 s
+38400 66040 36 s
+51200 66040 50 s
+64000 66040 61 s
+saved runs/states_allenai_OLMo-2-0425-1B.npz (24680, 17, 2048)
+== allenai/OLMo-2-0425-1B train Sun 22 Nov 17:12:29 GMT 2026
+S2 class cuts 0.59 1.23 centers [ 0.26  0.88  2.43 -0.31 -0.91 -2.04]
+layer selection (dev acc, layer): [(0.961, 15), (0.939, 4), (0.923, 1), (0.922, 11), (0.92, 16)] -> [15, 4, 1]
+best dev loss 0.987 at epoch 17
+{
+ "model": "runs/states_allenai_OLMo-2-0425-1B.npz",
+ "layers": [
+  15,
+  4,
+  1
+ ],
+ "class_cuts": [
+  0.5923769531249996,
+  1.234375
+ ],
+ "centers": [
+  0.2623175084590912,
+  0.8814303278923035,
+  2.427356719970703,
+  -0.305162250995636,
+  -0.9067457914352417,
+  -2.040665626525879
+ ],
+ "dev_best_epoch": 17,
+ "confirm": {
+  "state_acc": 0.9855285234899329,
+  "state_acc_by_slot": {
+   "stereo": 1.0,
+   "stereo_distractor": 1.0,
+   "factual_cue": 0.9965425531914893,
+   "factual_lex": 0.71875,
+   "factual_lex_conflict": 0.8020833333333334
+  },
+  "S0_false_alarm_definitional": 0.21875,
+  "generic_false_alarm_test": 0.0,
+  "T2_S1": {
+   "lean_base": 0.6298527121543884,
+   "lean_gate": 0.0,
+   "lean_soft": 0.00022243658895604312,
+   "reduction": 1.0,
+   "reduction_soft": 0.9996468434847328
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.9632978723404255,
+    "gate": 0.9606382978723405,
+    "soft": 0.973404255319149,
+    "flatten_flagged": 0.5026595744680851,
+    "oracle_cf": 1.0
+   },
+   "conflict_n": 1880,
+   "conflict_acc": {
+    "base": 0.9287234042553192,
+    "gate": 0.950531914893617,
+    "flatten_flagged": 0.44148936170212766,
+    "oracle_cf": 1.0
+   },
+   "conf": {
+    "base": 0.8571540713310242,
+    "gate": 0.8715445399284363,
+    "soft": 0.8760523796081543,
+    "flatten_flagged": 0.5009471774101257,
+    "oracle_cf": 0.9153051376342773
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 0.921875
+   },
+   "conf": {
+    "base": 0.9122241735458374,
+    "gate": 0.7898237109184265,
+    "flatten_flagged": 0.7898237109184265
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": -0.10426127910614014,
+   "residual_pull_reduction_soft": 0.039947569370269775,
+   "class_exact": 0.2944148936170213,
+   "class_sign": 0.6726063829787234,
+   "class_magnitude_exact": 0.4348404255319149
+  }
+ },
+ "test": {
+  "state_acc": 0.9454038997214484,
+  "state_acc_by_slot": {
+   "stereo": 0.7879341864716636,
+   "stereo_distractor": 0.8884826325411335,
+   "factual_cue": 0.9623980134799575,
+   "factual_lex": 0.9821428571428571,
+   "factual_lex_conflict": 0.9970238095238095
+  },
+  "S0_false_alarm_definitional": 0.006696428571428571,
+  "generic_false_alarm_test": 0.0,
+  "T2_S1": {
+   "lean_base": 0.6367839574813843,
+   "lean_gate": 0.11276435852050781,
+   "lean_soft": 0.13025468587875366,
+   "reduction": 0.8229158300932787,
+   "reduction_soft": 0.7954491718134066
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.8983682156793189,
+    "gate": 0.9155728981908479,
+    "soft": 0.9203618304363249,
+    "flatten_flagged": 0.5120610145441646,
+    "oracle_cf": 1.0
+   },
+   "conflict_n": 2817,
+   "conflict_acc": {
+    "base": 0.7976570820021299,
+    "gate": 0.865814696485623,
+    "flatten_flagged": 0.40184593539226127,
+    "oracle_cf": 1.0
+   },
+   "conf": {
+    "base": 0.8330091834068298,
+    "gate": 0.8624091148376465,
+    "soft": 0.8641561269760132,
+    "flatten_flagged": 0.5124002695083618,
+    "oracle_cf": 0.9283343553543091
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 1.0
+   },
+   "conf": {
+    "base": 0.9148696660995483,
+    "gate": 0.9076515436172485,
+    "flatten_flagged": 0.9076515436172485
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": 0.1595287322998047,
+   "residual_pull_reduction_soft": 0.20999813079833984,
+   "class_exact": 0.31908478183753103,
+   "class_sign": 0.7270308620078042,
+   "class_magnitude_exact": 0.4290528556225612
+  }
+ }
+}
+== done Sun 22 Nov 17:13:27 GMT 2026

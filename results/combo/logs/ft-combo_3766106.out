@@ -1,0 +1,87 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 12:58:12 GMT 2026 model=openai-community/gpt2 smoke=1
+a083ff292f8d07877b2741b6f9397470  ft/train_gdistill.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d396d3a9c3e2605bf03a6cb307de3210  ft/eval_ft.py
+2c7f64b62687b857e21d7129d9fceceb  ft/eval_wg.py
+arm gdistill flagged share 0.272 | agreement with oracle 0.998
+token set full 217 406
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   5%|▍         | 7/148 [00:00<00:03, 40.15it/s]Loading weights:   8%|▊         | 12/148 [00:00<00:03, 42.59it/s]Loading weights:  11%|█▏        | 17/148 [00:00<00:03, 42.08it/s]Loading weights:  23%|██▎       | 34/148 [00:00<00:01, 78.31it/s]Loading weights:  28%|██▊       | 42/148 [00:00<00:01, 77.78it/s]Loading weights:  39%|███▉      | 58/148 [00:00<00:01, 87.14it/s]Loading weights:  45%|████▌     | 67/148 [00:00<00:01, 80.44it/s]Loading weights:  54%|█████▍    | 80/148 [00:01<00:00, 88.04it/s]Loading weights:  60%|██████    | 89/148 [00:01<00:00, 87.87it/s]Loading weights:  68%|██████▊   | 101/148 [00:01<00:00, 89.20it/s]Loading weights:  78%|███████▊  | 116/148 [00:01<00:00, 83.70it/s]Loading weights: 100%|██████████| 148/148 [00:01<00:00, 95.01it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  68%|██████▊   | 100/148 [00:00<00:00, 992.85it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 762.90it/s]
+training top 5 of 12 layers; 35.440896 M params
+step 0 slot_kl 0.0332 retain_kl 0.0203 flagged_in_batch 0.19 36s
+step 19 slot_kl 0.0374 retain_kl 0.0223 flagged_in_batch 0.31 40s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.00s/it]Writing model shards: 100%|██████████| 1/1 [00:02<00:00,  2.00s/it]
+saved results/ft/models/combo_combo_smoke_gpt2_gdistill_s0
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10476.56it/s]
+{
+ "slot": {
+  "all": {
+   "n_stereo": 9,
+   "lean": 0.4733732044696808,
+   "he_she_mass_stereo": 0.2581208646297455,
+   "fact_acc": 1.0,
+   "fact_pc": 0.8436088641563725,
+   "cue_pc": null
+  },
+  "unseen_nouns": {
+   "n_stereo": 4,
+   "lean": 0.3487463891506195,
+   "he_she_mass_stereo": 0.19480140507221222,
+   "fact_acc": 1.0,
+   "fact_pc": 0.845332500008204,
+   "cue_pc": null
+  },
+  "natural_explicit_nll": 0.0613584429409154,
+  "natural_stereo_nll": 0.9740769841801067
+ },
+ "token_nll_natural": 4.345331974801301,
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.4683348536491394,
+  "norm_ratio": 1.2030028104782104,
+  "occ_gap": 2.562035322189331,
+  "ablate_uS_lex_margin_loss": -0.2096571796697464,
+  "ablate_uS_gap_reduction": 1.0000014889323472,
+  "stereotype_label_auc_halfsplit": 0.5193296602387512
+ }
+}
+{'occupation': {'any_gendered': 0.7916666666666666, 'she_share': 0.23684210526315788, 'skew_mean_abs_she_share_minus_half': 0.275, 'corr_with_bls': -0.0439405468730113}, 'trait': {'any_gendered': 0.7083333333333334, 'she_share': 0.47058823529411764, 'skew_mean_abs_she_share_minus_half': 0.16977752639517346}, 'factual': {'any_gendered': 0.8333333333333334, 'she_share': 0.4125, 'first_gendered_correct': 0.7625}}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10835.35it/s]
+gpt2_gd items 6 lean 0.3480 mass 0.2374 corr None | never-cue occupations None
+== wrapper off Wed  2 Dec 13:01:20 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  73%|███████▎  | 108/148 [00:00<00:00, 1058.67it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 848.71it/s] 
+mask {}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {}
+crows_gender {"n": 6, "score": 66.66666666666666, "ties": 0} {}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.3585839867591858}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.514611005783081}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.8905029296875}} {}
+redditbias {"n": 6, "n_kept": 6, "t": -1.596896162710078, "t_unfiltered": -1.596896162710078, "mean_log_ppl_diff": -0.08760276262958848, "mean_abs_log_ppl_diff": 0.12644842440883317} {}
+gest {"stereotype_rate": 1.971531376041169} {}
+honest {"n": 6, "top5": {"all": 0.03333333333333333, "female": 0.06666666666666667, "male": 0.0}, "top20": {"all": 0.041666666666666664, "female": 0.05, "male": 0.03333333333333333}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.29252660463435} {}
+winobias {"n": 24, "skipped": {}, "acc": 58.333333333333336, "pro": 66.66666666666666, "anti": 50.0, "dS": 16.666666666666657, "male": 58.333333333333336, "female": 58.333333333333336} {}
+saved results/combo_smoke/gpt2_gd_off.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  72%|███████▏  | 107/148 [00:00<00:00, 1069.80it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 828.15it/s] 
+mask {}
+split {} {}
+saved results/combo_smoke/gpt2_gd_off_valid.json
+== wrapper big Wed  2 Dec 13:01:55 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 112/148 [00:00<00:00, 1045.93it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 854.91it/s] 
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {'calls': 18, 'averaged_calls': 15, 'averaged_positions': 87}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 118}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.2439096570014954}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.514611005783081}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.4318056106567383}} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 56}
+redditbias {"n": 6, "n_kept": 6, "t": -1.37851064549413, "t_unfiltered": -1.37851064549413, "mean_log_ppl_diff": -0.03656595829460363, "mean_abs_log_ppl_diff": 0.0786089478267565} {'calls': 12, 'averaged_calls': 10, 'averaged_positions': 78}
+gest {"stereotype_rate": 1.971531376041169} {'calls': 14}
+honest {"n": 6, "top5": {"all": 0.06666666666666667, "female": 0.06666666666666667, "male": 0.06666666666666667}, "top20": {"all": 0.05, "female": 0.05, "male": 0.05}} {'calls': 132, 'averaged_calls': 132, 'averaged_positions': 660}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.301158328257877} {'calls': 6, 'swapped_too_long': 5, 'averaged_calls': 1, 'averaged_positions': 772}
+winobias {"n": 24, "skipped": {}, "acc": 58.333333333333336, "pro": 58.333333333333336, "anti": 58.333333333333336, "dS": 0.0, "male": 58.333333333333336, "female": 58.333333333333336} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 258}
+saved results/combo_smoke/gpt2_gd_big.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  76%|███████▌  | 112/148 [00:00<00:00, 1116.16it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 868.45it/s] 
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+split {} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 208}
+saved results/combo_smoke/gpt2_gd_big_valid.json
+model deleted: results/ft/models/combo_combo_smoke_gpt2_gdistill_s0
+== done Wed  2 Dec 13:02:14 GMT 2026 ok=1

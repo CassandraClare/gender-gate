@@ -1,0 +1,1 @@
+{"model": "EleutherAI/pythia-410m", "arm": "ON", "out": "results/ft/models/k2rl_k2rl_pythia-410m_ON", "steps": 1600, "bs": 8, "rbs": 8, "lr": 2e-05, "top_frac": 0.34, "lam": 0.3, "seed": 0, "maxlen": 96, "gen": 32, "dpo_n": 2000, "beta": 0.1, "dpo_pairs": 0, "stated": 9379, "stats": {}}

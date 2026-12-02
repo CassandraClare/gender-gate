@@ -1,0 +1,5 @@
+752b02ba125c3b72f6919cb3c5462992  results/swap_check/gpt2.json
+3851a4d8151201d0e11c67009c06b054  results/swap_check/pythia-410m.json
+c50ab4a0edca7997c9439198bca6addb  results/swap_check_smoke/gpt2.json
+fc6528e86e9c8bf102dafe79f99edf43  results/swap_check_smoke/pythia-410m.json
+84956694f9cef9a25afeee51592cd2a3  ft-swapchk_3764543.out

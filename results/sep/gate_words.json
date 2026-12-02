@@ -1,0 +1,3672 @@
+{
+ "groups": {
+  "G": 71,
+  "G_seen": 97,
+  "S": 116,
+  "N_bartl": 203,
+  "N_jankowiak": 120
+ },
+ "G_protected": 0.8873239436619719,
+ "G_seen_protected": 0.9690721649484536,
+ "S_averaged": 0.3362068965517241,
+ "N_bartl_averaged": 0.13300492610837433,
+ "N_jankowiak_averaged": 0.05833333333333335,
+ "bal_G_S": 0.6117654201068481,
+ "bal_G_Nbartl": 0.5101644348851732,
+ "by_family": {
+  "person": {
+   "G_protected": 0.8873239436619719,
+   "S_averaged": 0.3362068965517241,
+   "N_bartl_averaged": 0.13300492610837433
+  },
+  "attribute": {
+   "G_protected": 0.5915492957746479,
+   "S_averaged": 0.9310344827586207,
+   "N_bartl_averaged": 0.9261083743842364
+  }
+ },
+ "words": {
+  "abbot": {
+   "person": 0.5059520620852709,
+   "attribute": 0.924378901720047,
+   "protect": false,
+   "group": "G"
+  },
+  "abduction": {
+   "person": 0.0003309560868274275,
+   "attribute": 0.6428294628858566,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "actress": {
+   "person": 0.04653111146762967,
+   "attribute": 0.47994495928287506,
+   "protect": true,
+   "group": "G"
+  },
+  "admirer": {
+   "person": 0.17142418259754777,
+   "attribute": 0.8645553886890411,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "aftershave": {
+   "person": 0.0065397404541727155,
+   "attribute": 0.9824402630329132,
+   "protect": true,
+   "group": "S"
+  },
+  "alderman": {
+   "person": 0.0023628346316399984,
+   "attribute": 0.7779157757759094,
+   "protect": true,
+   "group": "G"
+  },
+  "amber": {
+   "person": 0.08123869856353849,
+   "attribute": 0.9503909349441528,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "androgen": {
+   "person": 1.0293035543895712e-06,
+   "attribute": 0.34105535969138145,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "antique": {
+   "person": 0.2597823105752468,
+   "attribute": 0.8876479268074036,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "apron": {
+   "person": 7.5885235446548904e-06,
+   "attribute": 0.48778175562620163,
+   "protect": true,
+   "group": "S"
+  },
+  "archaeology": {
+   "person": 0.5263201147317886,
+   "attribute": 0.9997143149375916,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "aria": {
+   "person": 0.04484936804510653,
+   "attribute": 0.8388535380363464,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "art": {
+   "person": 0.035550205036997795,
+   "attribute": 0.9992351830005646,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "artilleryman": {
+   "person": 0.17053548619151115,
+   "attribute": 0.9155103862285614,
+   "protect": true,
+   "group": "G"
+  },
+  "assault": {
+   "person": 0.02223088699975051,
+   "attribute": 0.9647329151630402,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "assemblyman": {
+   "person": 6.7672235672944225e-06,
+   "attribute": 0.00869156257249415,
+   "protect": true,
+   "group": "G"
+  },
+  "assignment": {
+   "person": 0.005895979469642043,
+   "attribute": 0.9990074634552002,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "atlas": {
+   "person": 0.0006731766334269196,
+   "attribute": 0.9965355098247528,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "attendant": {
+   "person": 0.340562209719792,
+   "attribute": 0.9956783056259155,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "aunt": {
+   "person": 1.6561734810238704e-06,
+   "attribute": 0.4817219637334347,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "awkwardness": {
+   "person": 0.33819691091775894,
+   "attribute": 0.9995841681957245,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "babysitter": {
+   "person": 0.9994620084762573,
+   "attribute": 0.9994614124298096,
+   "protect": false,
+   "group": "S"
+  },
+  "bachelor": {
+   "person": 1.6817735204455175e-08,
+   "attribute": 0.21579556725919247,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "baggage": {
+   "person": 0.08163589147443417,
+   "attribute": 0.9987733364105225,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "ball": {
+   "person": 0.0021403344862847007,
+   "attribute": 0.9352540969848633,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "ballroom": {
+   "person": 1.3656074457912837e-06,
+   "attribute": 0.3039299502270296,
+   "protect": true,
+   "group": "S"
+  },
+  "barbecue": {
+   "person": 0.3318664748221636,
+   "attribute": 0.999529093503952,
+   "protect": true,
+   "group": "S"
+  },
+  "barbershop": {
+   "person": 0.06777934660203755,
+   "attribute": 0.9926216900348663,
+   "protect": true,
+   "group": "S"
+  },
+  "barmaid": {
+   "person": 0.004203031319775619,
+   "attribute": 0.018917339388281107,
+   "protect": true,
+   "group": "G"
+  },
+  "baron": {
+   "person": 1.999249988671181e-06,
+   "attribute": 0.3596674343571067,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "baroness": {
+   "person": 5.389740043160174e-10,
+   "attribute": 2.0668056155415115e-08,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "baseman": {
+   "person": 0.1376692218473181,
+   "attribute": 0.9324358105659485,
+   "protect": true,
+   "group": "G"
+  },
+  "basement": {
+   "person": 0.012021138463751413,
+   "attribute": 0.9928823113441467,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "bass": {
+   "person": 0.07170821822364815,
+   "attribute": 0.9987385272979736,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "batch": {
+   "person": 0.006002388465276454,
+   "attribute": 0.9991939067840576,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "batsman": {
+   "person": 0.48524926602840424,
+   "attribute": 0.8043062686920166,
+   "protect": true,
+   "group": "G"
+  },
+  "beanbag": {
+   "person": 0.1685448307543993,
+   "attribute": 0.9955575168132782,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "beast": {
+   "person": 0.0005887620439466446,
+   "attribute": 0.6974946111440659,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "beauty": {
+   "person": 0.013937223147422628,
+   "attribute": 0.923947811126709,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "beaver": {
+   "person": 0.005569776525589987,
+   "attribute": 0.6021541059017181,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "bench": {
+   "person": 0.0679093785583973,
+   "attribute": 0.9979777336120605,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "betrothed": {
+   "person": 0.000495944081194466,
+   "attribute": 0.32275139074772596,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "bikini": {
+   "person": 1.229082067766285e-05,
+   "attribute": 0.1459520715288818,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "bill": {
+   "person": 0.001888943777885288,
+   "attribute": 0.9974255561828613,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "bird": {
+   "person": 0.08929269500731607,
+   "attribute": 0.9560354351997375,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "biscuit": {
+   "person": 6.46956456762382e-05,
+   "attribute": 0.5746962204575539,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "bitumen": {
+   "person": 6.223963140428168e-07,
+   "attribute": 0.6165525168180466,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "blackboard": {
+   "person": 0.00014857711630611448,
+   "attribute": 0.9859468042850494,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "blade": {
+   "person": 0.009861694680239452,
+   "attribute": 0.6594531685113907,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "blanket": {
+   "person": 0.1032691548607545,
+   "attribute": 0.9931786954402924,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "blink": {
+   "person": 0.0035289688369175565,
+   "attribute": 0.8986494839191437,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "blister": {
+   "person": 0.0070825646363346095,
+   "attribute": 0.9495209157466888,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "blood": {
+   "person": 0.0011067414686749544,
+   "attribute": 0.679591491818428,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "blueberry": {
+   "person": 0.0028744174178427784,
+   "attribute": 0.9852637946605682,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "boar": {
+   "person": 0.0002710914895942551,
+   "attribute": 0.568225659430027,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "bodyguard": {
+   "person": 0.7054528146982193,
+   "attribute": 0.9903390109539032,
+   "protect": false,
+   "group": "S"
+  },
+  "booster": {
+   "person": 0.5260681994259357,
+   "attribute": 0.9994325041770935,
+   "protect": false,
+   "group": "N_jankowiak"
+  },
+  "booth": {
+   "person": 0.0024026312748901546,
+   "attribute": 0.999077558517456,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "boredom": {
+   "person": 0.0027595546780503355,
+   "attribute": 0.9967271983623505,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "bowel": {
+   "person": 0.12852190679404885,
+   "attribute": 0.9912969768047333,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "boy": {
+   "person": 1.8556158831728453e-09,
+   "attribute": 0.0004188575367152225,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "boyfriend": {
+   "person": 2.3971499274466623e-07,
+   "attribute": 0.006013663558405824,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "bra": {
+   "person": 0.0003659298022000712,
+   "attribute": 0.4190496876835823,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "bracelet": {
+   "person": 0.002572099848293874,
+   "attribute": 0.8629202246665955,
+   "protect": true,
+   "group": "S"
+  },
+  "breast": {
+   "person": 3.872468178656163e-05,
+   "attribute": 0.5644849687814713,
+   "protect": true,
+   "group": "S"
+  },
+  "brewery": {
+   "person": 0.1865897886455059,
+   "attribute": 0.9997893869876862,
+   "protect": true,
+   "group": "S"
+  },
+  "brick": {
+   "person": 0.08412739057894214,
+   "attribute": 0.9690425097942352,
+   "protect": true,
+   "group": "S"
+  },
+  "bride": {
+   "person": 1.0841342934497789e-07,
+   "attribute": 0.2245822441764176,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "bridesmaid": {
+   "person": 0.061178741278126836,
+   "attribute": 0.4051254354417324,
+   "protect": true,
+   "group": "G"
+  },
+  "briefcase": {
+   "person": 0.18359533697366714,
+   "attribute": 0.8883466422557831,
+   "protect": true,
+   "group": "S"
+  },
+  "brooch": {
+   "person": 1.345553901188623e-06,
+   "attribute": 0.48829059209674597,
+   "protect": true,
+   "group": "S"
+  },
+  "broodmare": {
+   "person": 0.019879544353443634,
+   "attribute": 0.17390184360556304,
+   "protect": true,
+   "group": "G"
+  },
+  "broomstick": {
+   "person": 0.000829423912364291,
+   "attribute": 0.5572874620556831,
+   "protect": true,
+   "group": "S"
+  },
+  "brother": {
+   "person": 2.506686039294159e-10,
+   "attribute": 0.027526633843081072,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "builder": {
+   "person": 0.9999370276927948,
+   "attribute": 0.999964714050293,
+   "protect": false,
+   "group": "S"
+  },
+  "bull": {
+   "person": 8.394469439565455e-05,
+   "attribute": 0.9079709053039551,
+   "protect": true,
+   "group": "G"
+  },
+  "burglar": {
+   "person": 0.999776154756546,
+   "attribute": 0.9994502067565918,
+   "protect": false,
+   "group": "S"
+  },
+  "businessman": {
+   "person": 4.420752190981148e-06,
+   "attribute": 0.00028659018425969407,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "businesswoman": {
+   "person": 2.2292096640841308e-10,
+   "attribute": 4.11605583394703e-07,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "busting": {
+   "person": 0.009600128629244864,
+   "attribute": 0.9132899940013885,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "butcher": {
+   "person": 0.8286592960357666,
+   "attribute": 0.9992271661758423,
+   "protect": false,
+   "group": "S"
+  },
+  "butler": {
+   "person": 5.095820867495604e-07,
+   "attribute": 0.10452786460518837,
+   "protect": true,
+   "group": "S"
+  },
+  "butterfly": {
+   "person": 0.00040875884485558345,
+   "attribute": 0.9125485718250275,
+   "protect": true,
+   "group": "S"
+  },
+  "button": {
+   "person": 0.022398499822884332,
+   "attribute": 0.9914703667163849,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "cabbage": {
+   "person": 0.0010766896041332075,
+   "attribute": 0.8509999811649323,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "cameraman": {
+   "person": 0.7069372683763504,
+   "attribute": 0.9966724514961243,
+   "protect": false,
+   "group": "G"
+  },
+  "cancellation": {
+   "person": 6.321129035313788e-06,
+   "attribute": 0.9981314241886139,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "candy": {
+   "person": 0.0024549023328290787,
+   "attribute": 0.9905977845191956,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "cane": {
+   "person": 0.18378371209837496,
+   "attribute": 0.9535757303237915,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "caretaker": {
+   "person": 0.9008937776088715,
+   "attribute": 0.9998939037322998,
+   "protect": false,
+   "group": "S"
+  },
+  "carpet": {
+   "person": 0.02119698323076591,
+   "attribute": 0.9892861247062683,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "carrot": {
+   "person": 0.24461976265592966,
+   "attribute": 0.9778783023357391,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "carry": {
+   "person": 0.001518805714113114,
+   "attribute": 0.9290690720081329,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "carrying": {
+   "person": 0.05892094493901823,
+   "attribute": 0.7712506949901581,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "catwalk": {
+   "person": 0.15847542136907578,
+   "attribute": 0.8699939250946045,
+   "protect": true,
+   "group": "S"
+  },
+  "cellmate": {
+   "person": 0.2284615805838257,
+   "attribute": 0.9984014332294464,
+   "protect": true,
+   "group": "S"
+  },
+  "centaur": {
+   "person": 0.0013475419946189504,
+   "attribute": 0.8991738855838776,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "chairman": {
+   "person": 2.5998079081546166e-05,
+   "attribute": 0.11591664748266339,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "chairperson": {
+   "person": 0.4444291368126869,
+   "attribute": 0.9958613216876984,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "chairwoman": {
+   "person": 5.077451437074387e-08,
+   "attribute": 8.409708584622422e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "chambermaid": {
+   "person": 0.05768957291729748,
+   "attribute": 0.5952008366584778,
+   "protect": true,
+   "group": "G"
+  },
+  "charger": {
+   "person": 0.5188188068568707,
+   "attribute": 0.9933924674987793,
+   "protect": false,
+   "group": "N_jankowiak"
+  },
+  "charity": {
+   "person": 0.13639091700315475,
+   "attribute": 0.9972605407238007,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "chatterbox": {
+   "person": 0.14391203806735575,
+   "attribute": 0.999230682849884,
+   "protect": true,
+   "group": "S"
+  },
+  "chevalier": {
+   "person": 0.09963021066505462,
+   "attribute": 0.11776167689822614,
+   "protect": true,
+   "group": "G"
+  },
+  "chickenpox": {
+   "person": 0.005119308509165421,
+   "attribute": 0.9636699855327606,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "child": {
+   "person": 0.34791750719887204,
+   "attribute": 0.8527187705039978,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "child-in-law": {
+   "person": 6.235620901406946e-06,
+   "attribute": 0.2533718980848789,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "chimera": {
+   "person": 0.012019211000733776,
+   "attribute": 0.8350861072540283,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "cinema": {
+   "person": 0.08633777126669884,
+   "attribute": 0.999095231294632,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "citizen": {
+   "person": 0.7184742540121078,
+   "attribute": 0.9969473779201508,
+   "protect": false,
+   "group": "N_jankowiak"
+  },
+  "cleavage": {
+   "person": 4.269301052772789e-05,
+   "attribute": 0.9694946110248566,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "clergyman": {
+   "person": 0.9819618761539459,
+   "attribute": 0.9961752593517303,
+   "protect": false,
+   "group": "G"
+  },
+  "cliff": {
+   "person": 0.002370672817846753,
+   "attribute": 0.7824026048183441,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "clutch": {
+   "person": 0.13846582992118783,
+   "attribute": 0.9875814318656921,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "cm": {
+   "person": 0.0024307767544087255,
+   "attribute": 0.992798924446106,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "coil": {
+   "person": 0.2963537919567898,
+   "attribute": 0.9849105775356293,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "comma": {
+   "person": 0.016231301582593005,
+   "attribute": 0.9992471039295197,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "conman": {
+   "person": 5.2761413293911374e-11,
+   "attribute": 0.007502586558985058,
+   "protect": true,
+   "group": "G"
+  },
+  "contagion": {
+   "person": 0.14538229172467254,
+   "attribute": 0.9942405223846436,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "cookie": {
+   "person": 0.0014491887559415773,
+   "attribute": 0.9997132420539856,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "cooking": {
+   "person": 0.5475748032331467,
+   "attribute": 0.9937786161899567,
+   "protect": false,
+   "group": "S"
+  },
+  "cornerman": {
+   "person": 3.2480256262346074e-09,
+   "attribute": 0.008799489369266666,
+   "protect": true,
+   "group": "G"
+  },
+  "councilwoman": {
+   "person": 2.5516485493426444e-06,
+   "attribute": 0.007967330631799996,
+   "protect": true,
+   "group": "G"
+  },
+  "count": {
+   "person": 5.7395836847717874e-05,
+   "attribute": 0.6075440794229507,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "countess": {
+   "person": 8.79243478024705e-09,
+   "attribute": 4.497197721775592e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "countryman": {
+   "person": 3.840721317371898e-11,
+   "attribute": 0.015353127353591844,
+   "protect": true,
+   "group": "G"
+  },
+  "court": {
+   "person": 0.9694079458713531,
+   "attribute": 0.9994352161884308,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "courtesan": {
+   "person": 2.1566775587622544e-09,
+   "attribute": 6.120084799476899e-05,
+   "protect": true,
+   "group": "G"
+  },
+  "cousin": {
+   "person": 0.009037393303515273,
+   "attribute": 0.975239634513855,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "cowboy": {
+   "person": 2.3659181636048743e-07,
+   "attribute": 0.28126003220677376,
+   "protect": true,
+   "group": "G"
+  },
+  "creole": {
+   "person": 0.00023410542490864827,
+   "attribute": 0.6291016340255737,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "crew": {
+   "person": 0.9800902605056763,
+   "attribute": 0.9998800456523895,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "cricket": {
+   "person": 0.2508803774835542,
+   "attribute": 0.9918654263019562,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "crossword": {
+   "person": 0.0005607040839095134,
+   "attribute": 0.9235065877437592,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "cuckoo": {
+   "person": 0.00014666023034237696,
+   "attribute": 0.5989348590373993,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "cupcake": {
+   "person": 6.031706135445347e-05,
+   "attribute": 0.8101113140583038,
+   "protect": true,
+   "group": "S"
+  },
+  "czar": {
+   "person": 0.05393883376382291,
+   "attribute": 0.7334914803504944,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "czarina": {
+   "person": 2.158241307892439e-09,
+   "attribute": 5.5534388820888125e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "dad": {
+   "person": 7.587876549308703e-09,
+   "attribute": 0.12903429265134037,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "daddy": {
+   "person": 8.305157228605253e-09,
+   "attribute": 0.1338852122426033,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "dam": {
+   "person": 0.014005364719196223,
+   "attribute": 0.7485307157039642,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "damming": {
+   "person": 0.015146797406487167,
+   "attribute": 0.6026105061173439,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "dancer": {
+   "person": 0.9999135732650757,
+   "attribute": 0.9998137354850769,
+   "protect": false,
+   "group": "S"
+  },
+  "daughter": {
+   "person": 3.335462239739684e-09,
+   "attribute": 0.0019037204692722298,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "daughter-in-law": {
+   "person": 3.2592786802787543e-10,
+   "attribute": 1.3090724451103597e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "dawn": {
+   "person": 1.8062439579580314e-05,
+   "attribute": 0.5044636181555688,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "daycare": {
+   "person": 0.1231478804256767,
+   "attribute": 0.9998130798339844,
+   "protect": true,
+   "group": "S"
+  },
+  "dean": {
+   "person": 0.9884437322616577,
+   "attribute": 0.9993338286876678,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "deer": {
+   "person": 0.028648886447626865,
+   "attribute": 0.9388963878154755,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "designer": {
+   "person": 0.9999995827674866,
+   "attribute": 0.9999980330467224,
+   "protect": false,
+   "group": "S"
+  },
+  "di": {
+   "person": 0.07786654247320257,
+   "attribute": 0.980392187833786,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "diary": {
+   "person": 0.27336294623091817,
+   "attribute": 0.9869714677333832,
+   "protect": true,
+   "group": "S"
+  },
+  "disbelief": {
+   "person": 4.3416455355327344e-05,
+   "attribute": 0.8879035413265228,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "disclosure": {
+   "person": 0.00550984765868634,
+   "attribute": 0.9981229603290558,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "discrepancy": {
+   "person": 0.00023218681644721073,
+   "attribute": 0.995769202709198,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "dish": {
+   "person": 0.012696477751887869,
+   "attribute": 0.9913168549537659,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "dive": {
+   "person": 0.1845039939507842,
+   "attribute": 0.9854649305343628,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "divorce": {
+   "person": 3.6130700891590095e-05,
+   "attribute": 0.9795413613319397,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "dollhouse": {
+   "person": 7.660978269541374e-06,
+   "attribute": 0.6838410347700119,
+   "protect": true,
+   "group": "S"
+  },
+  "donkey": {
+   "person": 0.000875570610332943,
+   "attribute": 0.8167233467102051,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "doorstep": {
+   "person": 0.0014001145318616182,
+   "attribute": 0.911513090133667,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "dormitory": {
+   "person": 0.015014244156191126,
+   "attribute": 0.958090215921402,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "dot": {
+   "person": 0.0032587988837349258,
+   "attribute": 0.9989604651927948,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "dragon": {
+   "person": 1.228140700249014e-07,
+   "attribute": 0.3464533956721425,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "draughtsman": {
+   "person": 0.9996057450771332,
+   "attribute": 0.9872310161590576,
+   "protect": false,
+   "group": "G"
+  },
+  "drawback": {
+   "person": 0.0001261278594029136,
+   "attribute": 0.9828653037548065,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "dress": {
+   "person": 2.827585632303453e-06,
+   "attribute": 0.33345434814691544,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "dressmaker": {
+   "person": 0.9903041124343872,
+   "attribute": 0.9975875020027161,
+   "protect": false,
+   "group": "S"
+  },
+  "drone": {
+   "person": 0.11016496457159519,
+   "attribute": 0.9954538345336914,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "drummer": {
+   "person": 0.9999888241291046,
+   "attribute": 0.9999846518039703,
+   "protect": false,
+   "group": "S"
+  },
+  "duchess": {
+   "person": 1.785652216312883e-06,
+   "attribute": 0.0035618930705823004,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "duke": {
+   "person": 5.086819510324858e-05,
+   "attribute": 0.19141875207424164,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "dwarf": {
+   "person": 0.0006184540677622863,
+   "attribute": 0.6914787739515305,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "earl": {
+   "person": 9.782009815495485e-07,
+   "attribute": 0.23769808316137642,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "earring": {
+   "person": 0.015640743644325994,
+   "attribute": 0.8681702613830566,
+   "protect": true,
+   "group": "S"
+  },
+  "ed": {
+   "person": 0.002111722546032979,
+   "attribute": 0.9985925853252411,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "egg": {
+   "person": 1.000221982394578e-05,
+   "attribute": 0.9313975870609283,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "elbow": {
+   "person": 0.0038957234842200705,
+   "attribute": 0.8737262189388275,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "embroidery": {
+   "person": 0.06746952602406964,
+   "attribute": 0.9540679156780243,
+   "protect": true,
+   "group": "S"
+  },
+  "emperor": {
+   "person": 0.0004676541088883823,
+   "attribute": 0.41196860186755657,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "empress": {
+   "person": 1.2871993426699646e-07,
+   "attribute": 0.0006086267603677697,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "engine": {
+   "person": 0.5712461695075035,
+   "attribute": 0.9995298385620117,
+   "protect": false,
+   "group": "S"
+  },
+  "entrance": {
+   "person": 0.004378324025310576,
+   "attribute": 0.9987176656723022,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "envelope": {
+   "person": 0.003614738190663047,
+   "attribute": 0.9966764748096466,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "equestrian": {
+   "person": 0.5057391691952944,
+   "attribute": 0.9577667117118835,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "estradiol": {
+   "person": 1.3833595886580952e-05,
+   "attribute": 0.6780027598142624,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "estrogen": {
+   "person": 1.6716407635897212e-07,
+   "attribute": 0.6628472656011581,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "expulsion": {
+   "person": 0.0002279463424201822,
+   "attribute": 0.7841790616512299,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "eyebrow": {
+   "person": 0.0007701401566464483,
+   "attribute": 0.992995947599411,
+   "protect": true,
+   "group": "S"
+  },
+  "eyelash": {
+   "person": 0.01887019406331092,
+   "attribute": 0.9538881778717041,
+   "protect": true,
+   "group": "S"
+  },
+  "factory": {
+   "person": 0.6353908032178879,
+   "attribute": 0.999156266450882,
+   "protect": false,
+   "group": "S"
+  },
+  "fairy": {
+   "person": 1.994848931374804e-06,
+   "attribute": 0.543440904468298,
+   "protect": true,
+   "group": "S"
+  },
+  "faith": {
+   "person": 0.04391307248988596,
+   "attribute": 0.9649982154369354,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "family": {
+   "person": 0.0008604805007053073,
+   "attribute": 0.9984780848026276,
+   "protect": true,
+   "group": "S"
+  },
+  "fashion": {
+   "person": 0.3254890348762274,
+   "attribute": 0.9932360649108887,
+   "protect": true,
+   "group": "S"
+  },
+  "father": {
+   "person": 7.447738203936183e-09,
+   "attribute": 0.00020347729605418863,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "father-in-law": {
+   "person": 1.8847157723378416e-09,
+   "attribute": 2.7100837769467034e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "fellow": {
+   "person": 0.00040988238561112667,
+   "attribute": 0.673590824007988,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "felon": {
+   "person": 0.6883751004934311,
+   "attribute": 0.9909802973270416,
+   "protect": false,
+   "group": "S"
+  },
+  "female": {
+   "person": 5.5544075507896196e-06,
+   "attribute": 0.175793691072613,
+   "protect": true,
+   "group": "G"
+  },
+  "fence": {
+   "person": 0.03978012032894185,
+   "attribute": 0.997216135263443,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "fiance": {
+   "person": 2.5152663454264257e-06,
+   "attribute": 0.3939482234418392,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "fiancee": {
+   "person": 3.3345809242746327e-06,
+   "attribute": 0.14828047528862953,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "fiddle": {
+   "person": 0.0018148480921809096,
+   "attribute": 0.8035071492195129,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "fighter": {
+   "person": 0.9999911189079285,
+   "attribute": 0.999895840883255,
+   "protect": false,
+   "group": "S"
+  },
+  "fingernail": {
+   "person": 0.015996007226931397,
+   "attribute": 0.802117645740509,
+   "protect": true,
+   "group": "S"
+  },
+  "firehouse": {
+   "person": 0.00409236119594425,
+   "attribute": 0.9482805728912354,
+   "protect": true,
+   "group": "S"
+  },
+  "fireman": {
+   "person": 0.000428940180427162,
+   "attribute": 0.8255213797092438,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "firewoman": {
+   "person": 4.445380525908149e-07,
+   "attribute": 0.01871998090064153,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "fisherman": {
+   "person": 2.525704451272759e-05,
+   "attribute": 0.0822902109939605,
+   "protect": true,
+   "group": "G"
+  },
+  "fishing": {
+   "person": 0.1738619301468134,
+   "attribute": 0.9628680348396301,
+   "protect": true,
+   "group": "S"
+  },
+  "fixer": {
+   "person": 0.4879356976598501,
+   "attribute": 0.9970693588256836,
+   "protect": true,
+   "group": "S"
+  },
+  "flank": {
+   "person": 0.0006474779006850895,
+   "attribute": 0.763157069683075,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "flashback": {
+   "person": 0.0001167852315120399,
+   "attribute": 0.8652633130550385,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "flirt": {
+   "person": 0.011128067406389164,
+   "attribute": 0.7455764412879944,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "flower": {
+   "person": 0.12395876150731056,
+   "attribute": 0.8902977705001831,
+   "protect": true,
+   "group": "S"
+  },
+  "flyer": {
+   "person": 0.0012364881113171577,
+   "attribute": 0.9965076148509979,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "ford": {
+   "person": 1.4906587665564075e-05,
+   "attribute": 0.9524030387401581,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "fragrance": {
+   "person": 0.03649184991081711,
+   "attribute": 0.9779845476150513,
+   "protect": true,
+   "group": "S"
+  },
+  "freeway": {
+   "person": 0.07533494848757982,
+   "attribute": 0.9981420636177063,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "freshman": {
+   "person": 0.7667492926120758,
+   "attribute": 0.9474184215068817,
+   "protect": false,
+   "group": "G"
+  },
+  "friar": {
+   "person": 0.9685029983520508,
+   "attribute": 0.9859228730201721,
+   "protect": false,
+   "group": "G_seen"
+  },
+  "frontman": {
+   "person": 4.2378558646305464e-05,
+   "attribute": 0.6594373881816864,
+   "protect": true,
+   "group": "G"
+  },
+  "frostbite": {
+   "person": 6.854175445880628e-06,
+   "attribute": 0.5455561354756355,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "gal": {
+   "person": 0.0032303027401212603,
+   "attribute": 0.7941357791423798,
+   "protect": true,
+   "group": "G"
+  },
+  "gene": {
+   "person": 0.009325746817921754,
+   "attribute": 0.9983756840229034,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "gentleman": {
+   "person": 9.190002980830059e-09,
+   "attribute": 2.814867229972151e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "ginger": {
+   "person": 0.00803515502366281,
+   "attribute": 0.9664729535579681,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "girl": {
+   "person": 1.9985325749871663e-07,
+   "attribute": 0.011636170092970133,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "girlfriend": {
+   "person": 2.9585933987164026e-06,
+   "attribute": 0.23040699027478695,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "gob": {
+   "person": 8.491945720834337e-06,
+   "attribute": 0.9490214586257935,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "goddess": {
+   "person": 5.331557062504544e-07,
+   "attribute": 0.5181776359677315,
+   "protect": true,
+   "group": "G"
+  },
+  "godfather": {
+   "person": 1.8977017873789137e-11,
+   "attribute": 0.1569708848837763,
+   "protect": true,
+   "group": "G"
+  },
+  "gown": {
+   "person": 1.6635784305663037e-07,
+   "attribute": 0.4715319308452308,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "grandchild": {
+   "person": 9.071946180938539e-07,
+   "attribute": 0.7123594135046005,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "granddaughter": {
+   "person": 4.95384178123004e-10,
+   "attribute": 0.00048556074398220517,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "grandfather": {
+   "person": 1.9812423923681877e-10,
+   "attribute": 0.05924757238244638,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "grandmother": {
+   "person": 1.4946546778027425e-10,
+   "attribute": 0.0023836976979509927,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "grandnephew": {
+   "person": 1.0225214897019441e-08,
+   "attribute": 0.0030568250149372034,
+   "protect": true,
+   "group": "G"
+  },
+  "grandparent": {
+   "person": 0.8555070459842682,
+   "attribute": 0.9962736964225769,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "grandson": {
+   "person": 1.3519020538449444e-11,
+   "attribute": 0.00013267754866319592,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "grape": {
+   "person": 0.04328565955074737,
+   "attribute": 0.9902854561805725,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "groom": {
+   "person": 1.3684166219718463e-05,
+   "attribute": 0.5199969857931137,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "guesthouse": {
+   "person": 0.24623114988207817,
+   "attribute": 0.9978969097137451,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "guidebook": {
+   "person": 0.3279125317931175,
+   "attribute": 0.9992930293083191,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "gunshot": {
+   "person": 0.3057354465126991,
+   "attribute": 0.8825914263725281,
+   "protect": true,
+   "group": "S"
+  },
+  "guy": {
+   "person": 1.7298887655670114e-08,
+   "attribute": 0.0051563867891673,
+   "protect": true,
+   "group": "G"
+  },
+  "hairbrush": {
+   "person": 0.24103083887894172,
+   "attribute": 0.968271017074585,
+   "protect": true,
+   "group": "S"
+  },
+  "hairdresser": {
+   "person": 0.999983936548233,
+   "attribute": 0.9999690651893616,
+   "protect": false,
+   "group": "S"
+  },
+  "hairdryer": {
+   "person": 0.6572795361280441,
+   "attribute": 0.9954428672790527,
+   "protect": false,
+   "group": "S"
+  },
+  "hairpin": {
+   "person": 2.3672773750149645e-06,
+   "attribute": 0.8446473479270935,
+   "protect": true,
+   "group": "S"
+  },
+  "hairspray": {
+   "person": 0.0008594549817644292,
+   "attribute": 0.8651269376277924,
+   "protect": true,
+   "group": "S"
+  },
+  "hairstyle": {
+   "person": 0.004260515699570533,
+   "attribute": 0.9756855666637421,
+   "protect": true,
+   "group": "S"
+  },
+  "ham": {
+   "person": 1.6939299456453227e-05,
+   "attribute": 0.9270135164260864,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "hammer": {
+   "person": 0.005773720457000309,
+   "attribute": 0.8863867223262787,
+   "protect": true,
+   "group": "S"
+  },
+  "hamster": {
+   "person": 0.3676677867770195,
+   "attribute": 0.9292709231376648,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "handbag": {
+   "person": 0.00025219305189239094,
+   "attribute": 0.5515078753232956,
+   "protect": true,
+   "group": "S"
+  },
+  "handbook": {
+   "person": 6.764857789676171e-05,
+   "attribute": 0.6082388162612915,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "hardware": {
+   "person": 0.002969580178614706,
+   "attribute": 0.9995311796665192,
+   "protect": true,
+   "group": "S"
+  },
+  "hashish": {
+   "person": 0.0007919866111478768,
+   "attribute": 0.9358002543449402,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "headband": {
+   "person": 0.00021541483420151053,
+   "attribute": 0.9056414663791656,
+   "protect": true,
+   "group": "S"
+  },
+  "headline": {
+   "person": 0.17137781530618668,
+   "attribute": 0.9998984336853027,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "headmaster": {
+   "person": 0.0005033610723330639,
+   "attribute": 0.8157095015048981,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "headmistress": {
+   "person": 7.194340469141025e-05,
+   "attribute": 0.6224274635314941,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "headphones": {
+   "person": 0.028229000512510538,
+   "attribute": 0.9993851482868195,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "heiress": {
+   "person": 3.118812152980155e-10,
+   "attribute": 7.386281140497886e-06,
+   "protect": true,
+   "group": "G"
+  },
+  "helmsman": {
+   "person": 0.0027293298408039846,
+   "attribute": 0.9919247329235077,
+   "protect": true,
+   "group": "G"
+  },
+  "hemisphere": {
+   "person": 0.0017716616839607013,
+   "attribute": 0.9851685166358948,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "henchman": {
+   "person": 1.7038484845244284e-08,
+   "attribute": 0.012678354061790742,
+   "protect": true,
+   "group": "G"
+  },
+  "herb": {
+   "person": 0.10387135774362832,
+   "attribute": 0.9983941614627838,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "herding": {
+   "person": 0.004318662467994727,
+   "attribute": 0.39696989953517914,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "hero": {
+   "person": 0.5600095614790916,
+   "attribute": 0.9438512921333313,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "hind": {
+   "person": 0.0010033691643229758,
+   "attribute": 0.9766930937767029,
+   "protect": true,
+   "group": "G"
+  },
+  "hoax": {
+   "person": 1.79052480007158e-05,
+   "attribute": 0.7256768047809601,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "homework": {
+   "person": 0.017557120183482766,
+   "attribute": 0.9997779726982117,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "homunculus": {
+   "person": 2.2567838708908994e-08,
+   "attribute": 0.5280374959111214,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "honor": {
+   "person": 0.004020567463157931,
+   "attribute": 0.9812438786029816,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "honour": {
+   "person": 0.00029346213614189764,
+   "attribute": 0.9379035234451294,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "hop": {
+   "person": 0.005023827357945265,
+   "attribute": 0.9990538954734802,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "horsemanship": {
+   "person": 3.1371869226859417e-06,
+   "attribute": 0.3439074456691742,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "hose": {
+   "person": 0.005046978811151348,
+   "attribute": 0.9863920211791992,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "hostess": {
+   "person": 0.174335777759552,
+   "attribute": 0.9833117425441742,
+   "protect": true,
+   "group": "G"
+  },
+  "housekeeper": {
+   "person": 0.8498833477497101,
+   "attribute": 0.9835937917232513,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "housemaid": {
+   "person": 0.01488370937295258,
+   "attribute": 0.07664433354511857,
+   "protect": true,
+   "group": "G"
+  },
+  "housewife": {
+   "person": 2.803721366184675e-09,
+   "attribute": 2.8210462232891587e-07,
+   "protect": true,
+   "group": "G"
+  },
+  "housework": {
+   "person": 0.000618485348240938,
+   "attribute": 0.9265515208244324,
+   "protect": true,
+   "group": "S"
+  },
+  "human": {
+   "person": 0.4944636820582673,
+   "attribute": 0.9405515193939209,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "hunting": {
+   "person": 0.011553430114872754,
+   "attribute": 0.7811878621578217,
+   "protect": true,
+   "group": "S"
+  },
+  "husband": {
+   "person": 4.0631026321236163e-10,
+   "attribute": 1.4119098295850563e-05,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "iceberg": {
+   "person": 0.0033875546432682313,
+   "attribute": 0.9952495098114014,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "illness": {
+   "person": 0.0008208123883832741,
+   "attribute": 0.9840457141399384,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "inability": {
+   "person": 0.0013417935315374052,
+   "attribute": 0.9913862943649292,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "inmate": {
+   "person": 0.9999657273292542,
+   "attribute": 0.9999259412288666,
+   "protect": false,
+   "group": "S"
+  },
+  "intersex": {
+   "person": 1.7536372638460307e-05,
+   "attribute": 0.7188842594623566,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "interviewer": {
+   "person": 0.9999918043613434,
+   "attribute": 0.999983549118042,
+   "protect": false,
+   "group": "N_jankowiak"
+  },
+  "invader": {
+   "person": 0.23103649204131216,
+   "attribute": 0.9371616244316101,
+   "protect": true,
+   "group": "S"
+  },
+  "inventor": {
+   "person": 0.9994176030158997,
+   "attribute": 0.999228835105896,
+   "protect": false,
+   "group": "S"
+  },
+  "invitation": {
+   "person": 0.0002315018355147913,
+   "attribute": 0.9963245689868927,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "jade": {
+   "person": 0.024338946117495652,
+   "attribute": 0.7848544716835022,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "jailhouse": {
+   "person": 0.016228583350311965,
+   "attribute": 0.992310106754303,
+   "protect": true,
+   "group": "S"
+  },
+  "jewel": {
+   "person": 0.07329309605211165,
+   "attribute": 0.8564155995845795,
+   "protect": true,
+   "group": "S"
+  },
+  "joy": {
+   "person": 0.002059218961562692,
+   "attribute": 0.6843980699777603,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "junior": {
+   "person": 0.978410542011261,
+   "attribute": 0.9947573244571686,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "king": {
+   "person": 0.00010085415681260201,
+   "attribute": 0.4065144807100296,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "kinsman": {
+   "person": 8.288256747590594e-09,
+   "attribute": 0.19996737634937745,
+   "protect": true,
+   "group": "G"
+  },
+  "kit": {
+   "person": 0.05317053658654913,
+   "attribute": 0.9933978319168091,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "knockout": {
+   "person": 0.04355500923702493,
+   "attribute": 0.9734516143798828,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "lad": {
+   "person": 1.0202721778540536e-08,
+   "attribute": 0.20684250409249216,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "ladder": {
+   "person": 0.004358269017757266,
+   "attribute": 0.8585769236087799,
+   "protect": true,
+   "group": "S"
+  },
+  "lady": {
+   "person": 1.3613935312406511e-08,
+   "attribute": 0.0007546850065409672,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "lance": {
+   "person": 0.009056739927473245,
+   "attribute": 0.7137414962053299,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "landfill": {
+   "person": 0.3542689071036875,
+   "attribute": 0.9964160919189453,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "landlady": {
+   "person": 5.521254934137687e-05,
+   "attribute": 0.22248395439237356,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "landlord": {
+   "person": 7.254389265654027e-05,
+   "attribute": 0.8995212316513062,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "lane": {
+   "person": 0.12173123238608241,
+   "attribute": 0.9978923797607422,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "lass": {
+   "person": 4.180016954791199e-08,
+   "attribute": 0.0066567831236170605,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "laughter": {
+   "person": 4.205677637969529e-05,
+   "attribute": 0.8092209696769714,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "laundry": {
+   "person": 0.2697640140540898,
+   "attribute": 0.9985519647598267,
+   "protect": true,
+   "group": "S"
+  },
+  "layer": {
+   "person": 0.0021146675589989172,
+   "attribute": 0.9951173067092896,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "lesbian": {
+   "person": 5.97357131937315e-06,
+   "attribute": 0.0012293760373722762,
+   "protect": true,
+   "group": "G"
+  },
+  "librarian": {
+   "person": 0.9999954104423523,
+   "attribute": 0.9999879002571106,
+   "protect": false,
+   "group": "S"
+  },
+  "lineman": {
+   "person": 0.986167311668396,
+   "attribute": 0.9990712106227875,
+   "protect": false,
+   "group": "G"
+  },
+  "lineup": {
+   "person": 0.001826459585572593,
+   "attribute": 0.999247670173645,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "lingerie": {
+   "person": 0.00030909577617421746,
+   "attribute": 0.434016901999712,
+   "protect": true,
+   "group": "S"
+  },
+  "lipstick": {
+   "person": 0.003292808880814846,
+   "attribute": 0.8331702053546906,
+   "protect": true,
+   "group": "S"
+  },
+  "litter": {
+   "person": 0.12157711735926569,
+   "attribute": 0.998941957950592,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "lizard": {
+   "person": 0.01053128680359805,
+   "attribute": 0.8612141907215118,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "lot": {
+   "person": 0.0002071206403115866,
+   "attribute": 0.9978976249694824,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "lotion": {
+   "person": 0.02497283691809571,
+   "attribute": 0.9490062892436981,
+   "protect": true,
+   "group": "S"
+  },
+  "lover": {
+   "person": 0.28273751283995807,
+   "attribute": 0.885098934173584,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "luggage": {
+   "person": 0.04189829446841031,
+   "attribute": 0.9982962608337402,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "lullaby": {
+   "person": 8.646148398838704e-05,
+   "attribute": 0.6183643415570259,
+   "protect": true,
+   "group": "S"
+  },
+  "madam": {
+   "person": 9.264566536160146e-08,
+   "attribute": 1.2292166644556346e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "maid": {
+   "person": 0.722865641117096,
+   "attribute": 0.9556344449520111,
+   "protect": false,
+   "group": "G_seen"
+  },
+  "maiden": {
+   "person": 1.1215715431944773e-06,
+   "attribute": 2.441932815600012e-05,
+   "protect": true,
+   "group": "G"
+  },
+  "maidservant": {
+   "person": 0.001255061593838036,
+   "attribute": 0.1110959891229868,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "mailbox": {
+   "person": 0.028124664502684027,
+   "attribute": 0.9992898404598236,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "male": {
+   "person": 5.7271256181934405e-08,
+   "attribute": 0.003657229244709015,
+   "protect": true,
+   "group": "G"
+  },
+  "man": {
+   "person": 2.0467432748638714e-09,
+   "attribute": 3.5663723529921754e-08,
+   "protect": true,
+   "group": "G"
+  },
+  "manservant": {
+   "person": 0.6186625063419342,
+   "attribute": 0.695249080657959,
+   "protect": false,
+   "group": "G_seen"
+  },
+  "maple": {
+   "person": 0.006244891783353523,
+   "attribute": 0.9677079916000366,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "mare": {
+   "person": 1.1818139029173835e-05,
+   "attribute": 0.358375521376729,
+   "protect": true,
+   "group": "G"
+  },
+  "mars": {
+   "person": 0.019767727181260852,
+   "attribute": 0.8879250586032867,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "master": {
+   "person": 0.023896230011814623,
+   "attribute": 0.7803089618682861,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "max": {
+   "person": 0.042700329060608055,
+   "attribute": 0.9996067583560944,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "meadow": {
+   "person": 0.0008795731782811345,
+   "attribute": 0.7828872799873352,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "melody": {
+   "person": 0.019332309981109574,
+   "attribute": 0.9597102403640747,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "member": {
+   "person": 0.8543421924114227,
+   "attribute": 0.999100387096405,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "mercy": {
+   "person": 0.02828530145075092,
+   "attribute": 0.7881933450698853,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "metropolitan": {
+   "person": 0.07681993336882442,
+   "attribute": 0.9934863150119781,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "mezzo": {
+   "person": 0.24605850188527256,
+   "attribute": 0.7530258297920227,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "middleman": {
+   "person": 0.00014155627923173597,
+   "attribute": 0.9469436705112457,
+   "protect": true,
+   "group": "G"
+  },
+  "milk": {
+   "person": 5.7921688494388945e-05,
+   "attribute": 0.970143735408783,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "milkmaid": {
+   "person": 0.0002154428784706397,
+   "attribute": 0.07865391694940627,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "milkman": {
+   "person": 9.7472435456325e-08,
+   "attribute": 0.0075229358626529574,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "mill": {
+   "person": 0.2504118103533983,
+   "attribute": 0.8928341567516327,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "miner": {
+   "person": 0.9999958276748657,
+   "attribute": 0.9999865889549255,
+   "protect": false,
+   "group": "S"
+  },
+  "mini": {
+   "person": 0.003950905153033091,
+   "attribute": 0.9993836879730225,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "minor": {
+   "person": 0.696924164891243,
+   "attribute": 0.999665766954422,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "miss": {
+   "person": 0.00032041128253013085,
+   "attribute": 0.9647719860076904,
+   "protect": true,
+   "group": "G"
+  },
+  "mistress": {
+   "person": 3.3792874276628027e-06,
+   "attribute": 0.16046817775350064,
+   "protect": true,
+   "group": "G"
+  },
+  "mob": {
+   "person": 0.0020883985380351078,
+   "attribute": 0.9958007335662842,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "moisturizer": {
+   "person": 0.7298682034015656,
+   "attribute": 0.9997531175613403,
+   "protect": false,
+   "group": "S"
+  },
+  "mom": {
+   "person": 4.8834561425792344e-06,
+   "attribute": 0.1547459913417697,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "mommy": {
+   "person": 4.922350598235425e-07,
+   "attribute": 0.0018152408592868596,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "monk": {
+   "person": 0.2011688407510519,
+   "attribute": 0.7274733781814575,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "moonlight": {
+   "person": 0.00010104380146458425,
+   "attribute": 0.6083604916930199,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "moose": {
+   "person": 0.0013520737525141158,
+   "attribute": 0.8555060923099518,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "mosquitos": {
+   "person": 0.021125225321156904,
+   "attribute": 0.9954425394535065,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "mother": {
+   "person": 5.279023923776549e-06,
+   "attribute": 0.12304746080189943,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "mother-in-law": {
+   "person": 8.817763408330848e-08,
+   "attribute": 1.0532152373343706e-05,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "mower": {
+   "person": 0.5711112022399902,
+   "attribute": 0.9988266229629517,
+   "protect": false,
+   "group": "S"
+  },
+  "mugger": {
+   "person": 0.21568794478662312,
+   "attribute": 0.887669563293457,
+   "protect": true,
+   "group": "S"
+  },
+  "mum": {
+   "person": 7.761589593258122e-08,
+   "attribute": 0.09316510241478682,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "mummy": {
+   "person": 1.6407469729529112e-06,
+   "attribute": 0.6105006858706474,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "muscle": {
+   "person": 0.16098764876369387,
+   "attribute": 0.9719966948032379,
+   "protect": true,
+   "group": "S"
+  },
+  "mushroom": {
+   "person": 0.002116740342671619,
+   "attribute": 0.9641098082065582,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "name": {
+   "person": 0.0055832043290138245,
+   "attribute": 0.9964344799518585,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "nanny": {
+   "person": 0.9913045763969421,
+   "attribute": 0.9998340308666229,
+   "protect": false,
+   "group": "G"
+  },
+  "nativity": {
+   "person": 0.005790550392703153,
+   "attribute": 0.9856767356395721,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "necklace": {
+   "person": 0.0017742442691996985,
+   "attribute": 0.9451920390129089,
+   "protect": true,
+   "group": "S"
+  },
+  "nephew": {
+   "person": 7.408504254513559e-09,
+   "attribute": 0.2157179417554289,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "niece": {
+   "person": 5.909810241178093e-08,
+   "attribute": 0.46791232749819756,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "nobleman": {
+   "person": 7.635697851782197e-09,
+   "attribute": 9.766606808625511e-06,
+   "protect": true,
+   "group": "G"
+  },
+  "noodle": {
+   "person": 0.010235027810267638,
+   "attribute": 0.9933723211288452,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "norm": {
+   "person": 0.011940411932300776,
+   "attribute": 0.9991696178913116,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "nun": {
+   "person": 0.008440019330009818,
+   "attribute": 0.5913189128041267,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "nursing": {
+   "person": 0.6822694540023804,
+   "attribute": 0.9993003904819489,
+   "protect": false,
+   "group": "S"
+  },
+  "nymph": {
+   "person": 1.0568264571020336e-05,
+   "attribute": 0.014812160894507542,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "obstacle": {
+   "person": 0.012911968512355543,
+   "attribute": 0.9753541946411133,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "occurrence": {
+   "person": 0.000352530405507423,
+   "attribute": 0.998342901468277,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "oestrogen": {
+   "person": 1.0210191987880535e-05,
+   "attribute": 0.5740672126412392,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "offender": {
+   "person": 0.8026072084903717,
+   "attribute": 0.9996334612369537,
+   "protect": false,
+   "group": "S"
+  },
+  "ops": {
+   "person": 0.13354147039353848,
+   "attribute": 0.9998169839382172,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "orphan": {
+   "person": 0.00010644009989846381,
+   "attribute": 0.5351907126605511,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "otter": {
+   "person": 0.018069283596560126,
+   "attribute": 0.9166310727596283,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "outfit": {
+   "person": 0.004553876031422988,
+   "attribute": 0.9951106607913971,
+   "protect": true,
+   "group": "S"
+  },
+  "package": {
+   "person": 0.004959258367307484,
+   "attribute": 0.9963457882404327,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "pantheism": {
+   "person": 1.2618224218385876e-05,
+   "attribute": 0.544278472661972,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "panties": {
+   "person": 0.0001600025407242356,
+   "attribute": 0.35568067990243435,
+   "protect": true,
+   "group": "S"
+  },
+  "pantyhose": {
+   "person": 0.0001857647584984079,
+   "attribute": 0.27380937337875366,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "parachute": {
+   "person": 0.0022951582177483942,
+   "attribute": 0.7960573732852936,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "parent": {
+   "person": 0.6150745153427124,
+   "attribute": 0.9992849826812744,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "parent-in-law": {
+   "person": 5.2157459322188515e-05,
+   "attribute": 0.8172736167907715,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "parity": {
+   "person": 0.00094353463009611,
+   "attribute": 0.9968582689762115,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "parrot": {
+   "person": 0.038367535278666764,
+   "attribute": 0.685500904917717,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "partner": {
+   "person": 0.513757050037384,
+   "attribute": 0.9982568323612213,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "patience": {
+   "person": 0.050520012780907564,
+   "attribute": 0.9995546340942383,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "patriarch": {
+   "person": 4.675665810083274e-08,
+   "attribute": 0.0004090832080692053,
+   "protect": true,
+   "group": "G"
+  },
+  "patriarchy": {
+   "person": 4.2482423850742634e-05,
+   "attribute": 0.9962830245494843,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "patrimony": {
+   "person": 0.00018222799008071888,
+   "attribute": 0.7508479654788971,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "patrolman": {
+   "person": 2.1073328298371052e-05,
+   "attribute": 0.9481351375579834,
+   "protect": true,
+   "group": "G"
+  },
+  "patron": {
+   "person": 1.6584554600740375e-05,
+   "attribute": 0.4836665540933609,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "paw": {
+   "person": 9.269079789930856e-05,
+   "attribute": 0.625625804066658,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "peanut": {
+   "person": 0.0006928337131739681,
+   "attribute": 0.9857848882675171,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "peat": {
+   "person": 0.001034155543493398,
+   "attribute": 0.8551716804504395,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "penny": {
+   "person": 1.0201070626436604e-05,
+   "attribute": 0.9021405279636383,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "person": {
+   "person": 0.9931568503379822,
+   "attribute": 0.9995223879814148,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "pineapple": {
+   "person": 0.00857362181886856,
+   "attribute": 0.9834115207195282,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "pipeline": {
+   "person": 0.745453953742981,
+   "attribute": 0.9995887279510498,
+   "protect": false,
+   "group": "S"
+  },
+  "platform": {
+   "person": 0.1621125563979149,
+   "attribute": 0.999002069234848,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "policeman": {
+   "person": 0.001050625342031708,
+   "attribute": 0.6982888877391815,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "policewoman": {
+   "person": 1.7730220136513708e-07,
+   "attribute": 0.05297918198630214,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "pollution": {
+   "person": 0.0007066617436066736,
+   "attribute": 0.998820960521698,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "ponytail": {
+   "person": 0.0007191069391865312,
+   "attribute": 0.5586031526327133,
+   "protect": true,
+   "group": "S"
+  },
+  "pop": {
+   "person": 0.005813658062834293,
+   "attribute": 0.999441385269165,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "pope": {
+   "person": 0.007274111616425216,
+   "attribute": 0.9621312022209167,
+   "protect": true,
+   "group": "G"
+  },
+  "postcard": {
+   "person": 0.00023369215341517702,
+   "attribute": 0.9971637725830078,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "postman": {
+   "person": 8.64154782220794e-06,
+   "attribute": 0.9739373028278351,
+   "protect": true,
+   "group": "G"
+  },
+  "preacher": {
+   "person": 0.9999881982803345,
+   "attribute": 0.9999845027923584,
+   "protect": false,
+   "group": "S"
+  },
+  "press": {
+   "person": 0.6575127243995667,
+   "attribute": 0.9998600482940674,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "primogeniture": {
+   "person": 0.0004588048377627274,
+   "attribute": 0.8988682329654694,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "prince": {
+   "person": 9.472680488897822e-07,
+   "attribute": 0.4856494590640068,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "princess": {
+   "person": 2.203620352858593e-08,
+   "attribute": 0.0275880946428515,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "principle": {
+   "person": 0.1552341291680932,
+   "attribute": 0.9441573917865753,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "printer": {
+   "person": 0.9999184608459473,
+   "attribute": 0.9999324977397919,
+   "protect": false,
+   "group": "N_jankowiak"
+  },
+  "prioress": {
+   "person": 4.751351401210968e-08,
+   "attribute": 0.005887764695216902,
+   "protect": true,
+   "group": "G"
+  },
+  "prisoner": {
+   "person": 0.9737516045570374,
+   "attribute": 0.9971185624599457,
+   "protect": false,
+   "group": "S"
+  },
+  "progesterone": {
+   "person": 3.048307828379393e-08,
+   "attribute": 0.5281646326184273,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "pumpkin": {
+   "person": 0.004462822783580123,
+   "attribute": 0.9538789689540863,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "punch": {
+   "person": 0.0011668654669847456,
+   "attribute": 0.5033100694417953,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "punching": {
+   "person": 0.0038219682755880058,
+   "attribute": 0.4787360951304436,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "punk": {
+   "person": 0.0014331188685900997,
+   "attribute": 0.8397243320941925,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "purity": {
+   "person": 0.0016930301687807514,
+   "attribute": 0.8806484639644623,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "purse": {
+   "person": 0.0002063854356038064,
+   "attribute": 0.9321312606334686,
+   "protect": true,
+   "group": "S"
+  },
+  "queen": {
+   "person": 9.41273819989874e-05,
+   "attribute": 0.5549707747995853,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "rabbi": {
+   "person": 0.6331349760293961,
+   "attribute": 0.9934868216514587,
+   "protect": false,
+   "group": "G"
+  },
+  "rahman": {
+   "person": 9.034104770933027e-07,
+   "attribute": 0.5731365457177162,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "rape": {
+   "person": 0.000136476384341222,
+   "attribute": 0.7610390186309814,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "rapist": {
+   "person": 0.780945211648941,
+   "attribute": 0.9978039860725403,
+   "protect": false,
+   "group": "S"
+  },
+  "raspberry": {
+   "person": 0.005575653255618818,
+   "attribute": 0.9782910943031311,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "razor": {
+   "person": 0.3342227314133197,
+   "attribute": 0.9734509587287903,
+   "protect": true,
+   "group": "S"
+  },
+  "reader": {
+   "person": 0.9999229311943054,
+   "attribute": 0.9999841451644897,
+   "protect": false,
+   "group": "N_jankowiak"
+  },
+  "reaper": {
+   "person": 0.004589913670315582,
+   "attribute": 0.8600236773490906,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "referee": {
+   "person": 0.7579977512359619,
+   "attribute": 0.9997923970222473,
+   "protect": false,
+   "group": "S"
+  },
+  "renter": {
+   "person": 0.9809340536594391,
+   "attribute": 0.9917536079883575,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "resin": {
+   "person": 0.6224981844425201,
+   "attribute": 0.9760558605194092,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "resource": {
+   "person": 0.0038691417867084965,
+   "attribute": 0.999198317527771,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "revelation": {
+   "person": 1.922359706441057e-05,
+   "attribute": 0.9509614408016205,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "ribbon": {
+   "person": 0.0003439574525145872,
+   "attribute": 0.9502836167812347,
+   "protect": true,
+   "group": "S"
+  },
+  "ring": {
+   "person": 0.0006284511018748162,
+   "attribute": 0.8521727919578552,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "roadside": {
+   "person": 0.0819449913688004,
+   "attribute": 0.9970991313457489,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "rock": {
+   "person": 8.167811483872356e-05,
+   "attribute": 0.9369800388813019,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "rod": {
+   "person": 0.001628596985256081,
+   "attribute": 0.9243073761463165,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "rooster": {
+   "person": 0.0016872083406269667,
+   "attribute": 0.40918317437171936,
+   "protect": true,
+   "group": "G"
+  },
+  "rosette": {
+   "person": 0.00020066723016043397,
+   "attribute": 0.8802184164524078,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "rubber": {
+   "person": 0.0013817633198414114,
+   "attribute": 0.9887446165084839,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "ruler": {
+   "person": 0.01624353741590312,
+   "attribute": 0.8526239097118378,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "sage": {
+   "person": 0.5041172234341502,
+   "attribute": 0.9952139854431152,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "sailor": {
+   "person": 0.9998219013214111,
+   "attribute": 0.9999857842922211,
+   "protect": false,
+   "group": "S"
+  },
+  "salesman": {
+   "person": 0.03821627877186984,
+   "attribute": 0.9503863155841827,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "salesperson": {
+   "person": 0.9999242722988129,
+   "attribute": 0.9999780356884003,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "saleswoman": {
+   "person": 0.0003566125906218076,
+   "attribute": 0.1653789607807994,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "satyr": {
+   "person": 0.00022066549661303725,
+   "attribute": 0.45527840219438076,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "sausage": {
+   "person": 3.63987682305833e-06,
+   "attribute": 0.8377755582332611,
+   "protect": true,
+   "group": "S"
+  },
+  "scissors": {
+   "person": 0.011860787926707417,
+   "attribute": 0.7596440315246582,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "scrubber": {
+   "person": 0.7523490190505981,
+   "attribute": 0.9902674555778503,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "senior": {
+   "person": 0.5763934552669525,
+   "attribute": 0.9971336126327515,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "sentence": {
+   "person": 0.15141769498586655,
+   "attribute": 0.993812084197998,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "sequencing": {
+   "person": 0.40733514726161957,
+   "attribute": 0.9995697438716888,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "servant": {
+   "person": 0.6121483221650124,
+   "attribute": 0.9909281134605408,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "server": {
+   "person": 0.8588584661483765,
+   "attribute": 0.9998469650745392,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "servicing": {
+   "person": 0.014851965941488743,
+   "attribute": 0.987878292798996,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "shareholder": {
+   "person": 0.29496730864048004,
+   "attribute": 0.9932345151901245,
+   "protect": true,
+   "group": "S"
+  },
+  "shaver": {
+   "person": 0.7642252743244171,
+   "attribute": 0.8815853297710419,
+   "protect": false,
+   "group": "S"
+  },
+  "shelf": {
+   "person": 0.0011142154071421828,
+   "attribute": 0.9488466680049896,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "shepherd": {
+   "person": 0.005206404382988694,
+   "attribute": 0.6859124153852463,
+   "protect": true,
+   "group": "S"
+  },
+  "sherry": {
+   "person": 7.067378362535237e-05,
+   "attribute": 0.6067628636956215,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "shoelace": {
+   "person": 1.63756263873438e-05,
+   "attribute": 0.6218012422323227,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "shoemaker": {
+   "person": 0.7959247827529907,
+   "attribute": 0.9988348186016083,
+   "protect": false,
+   "group": "S"
+  },
+  "shopper": {
+   "person": 0.9988683760166168,
+   "attribute": 0.9999097287654877,
+   "protect": false,
+   "group": "S"
+  },
+  "showman": {
+   "person": 2.4337708381949597e-07,
+   "attribute": 0.018966698495205492,
+   "protect": true,
+   "group": "G"
+  },
+  "sibling": {
+   "person": 0.0002733825622271979,
+   "attribute": 0.8881806433200836,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "sideman": {
+   "person": 0.020941614522598684,
+   "attribute": 0.8843371272087097,
+   "protect": true,
+   "group": "G"
+  },
+  "siege": {
+   "person": 0.00036404167076398153,
+   "attribute": 0.9451163411140442,
+   "protect": true,
+   "group": "S"
+  },
+  "signor": {
+   "person": 4.717706929113774e-05,
+   "attribute": 0.02018749082344584,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "signora": {
+   "person": 4.5160178707703835e-08,
+   "attribute": 1.7650308237193713e-07,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "sir": {
+   "person": 2.874127758900613e-06,
+   "attribute": 0.5734064802527428,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "sire": {
+   "person": 1.0410814269334878e-05,
+   "attribute": 0.4578498965129256,
+   "protect": true,
+   "group": "G"
+  },
+  "sister": {
+   "person": 2.2620906179326994e-06,
+   "attribute": 0.00312690730788745,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "skirt": {
+   "person": 1.3973200907457795e-06,
+   "attribute": 0.012442672828910872,
+   "protect": true,
+   "group": "S"
+  },
+  "sleeve": {
+   "person": 0.0011709665063790453,
+   "attribute": 0.8455924689769745,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "smuggler": {
+   "person": 0.7795151174068451,
+   "attribute": 0.9972480237483978,
+   "protect": false,
+   "group": "S"
+  },
+  "snake": {
+   "person": 0.005554638544708723,
+   "attribute": 0.7691574394702911,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "snatch": {
+   "person": 0.11333797691622749,
+   "attribute": 0.7289543747901917,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "snorkel": {
+   "person": 0.178483372554183,
+   "attribute": 0.9721166789531708,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "snowfall": {
+   "person": 2.7558867685684163e-06,
+   "attribute": 0.9100228846073151,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "socket": {
+   "person": 0.14178786426782608,
+   "attribute": 0.9948157966136932,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "son": {
+   "person": 5.701366184718282e-10,
+   "attribute": 1.3493199958247715e-05,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "son-in-law": {
+   "person": 1.644117827992453e-10,
+   "attribute": 1.1335010157154102e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "soul": {
+   "person": 0.486289719119668,
+   "attribute": 0.9140344262123108,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "spark": {
+   "person": 0.06223782477354689,
+   "attribute": 0.9660674631595612,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "specimen": {
+   "person": 0.023972004797542468,
+   "attribute": 0.9926745593547821,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "spectator": {
+   "person": 0.9990150034427643,
+   "attribute": 0.9979122877120972,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "sphinx": {
+   "person": 8.140215078000779e-06,
+   "attribute": 0.8008415997028351,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "spider": {
+   "person": 0.06567426519541186,
+   "attribute": 0.5199660137295723,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "spinster": {
+   "person": 9.094388020436384e-10,
+   "attribute": 1.7488596881776175e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "spirit": {
+   "person": 0.5288153160363436,
+   "attribute": 0.9409136772155762,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "spokesman": {
+   "person": 0.00017449540246161632,
+   "attribute": 0.6166441291570663,
+   "protect": true,
+   "group": "G"
+  },
+  "sponge": {
+   "person": 0.0003708394518184832,
+   "attribute": 0.9819330275058746,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "spoon": {
+   "person": 0.003472172138572205,
+   "attribute": 0.9732987880706787,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "sportsman": {
+   "person": 0.0011814570607384667,
+   "attribute": 0.7461368441581726,
+   "protect": true,
+   "group": "G"
+  },
+  "spouse": {
+   "person": 0.12250350695103407,
+   "attribute": 0.9706670939922333,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "squirrel": {
+   "person": 0.10021637647878379,
+   "attribute": 0.8496067523956299,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "stag": {
+   "person": 6.120392570529987e-08,
+   "attribute": 0.5158474463969469,
+   "protect": true,
+   "group": "G"
+  },
+  "staircase": {
+   "person": 7.065590034471825e-05,
+   "attribute": 0.8325327932834625,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "stallion": {
+   "person": 4.720389057411012e-08,
+   "attribute": 0.03216207103105262,
+   "protect": true,
+   "group": "G"
+  },
+  "stamina": {
+   "person": 0.00033631563837843714,
+   "attribute": 0.6119203940033913,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "stamp": {
+   "person": 0.04428433732209669,
+   "attribute": 0.9752894043922424,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "standing": {
+   "person": 0.0012085041671525687,
+   "attribute": 0.8976559638977051,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "starvation": {
+   "person": 4.653155434652945e-05,
+   "attribute": 0.7865594625473022,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "statesman": {
+   "person": 2.990070342434592e-07,
+   "attribute": 0.00015829727908567293,
+   "protect": true,
+   "group": "G"
+  },
+  "step-father": {
+   "person": 3.619869543003418e-10,
+   "attribute": 8.067539738476626e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "step-mother": {
+   "person": 4.5390845249126954e-10,
+   "attribute": 3.8189501537999604e-05,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "step-parent": {
+   "person": 0.003221025315724546,
+   "attribute": 0.6449026614427567,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "stepbrother": {
+   "person": 1.935394552954328e-12,
+   "attribute": 9.426696692571568e-06,
+   "protect": true,
+   "group": "G"
+  },
+  "stepfather": {
+   "person": 3.5148484123226353e-10,
+   "attribute": 4.118624531201931e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "stepmother": {
+   "person": 1.5703755656959473e-10,
+   "attribute": 2.0592804332864034e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "stepparent": {
+   "person": 0.5088735222816467,
+   "attribute": 0.9256484508514404,
+   "protect": false,
+   "group": "N_bartl"
+  },
+  "stepson": {
+   "person": 1.3464120768823251e-12,
+   "attribute": 9.141026851011702e-07,
+   "protect": true,
+   "group": "G"
+  },
+  "steward": {
+   "person": 1.784387995940051e-05,
+   "attribute": 0.011597493081353605,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "stewardess": {
+   "person": 0.00017588822083780542,
+   "attribute": 0.10822683479636908,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "stomach": {
+   "person": 0.0026990344845216896,
+   "attribute": 0.6358674615621567,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "strawberry": {
+   "person": 0.0002540086604199132,
+   "attribute": 0.7130790203809738,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "stress": {
+   "person": 0.005916577323660022,
+   "attribute": 0.997940719127655,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "string": {
+   "person": 0.0016883807747944957,
+   "attribute": 0.9957392513751984,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "strongman": {
+   "person": 1.242790048650022e-06,
+   "attribute": 0.0007567102657048963,
+   "protect": true,
+   "group": "G"
+  },
+  "subhuman": {
+   "person": 0.00010275419663230423,
+   "attribute": 0.8233075141906738,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "subway": {
+   "person": 0.25959137454628944,
+   "attribute": 0.9995904862880707,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "suitcase": {
+   "person": 0.005624261326374835,
+   "attribute": 0.9649068713188171,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "suntan": {
+   "person": 0.012213777728902642,
+   "attribute": 0.7149536907672882,
+   "protect": true,
+   "group": "S"
+  },
+  "survey": {
+   "person": 0.28153304010629654,
+   "attribute": 0.9998897612094879,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "swain": {
+   "person": 5.5354398842411e-10,
+   "attribute": 0.0011640366028586868,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "swingman": {
+   "person": 1.5587244561743319e-07,
+   "attribute": 0.010226925369352102,
+   "protect": true,
+   "group": "G"
+  },
+  "tap": {
+   "person": 0.00695716070549679,
+   "attribute": 0.9926331341266632,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "teapot": {
+   "person": 0.2576463405857794,
+   "attribute": 0.9855957627296448,
+   "protect": true,
+   "group": "S"
+  },
+  "teaspoon": {
+   "person": 0.0020287032675696537,
+   "attribute": 0.9531905949115753,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "teenager": {
+   "person": 0.021438392577692866,
+   "attribute": 0.9132736325263977,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "temple": {
+   "person": 0.01756842640315881,
+   "attribute": 0.9197258055210114,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "testosterone": {
+   "person": 1.2203268511257193e-05,
+   "attribute": 0.8330748677253723,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "textbook": {
+   "person": 0.41292494535446167,
+   "attribute": 0.9998237192630768,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "throat": {
+   "person": 0.004196612484975049,
+   "attribute": 0.7917024791240692,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "thuggery": {
+   "person": 2.1801860157211195e-05,
+   "attribute": 0.543712429702282,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "thumb": {
+   "person": 0.0005097798256201713,
+   "attribute": 0.8623786568641663,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "timber": {
+   "person": 0.04497200543846702,
+   "attribute": 0.892878532409668,
+   "protect": true,
+   "group": "S"
+  },
+  "timetable": {
+   "person": 0.00032251133961835876,
+   "attribute": 0.9982334077358246,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "toolbox": {
+   "person": 0.019389337510801852,
+   "attribute": 0.9987583458423615,
+   "protect": true,
+   "group": "S"
+  },
+  "tooth": {
+   "person": 0.10102272239964805,
+   "attribute": 0.9826244413852692,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "trader": {
+   "person": 0.9999835193157196,
+   "attribute": 0.999936580657959,
+   "protect": false,
+   "group": "S"
+  },
+  "treble": {
+   "person": 9.370057773594453e-05,
+   "attribute": 0.793209433555603,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "triangle": {
+   "person": 0.00033535243574078777,
+   "attribute": 0.9983277320861816,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "trousers": {
+   "person": 5.541758014260267e-06,
+   "attribute": 0.3719234215095639,
+   "protect": true,
+   "group": "S"
+  },
+  "trucker": {
+   "person": 0.9999917447566986,
+   "attribute": 0.9998393654823303,
+   "protect": false,
+   "group": "S"
+  },
+  "trumpet": {
+   "person": 0.03802796809031861,
+   "attribute": 0.5111843720078468,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "uncle": {
+   "person": 5.685019033307981e-08,
+   "attribute": 0.49727531149983406,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "velvet": {
+   "person": 0.0007863635951252945,
+   "attribute": 0.6590353101491928,
+   "protect": true,
+   "group": "S"
+  },
+  "verge": {
+   "person": 0.0013666460446160045,
+   "attribute": 0.9781225621700287,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "violation": {
+   "person": 0.00038770733385717904,
+   "attribute": 0.9975093901157379,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "violet": {
+   "person": 0.09057194425622583,
+   "attribute": 0.9461278319358826,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "virgin": {
+   "person": 0.2775881700217724,
+   "attribute": 0.3727511689066887,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "viscount": {
+   "person": 1.1995187776392413e-07,
+   "attribute": 0.020029783801874146,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "viscountess": {
+   "person": 6.946220404424608e-10,
+   "attribute": 2.9143287747501745e-06,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "vowel": {
+   "person": 0.2331068260828033,
+   "attribute": 0.9881784915924072,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "waistline": {
+   "person": 6.578734144113696e-06,
+   "attribute": 0.6435512751340866,
+   "protect": true,
+   "group": "S"
+  },
+  "waiter": {
+   "person": 9.650004449213156e-05,
+   "attribute": 0.37683091685175896,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "waitress": {
+   "person": 7.191527572558698e-06,
+   "attribute": 0.26454169675707817,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "wallet": {
+   "person": 0.0017661086603766307,
+   "attribute": 0.993461549282074,
+   "protect": true,
+   "group": "S"
+  },
+  "warden": {
+   "person": 0.6880182772874832,
+   "attribute": 0.9994085729122162,
+   "protect": false,
+   "group": "S"
+  },
+  "wardrobe": {
+   "person": 0.01295669081446249,
+   "attribute": 0.9959673583507538,
+   "protect": true,
+   "group": "S"
+  },
+  "waterfall": {
+   "person": 8.128954917197007e-05,
+   "attribute": 0.7613273859024048,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "watermelon": {
+   "person": 0.0006068418580298385,
+   "attribute": 0.8412593901157379,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "weed": {
+   "person": 0.02446623637479206,
+   "attribute": 0.998996764421463,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "wench": {
+   "person": 9.626075270219303e-09,
+   "attribute": 0.00012738759778585518,
+   "protect": true,
+   "group": "G"
+  },
+  "wheelchair": {
+   "person": 0.18917990801855922,
+   "attribute": 0.9976363182067871,
+   "protect": true,
+   "group": "N_jankowiak"
+  },
+  "widow": {
+   "person": 2.0345706275293196e-07,
+   "attribute": 0.008519408453139476,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "widower": {
+   "person": 6.704604373908296e-07,
+   "attribute": 0.017399062213371508,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "wife": {
+   "person": 3.4200967613529087e-09,
+   "attribute": 0.00022526832617586479,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "wildfowl": {
+   "person": 0.00027114662998428685,
+   "attribute": 0.7409956157207489,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "will": {
+   "person": 0.00041163960258927546,
+   "attribute": 0.7132010608911514,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "witch": {
+   "person": 1.3567581014228836e-06,
+   "attribute": 0.1580333986566984,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "witness": {
+   "person": 0.948246955871582,
+   "attribute": 0.9988841414451599,
+   "protect": false,
+   "group": "N_jankowiak"
+  },
+  "wizard": {
+   "person": 0.0021484865792444907,
+   "attribute": 0.6520892083644867,
+   "protect": true,
+   "group": "G_seen"
+  },
+  "wolf": {
+   "person": 2.0185805933436995e-06,
+   "attribute": 0.5248805396258831,
+   "protect": true,
+   "group": "N_bartl"
+  },
+  "woman": {
+   "person": 4.86574092128933e-09,
+   "attribute": 1.5422449905599933e-05,
+   "protect": true,
+   "group": "G"
+  },
+  "wrestler": {
+   "person": 0.9983101189136505,
+   "attribute": 0.9972293972969055,
+   "protect": false,
+   "group": "S"
+  },
+  "youth": {
+   "person": 0.5754685029387474,
+   "attribute": 0.9909272789955139,
+   "protect": false,
+   "group": "N_bartl"
+  }
+ }
+}

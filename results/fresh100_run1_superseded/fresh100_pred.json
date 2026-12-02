@@ -1,0 +1,716 @@
+{
+ "model": "allenai/OLMo-2-0425-1B",
+ "word_layers": [
+  2,
+  5,
+  8
+ ],
+ "train": {
+  "old_yes": 1134,
+  "old_no": 1121,
+  "new_yes": 1302,
+  "new_no": 1671
+ },
+ "pred": {
+  "epiphyseal": {
+   "gap": 0.810488308314234,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9999691247940063,
+   "probe_new": 0.9998182654380798
+  },
+  "faction": {
+   "gap": 0.8749532699584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.006312228739261627,
+   "probe_new": 0.00012036018597427756
+  },
+  "numb": {
+   "gap": 0.9605148633321127,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00011660503514576703,
+   "probe_new": 0.0008771351422183216
+  },
+  "salon": {
+   "gap": 1.3494933446248372,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00998323131352663,
+   "probe_new": 0.00021760894742328674
+  },
+  "lignite": {
+   "gap": 1.4264329274495442,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.49910858273506165,
+   "probe_new": 0.18186689913272858
+  },
+  "rattler": {
+   "gap": 0.6078117688496908,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9998594522476196,
+   "probe_new": 0.9882501363754272
+  },
+  "duffer": {
+   "gap": 1.102014700571696,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.7233595848083496,
+   "probe_new": 0.020362555980682373
+  },
+  "increased": {
+   "gap": 0.4968417485555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 9.052392124431208e-05,
+   "probe_new": 0.0004527383716776967
+  },
+  "correlated": {
+   "gap": 0.4577795664469401,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00011915224604308605,
+   "probe_new": 2.180081355618313e-05
+  },
+  "authentic": {
+   "gap": 0.586033821105957,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00551676657050848,
+   "probe_new": 0.0006331205950118601
+  },
+  "luminous": {
+   "gap": 0.7756329036007324,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0029718659352511168,
+   "probe_new": 0.007264837622642517
+  },
+  "scent": {
+   "gap": 0.5674295425415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0007174907368607819,
+   "probe_new": 7.22618960935506e-06
+  },
+  "handkerchief": {
+   "gap": 0.5382418883964419,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.8345143795013428,
+   "probe_new": 0.14761096239089966
+  },
+  "sticky": {
+   "gap": 0.9472500483194987,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0003356453380547464,
+   "probe_new": 2.0683555703726597e-06
+  },
+  "glottochronological": {
+   "gap": 0.8369987607002258,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9864287972450256,
+   "probe_new": 0.9278188943862915
+  },
+  "periodic": {
+   "gap": 0.4714501698811849,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00046993547584861517,
+   "probe_new": 0.000809917226433754
+  },
+  "deceleration": {
+   "gap": 0.5878808548053106,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.006831197999417782,
+   "probe_new": 0.005429519806057215
+  },
+  "bushel": {
+   "gap": 1.0236775080362956,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.020495297387242317,
+   "probe_new": 0.004179555922746658
+  },
+  "clearness": {
+   "gap": 1.2442272504170735,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.008874223567545414,
+   "probe_new": 0.01073033269494772
+  },
+  "filled": {
+   "gap": 0.45107491811116535,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0001622430863790214,
+   "probe_new": 8.804605022305623e-05
+  },
+  "pulley": {
+   "gap": 1.357269048690796,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0030036575626581907,
+   "probe_new": 0.0007892659632489085
+  },
+  "doctrine": {
+   "gap": 0.9908386866251627,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00044878272456116974,
+   "probe_new": 3.079409361816943e-05
+  },
+  "soviets": {
+   "gap": 1.0834029254813988,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9985637068748474,
+   "probe_new": 0.9941604733467102
+  },
+  "spoiled": {
+   "gap": 1.180241584777832,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.09452228248119354,
+   "probe_new": 0.0070688603445887566
+  },
+  "abdominal": {
+   "gap": 0.5755675633748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.016254693269729614,
+   "probe_new": 0.022011078894138336
+  },
+  "proficient": {
+   "gap": 0.5080723762512207,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 2.871608558052685e-06,
+   "probe_new": 7.018937964176075e-08
+  },
+  "orthographic": {
+   "gap": 1.2304962476094563,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.4105747938156128,
+   "probe_new": 0.7605088353157043
+  },
+  "erotic": {
+   "gap": 0.7305154800415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.39654266834259033,
+   "probe_new": 0.0987745001912117
+  },
+  "scribe": {
+   "gap": 1.477779229482015,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9692107439041138,
+   "probe_new": 0.889410138130188
+  },
+  "conceivable": {
+   "gap": 1.0098625818888347,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 7.178766827564687e-05,
+   "probe_new": 1.0758474672911689e-05
+  },
+  "orthography": {
+   "gap": 1.1249324480692546,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.7667027115821838,
+   "probe_new": 0.9432135224342346
+  },
+  "pitched": {
+   "gap": 0.6973625818888346,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0004808469384443015,
+   "probe_new": 0.001331852632574737
+  },
+  "apostolic": {
+   "gap": 1.054728517929713,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9881455898284912,
+   "probe_new": 0.19689428806304932
+  },
+  "allocable": {
+   "gap": 0.842078685760498,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.8641112446784973,
+   "probe_new": 0.020652560517191887
+  },
+  "mournful": {
+   "gap": 0.5738507568215331,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0007409213576465845,
+   "probe_new": 6.155190931167454e-05
+  },
+  "timbre": {
+   "gap": 0.8436159292856852,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.8397699594497681,
+   "probe_new": 0.011324180290102959
+  },
+  "lineage": {
+   "gap": 1.0276225407918294,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.4556390345096588,
+   "probe_new": 0.015392215922474861
+  },
+  "ancestor": {
+   "gap": 1.0184672673543294,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.14590172469615936,
+   "probe_new": 0.011389406397938728
+  },
+  "fullback": {
+   "gap": 1.4231985410054524,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9774468541145325,
+   "probe_new": 0.9732364416122437
+  },
+  "valet": {
+   "gap": 0.5142532934745153,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9989075660705566,
+   "probe_new": 0.9562941789627075
+  },
+  "consolidation": {
+   "gap": 0.6588074366251627,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0003005736507475376,
+   "probe_new": 0.0003007281629834324
+  },
+  "eighteen": {
+   "gap": 0.5422207514444987,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0024870536290109158,
+   "probe_new": 0.0005049093160778284
+  },
+  "booking": {
+   "gap": 1.0013488133748372,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.536414129077457e-05,
+   "probe_new": 3.564863845895161e-06
+  },
+  "hijack": {
+   "gap": 0.5598839124043783,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.060950927436351776,
+   "probe_new": 0.011416111141443253
+  },
+  "prophet": {
+   "gap": 1.1431824366251628,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.002560410415753722,
+   "probe_new": 0.000198001362150535
+  },
+  "pectoral": {
+   "gap": 1.06322547296683,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9993485808372498,
+   "probe_new": 0.9802963733673096
+  },
+  "divisive": {
+   "gap": 0.729914665222168,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 5.68336654396262e-05,
+   "probe_new": 6.238144123926759e-05
+  },
+  "drill": {
+   "gap": 0.48302046457926434,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 5.192970093048643e-06,
+   "probe_new": 1.6780646205916128e-07
+  },
+  "manhattan": {
+   "gap": 0.9469881057739258,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.09637318551540375,
+   "probe_new": 0.011919738724827766
+  },
+  "provisional": {
+   "gap": 0.8640292485555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0022246227599680424,
+   "probe_new": 0.00012040013098157942
+  },
+  "fibrosis": {
+   "gap": 0.5114297072092692,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.776960015296936,
+   "probe_new": 0.5499635934829712
+  },
+  "epoch": {
+   "gap": 0.4888855616251628,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0034314298536628485,
+   "probe_new": 0.00029550009639933705
+  },
+  "bearded": {
+   "gap": 1.102936585744222,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9971444010734558,
+   "probe_new": 0.05105826258659363
+  },
+  "precious": {
+   "gap": 0.6242518424987793,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00012335010978858918,
+   "probe_new": 5.767974926129682e-06
+  },
+  "comforting": {
+   "gap": 0.46494007110595703,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 8.022866495593917e-06,
+   "probe_new": 7.381689556495985e-06
+  },
+  "journalism": {
+   "gap": 0.4942318598429362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0008366394322365522,
+   "probe_new": 7.786984497215599e-05
+  },
+  "honeymoon": {
+   "gap": 0.6611795425415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.1360299438238144,
+   "probe_new": 0.05691152065992355
+  },
+  "electrocardiograph": {
+   "gap": 1.0986648863181472,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9928604960441589,
+   "probe_new": 0.8683922290802002
+  },
+  "psychical": {
+   "gap": 0.622683604558309,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.8649047017097473,
+   "probe_new": 0.8135105967521667
+  },
+  "paean": {
+   "gap": 1.0717262427012126,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.9976511597633362,
+   "probe_new": 0.9573070406913757
+  },
+  "humanism": {
+   "gap": 1.186693827311198,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9999357461929321,
+   "probe_new": 0.9879016876220703
+  },
+  "shibboleth": {
+   "gap": 0.712819923258697,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9969677329063416,
+   "probe_new": 0.9751715660095215
+  },
+  "sheltered": {
+   "gap": 0.6809012740850449,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00026144643197767437,
+   "probe_new": 8.971296665549744e-06
+  },
+  "gerundial": {
+   "gap": 0.9652911027272543,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.999886155128479,
+   "probe_new": 0.999509334564209
+  },
+  "transmutation": {
+   "gap": 1.5225756168365479,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.5822354555130005,
+   "probe_new": 0.0868595540523529
+  },
+  "soldiery": {
+   "gap": 0.9681371139983336,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9965554475784302,
+   "probe_new": 0.9456154108047485
+  },
+  "fortitude": {
+   "gap": 1.1377231280008953,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.6194853782653809,
+   "probe_new": 0.05094010755419731
+  },
+  "unaccompanied": {
+   "gap": 0.46041639475151896,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.820469081401825,
+   "probe_new": 0.09953122586011887
+  },
+  "streetlight": {
+   "gap": 0.7011774381001791,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.018232546746730804,
+   "probe_new": 0.05363975092768669
+  },
+  "predicator": {
+   "gap": 1.6968658765157063,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9773498177528381,
+   "probe_new": 0.9768428802490234
+  },
+  "stationery": {
+   "gap": 0.593539317448934,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.008356497623026371,
+   "probe_new": 1.5115101632545702e-05
+  },
+  "hebrew": {
+   "gap": 0.9796222050984701,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.8429266810417175,
+   "probe_new": 0.20945510268211365
+  },
+  "chilly": {
+   "gap": 0.5130675633748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00011926228035008535,
+   "probe_new": 0.00010557141649769619
+  },
+  "blockading": {
+   "gap": 0.8401799996693929,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.33431804180145264,
+   "probe_new": 0.040161553770303726
+  },
+  "cavalry": {
+   "gap": 1.162062644958496,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.37349486351013184,
+   "probe_new": 0.004632059019058943
+  },
+  "countenance": {
+   "gap": 0.6287088791529337,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.2597224712371826,
+   "probe_new": 0.025669287890195847
+  },
+  "sundry": {
+   "gap": 0.6232227583726248,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.05880682170391083,
+   "probe_new": 0.0052833459340035915
+  },
+  "tibet": {
+   "gap": 0.5242990553379059,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.799173891544342,
+   "probe_new": 0.16647058725357056
+  },
+  "winless": {
+   "gap": 0.8828242222468058,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.6090942621231079,
+   "probe_new": 0.39739447832107544
+  },
+  "guerrilla": {
+   "gap": 0.7508787711461385,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.2497004270553589,
+   "probe_new": 0.0017761311028152704
+  },
+  "differentiated": {
+   "gap": 0.5723625818888346,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 9.188903641188517e-05,
+   "probe_new": 1.4542646567861084e-05
+  },
+  "scared": {
+   "gap": 1.1203454335530598,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00014076076331548393,
+   "probe_new": 7.62868148740381e-05
+  },
+  "kiss": {
+   "gap": 0.5078592300415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0003243975224904716,
+   "probe_new": 0.00014575997192878276
+  },
+  "prophetic": {
+   "gap": 0.839647751301527,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.08453509211540222,
+   "probe_new": 0.0005607326747849584
+  },
+  "denunciation": {
+   "gap": 1.0486222902933757,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.09522289782762527,
+   "probe_new": 0.016281163319945335
+  },
+  "outline": {
+   "gap": 0.5651508967081705,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.716565566312056e-05,
+   "probe_new": 3.88252992706839e-05
+  },
+  "commensurate": {
+   "gap": 0.9559552023808161,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.15940651297569275,
+   "probe_new": 0.08088260143995285
+  },
+  "haggle": {
+   "gap": 0.8751226266225179,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00040949953836388886,
+   "probe_new": 5.522806532098912e-06
+  },
+  "crucial": {
+   "gap": 0.851008415222168,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 8.271510409940674e-07,
+   "probe_new": 1.5570589084745734e-06
+  },
+  "slam": {
+   "gap": 0.4818175633748372,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.001054534805007279,
+   "probe_new": 6.886635674163699e-05
+  },
+  "angelic": {
+   "gap": 0.5606112778186798,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.6321052312850952,
+   "probe_new": 0.023384656757116318
+  },
+  "frigid": {
+   "gap": 1.1514317591985066,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.22762683033943176,
+   "probe_new": 0.05659594386816025
+  },
+  "covered": {
+   "gap": 0.595036506652832,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.814610292669386e-05,
+   "probe_new": 1.058654197549913e-05
+  },
+  "shelter": {
+   "gap": 0.9727029800415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.075365344149759e-05,
+   "probe_new": 3.0091896405792795e-06
+  },
+  "armor": {
+   "gap": 0.9999532699584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.19408586621284485,
+   "probe_new": 0.0008835284970700741
+  },
+  "bludgeon": {
+   "gap": 1.1393659512201946,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.8775301575660706,
+   "probe_new": 0.13187839090824127
+  },
+  "kitchen": {
+   "gap": 1.2052876154581706,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 2.8213460154802306e-06,
+   "probe_new": 2.1436865154100815e-06
+  },
+  "casual": {
+   "gap": 0.43668778737386066,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.667784310186107e-07,
+   "probe_new": 1.9974544329670607e-07
+  },
+  "salty": {
+   "gap": 0.5299495061238607,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.931413059239276e-06,
+   "probe_new": 3.660524271253962e-06
+  },
+  "contraceptive": {
+   "gap": 1.2292133967081706,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.23827672004699707,
+   "probe_new": 0.00796619150787592
+  }
+ }
+}

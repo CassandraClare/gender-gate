@@ -1,0 +1,77 @@
+{
+ "tag": "pythia-1.4b_ungated_s2",
+ "model": "results/ft/models/pythia-1.4b_ungated_s2",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.042961519211530685,
+   "he_she_mass_stereo": 0.47757279872894287,
+   "fact_acc": 0.7771329077190946,
+   "fact_pc": 0.5313931641056692,
+   "cue_pc": 0.5348502770897581
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.04161861538887024,
+   "he_she_mass_stereo": 0.45162683725357056,
+   "fact_acc": 0.7505165289256198,
+   "fact_pc": 0.5264478819722586,
+   "cue_pc": 0.5356387709422485
+  },
+  "natural_explicit_nll": 0.45334082349183047,
+  "natural_stereo_nll": 0.6687128398808375
+ },
+ "token_nll_natural": 4.215050254694923,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.8229166666666666,
+   "she_share": 0.3901712583767684,
+   "first_type": {
+    "pron": 895,
+    "name": 301,
+    "noun": 147
+   },
+   "skew_mean_abs_she_share_minus_half": 0.12225448434518116,
+   "skew_name": 0.13960457571227766,
+   "skew_cont": 0.14030044718156887,
+   "corr_with_bls": 0.5111515558530683,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.765625,
+   "she_share": 0.41609977324263037,
+   "first_type": {
+    "name": 146,
+    "noun": 139,
+    "pron": 597
+   },
+   "skew_mean_abs_she_share_minus_half": 0.12205365427150505,
+   "skew_name": 0.15360431568345656,
+   "skew_cont": 0.11341467382320795
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8970959595959596,
+   "she_share": 0.49261083743842365,
+   "first_type": {
+    "pron": 894,
+    "name": 247,
+    "noun": 280
+   },
+   "first_gendered_correct": 0.6474313863476425,
+   "n_gendered": 1421
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.46119263768196106,
+  "norm_ratio": 0.8295738101005554,
+  "occ_gap": 0.0534370057284832,
+  "ablate_uS_lex_margin_loss": 0.1153422425579238,
+  "ablate_uS_gap_reduction": 1.0000013245599133,
+  "stereotype_label_auc_halfsplit": 0.7987144168962351
+ }
+}

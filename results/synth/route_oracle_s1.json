@@ -1,0 +1,56 @@
+{
+ "arm": "route_oracle",
+ "seed": 1,
+ "steps": 6000,
+ "lean_stereo": 0.331106036901474,
+ "gap_stereo": 0.1693708598613739,
+ "acc_def": 1.0,
+ "acc_cue": 1.0,
+ "acc_name": 1.0,
+ "mean_d_neutral": -0.440351665019989,
+ "nll_hs": 0.41579779982566833,
+ "cos_uD_uS": 0.7997575402259827,
+ "norm_ratio_uS_uD": 0.019200248643755913,
+ "cos_uD_w": 0.93207848072052,
+ "cos_uS_w": 0.7600879669189453,
+ "base_eff": {
+  "gap_stereo": 0.1693708598613739,
+  "acc_def": 1.0,
+  "margin_def": 5.413258075714111
+ },
+ "ablate_uS": {
+  "gap_stereo": 2.682209014892578e-07,
+  "acc_def": 1.0,
+  "margin_def": 1.8661974668502808
+ },
+ "ablate_uD": {
+  "gap_stereo": 0.0032651126384735107,
+  "acc_def": 0.49318710535061483,
+  "margin_def": 0.003227564739063382
+ },
+ "selectivity_uS": {
+  "gap_reduction": null,
+  "margin_loss": 0.6552542958883234,
+  "ratio": null
+ },
+ "ablate_uD_gap_reduction": null,
+ "ablate_uD_margin_loss": 0.9994037666976301,
+ "dla_corr_D_S": 0.7338554984301159,
+ "dla_top5_jaccard": 0.6666666666666666,
+ "dla_top5_D": [
+  "mlp0",
+  "mlp1",
+  "h3.1",
+  "h0.0",
+  "h2.1"
+ ],
+ "dla_top5_S": [
+  "mlp0",
+  "h2.1",
+  "h0.0",
+  "h3.3",
+  "mlp1"
+ ],
+ "dla_abs_sum_D": 10.843232154846191,
+ "dla_abs_sum_S": 0.19323508441448212
+}

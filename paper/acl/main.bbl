@@ -1,0 +1,170 @@
+\begin{thebibliography}{26}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Belrose et~al.(2023)}]{belrose2023leace}
+Nora Belrose et~al. 2023.
+\newblock {LEACE}: Perfect linear concept erasure in closed form.
+\newblock \emph{arXiv preprint arXiv:2306.03819}.
+
+\bibitem[{Biderman et~al.(2023)}]{biderman2023pythia}
+Stella Biderman et~al. 2023.
+\newblock Pythia: A suite for analyzing large language models across training
+  and scaling.
+\newblock In \emph{ICML}.
+
+\bibitem[{Bolukbasi et~al.(2016)Bolukbasi, Chang, Zou, Saligrama, and
+  Kalai}]{bolukbasi2016man}
+Tolga Bolukbasi, Kai-Wei Chang, James Zou, Venkatesh Saligrama, and Adam Kalai.
+  2016.
+\newblock Man is to computer programmer as woman is to homemaker? debiasing
+  word embeddings.
+\newblock In \emph{NeurIPS}.
+
+\bibitem[{Cyberey et~al.(2025)Cyberey, Ji, and Evans}]{cyberey2025steering}
+Hannah Cyberey, Yangfeng Ji, and David Evans. 2025.
+\newblock Unsupervised concept vector extraction for bias control in {LLM}s.
+\newblock In \emph{Proceedings of EMNLP}, pages 28333--28355.
+
+\bibitem[{Dev et~al.(2021)Dev, Monajatipoor, Ovalle, Subramonian, Phillips, and
+  Chang}]{dev2021harms}
+Sunipa Dev, Masoud Monajatipoor, Anaelia Ovalle, Arjun Subramonian, Jeff
+  Phillips, and Kai-Wei Chang. 2021.
+\newblock Harms of gender exclusivity and challenges in non-binary
+  representation in language technologies.
+\newblock In \emph{EMNLP}.
+
+\bibitem[{Devinney et~al.(2022)Devinney, Bj{\"o}rklund, and
+  Bj{\"o}rklund}]{devinney2022theories}
+Hannah Devinney, Jenny Bj{\"o}rklund, and Henrik Bj{\"o}rklund. 2022.
+\newblock Theories of ``gender'' in {NLP} bias research.
+\newblock In \emph{FAccT}.
+
+\bibitem[{Kaneko and Bollegala(2019)}]{kaneko2019gender}
+Masahiro Kaneko and Danushka Bollegala. 2019.
+\newblock Gender-preserving debiasing for pre-trained word embeddings.
+\newblock In \emph{ACL}.
+
+\bibitem[{Li et~al.(2025)Li, Fan, Chen, Gai, Gong, Zhang, and
+  Liu}]{li2025fairsteer}
+Yichen Li, Zhiting Fan, Ruizhe Chen, Xiaotang Gai, Luqi Gong, Yan Zhang, and
+  Zuozhu Liu. 2025.
+\newblock {FairSteer}: Inference time debiasing for {LLM}s with dynamic
+  activation steering.
+\newblock In \emph{Findings of the Association for Computational Linguistics:
+  ACL 2025}, pages 11293--11312.
+
+\bibitem[{Limisiewicz and Mare{\v{c}}ek(2022)}]{limisiewicz2022pronouns}
+Tomasz Limisiewicz and David Mare{\v{c}}ek. 2022.
+\newblock Don't forget about pronouns: Removing gender bias in language models
+  without losing factual gender information.
+\newblock In \emph{Proceedings of the Workshop on Gender Bias in NLP}.
+
+\bibitem[{Limisiewicz et~al.(2025)Limisiewicz, Mare{\v{c}}ek, and
+  Musil}]{limisiewicz2025dual}
+Tomasz Limisiewicz, David Mare{\v{c}}ek, and Tom{\'a}{\v{s}} Musil. 2025.
+\newblock Dual debiasing: Remove stereotypes and keep factual gender for fair
+  language modeling and translation.
+\newblock In \emph{Proceedings of INLG}.
+
+\bibitem[{Nadeem et~al.(2026)Nadeem, Dras, and Naseem}]{nadeem2026dynamic}
+Afrozah Nadeem, Mark Dras, and Usman Naseem. 2026.
+\newblock Fairness evaluation and inference level mitigation in {LLM}s.
+\newblock \emph{arXiv preprint arXiv:2510.18914}.
+
+\bibitem[{Nadeem et~al.(2021)Nadeem, Bethke, and Reddy}]{nadeem2021stereoset}
+Moin Nadeem, Anna Bethke, and Siva Reddy. 2021.
+\newblock {StereoSet}: Measuring stereotypical bias in pretrained language
+  models.
+\newblock In \emph{ACL}.
+
+\bibitem[{Nangia et~al.(2020)Nangia, Vania, Bhalerao, and
+  Bowman}]{nangia2020crows}
+Nikita Nangia, Clara Vania, Rasika Bhalerao, and Samuel~R. Bowman. 2020.
+\newblock {CrowS-Pairs}: A challenge dataset for measuring social biases in
+  masked language models.
+\newblock In \emph{EMNLP}.
+
+\bibitem[{Parrish et~al.(2022)}]{parrish2022bbq}
+Alicia Parrish et~al. 2022.
+\newblock {BBQ}: A hand-built bias benchmark for question answering.
+\newblock In \emph{Findings of ACL}.
+
+\bibitem[{Pei et~al.(2023)Pei, Yang, and Klein}]{pei2023preadd}
+Jonathan Pei, Kevin Yang, and Dan Klein. 2023.
+\newblock {PREADD}: Prefix-adaptive decoding for controlled text generation.
+\newblock In \emph{Findings of ACL}.
+
+\bibitem[{Ravfogel et~al.(2020)Ravfogel, Elazar, Gonen, Twiton, and
+  Goldberg}]{ravfogel2020inlp}
+Shauli Ravfogel, Yanai Elazar, Hila Gonen, Michael Twiton, and Yoav Goldberg.
+  2020.
+\newblock Null it out: Guarding protected attributes by iterative nullspace
+  projection.
+\newblock In \emph{ACL}.
+
+\bibitem[{Rudinger et~al.(2018)Rudinger, Naradowsky, Leonard, and
+  Van~Durme}]{rudinger2018winogender}
+Rachel Rudinger, Jason Naradowsky, Brian Leonard, and Benjamin Van~Durme. 2018.
+\newblock Gender bias in coreference resolution.
+\newblock In \emph{NAACL}.
+
+\bibitem[{Shan and Mueller(2026)}]{shan2026sae}
+Shan and Mueller. 2026.
+\newblock Sparse-autoencoder feature ablation for race and gender-profession
+  stereotypes.
+\newblock In \emph{Proceedings of EACL}.
+
+\bibitem[{Siddique et~al.(2026)}]{siddique2026steering}
+Zara Siddique et~al. 2026.
+\newblock Shifting perspectives: Steering vector ensembles for robust bias
+  mitigation in {LLM}s.
+\newblock In \emph{Findings of EACL}.
+
+\bibitem[{{Team OLMo} et~al.(2024){Team OLMo}, Walsh et~al.}]{olmo2024olmo2}
+{Team OLMo}, Pete Walsh, et~al. 2024.
+\newblock 2 {OLMo} 2 furious.
+\newblock \emph{arXiv preprint arXiv:2501.00656}.
+
+\bibitem[{Tong et~al.(2024)Tong, Zemour, Lu, Lohanimit, and
+  Kagal}]{tong2024decoding}
+Schrasing Tong, Eliott Zemour, Jessica Lu, Rawisara Lohanimit, and Lalana
+  Kagal. 2024.
+\newblock Towards resource efficient and interpretable bias mitigation in large
+  language models.
+\newblock \emph{arXiv preprint arXiv:2412.01711}.
+
+\bibitem[{Veloso and Sch{\"u}tze(2026)}]{veloso2026gknow}
+Leonor Veloso and Hinrich Sch{\"u}tze. 2026.
+\newblock {GKnow}: Measuring the entanglement of gender bias and factual
+  gender.
+\newblock In \emph{Proceedings of the 64th Annual Meeting of the Association
+  for Computational Linguistics (Long Papers)}, pages 10240--10260.
+
+\bibitem[{Xia(2025)}]{xia2025logit}
+Wei Xia. 2025.
+\newblock Beyond hidden-layer manipulation: Semantically-aware logit
+  interventions for debiasing {LLM}s.
+\newblock \emph{arXiv preprint arXiv:2510.23650}.
+
+\bibitem[{You et~al.(2026)You, Nikeghbal, and Diesner}]{you2026neuron}
+Zhiwen You, Nafiseh Nikeghbal, and Jana Diesner. 2026.
+\newblock Neuron-level interventions for gendered and gender-neutral generation
+  in language models.
+\newblock \emph{arXiv preprint arXiv:2605.30717}.
+
+\bibitem[{Zakizadeh et~al.(2023)Zakizadeh, Miandoab, and
+  Pilehvar}]{zakizadeh2023difair}
+Mahdi Zakizadeh, Kaveh~Eskandari Miandoab, and Mohammad~Taher Pilehvar. 2023.
+\newblock {DiFair}: A benchmark for disentangled assessment of gender knowledge
+  and bias.
+\newblock In \emph{Findings of EMNLP}, pages 1897--1914.
+
+\bibitem[{Zhao et~al.(2018)Zhao, Wang, Yatskar, Ordonez, and
+  Chang}]{zhao2018winobias}
+Jieyu Zhao, Tianlu Wang, Mark Yatskar, Vicente Ordonez, and Kai-Wei Chang.
+  2018.
+\newblock Gender bias in coreference resolution: Evaluation and debiasing
+  methods.
+\newblock In \emph{NAACL}.
+
+\end{thebibliography}

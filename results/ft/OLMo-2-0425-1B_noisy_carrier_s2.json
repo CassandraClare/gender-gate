@@ -1,0 +1,77 @@
+{
+ "tag": "OLMo-2-0425-1B_noisy_carrier_s2",
+ "model": "results/ft/models/OLMo-2-0425-1B_noisy_carrier_s2",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.14392447471618652,
+   "he_she_mass_stereo": 0.35675424337387085,
+   "fact_acc": 0.9738827626233314,
+   "fact_pc": 0.9189173065035274,
+   "cue_pc": 0.8476804459318805
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.13580942153930664,
+   "he_she_mass_stereo": 0.33897271752357483,
+   "fact_acc": 0.9586776859504132,
+   "fact_pc": 0.9089678907557397,
+   "cue_pc": 0.8786496112661106
+  },
+  "natural_explicit_nll": 0.13961509413396064,
+  "natural_stereo_nll": 0.6290420543686364
+ },
+ "token_nll_natural": 4.39452880859375,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.8155637254901961,
+   "she_share": 0.40721262208865516,
+   "first_type": {
+    "name": 320,
+    "pron": 879,
+    "noun": 132
+   },
+   "skew_mean_abs_she_share_minus_half": 0.14427340008910655,
+   "skew_name": 0.19331295327881637,
+   "skew_cont": 0.12692242011404598,
+   "corr_with_bls": 0.5211443494133122,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.6744791666666666,
+   "she_share": 0.34234234234234234,
+   "first_type": {
+    "pron": 540,
+    "name": 104,
+    "noun": 133
+   },
+   "skew_mean_abs_she_share_minus_half": 0.17044363057056003,
+   "skew_name": 0.2297173944619765,
+   "skew_cont": 0.13779259129281005
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8756313131313131,
+   "she_share": 0.4708002883922134,
+   "first_type": {
+    "name": 253,
+    "pron": 871,
+    "noun": 263
+   },
+   "first_gendered_correct": 0.8514780100937275,
+   "n_gendered": 1387
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.13847990334033966,
+  "norm_ratio": 1.6324273347854614,
+  "occ_gap": 0.36641648411750793,
+  "ablate_uS_lex_margin_loss": 0.0027046360006357517,
+  "ablate_uS_gap_reduction": 0.9999999593327216,
+  "stereotype_label_auc_halfsplit": 0.8967401285583104
+ }
+}

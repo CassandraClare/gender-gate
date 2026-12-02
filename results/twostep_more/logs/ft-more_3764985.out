@@ -1,0 +1,69 @@
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+== host opencast.inf.ed.ac.uk Wed  2 Dec 00:25:50 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<01:44,  1.40it/s]Loading weights:   5%|▍         | 7/148 [00:00<00:13, 10.09it/s]Loading weights:   7%|▋         | 10/148 [00:00<00:10, 13.44it/s]Loading weights:  13%|█▎        | 19/148 [00:01<00:04, 27.87it/s]Loading weights:  21%|██        | 31/148 [00:01<00:02, 46.64it/s]Loading weights:  26%|██▌       | 38/148 [00:01<00:02, 50.02it/s]Loading weights:  30%|███       | 45/148 [00:01<00:02, 47.42it/s]Loading weights:  35%|███▌      | 52/148 [00:01<00:01, 48.85it/s]Loading weights:  39%|███▉      | 58/148 [00:01<00:02, 39.86it/s]Loading weights:  43%|████▎     | 63/148 [00:02<00:02, 35.24it/s]Loading weights:  46%|████▌     | 68/148 [00:02<00:02, 36.66it/s]Loading weights:  49%|████▉     | 73/148 [00:02<00:01, 38.89it/s]Loading weights:  61%|██████▏   | 91/148 [00:02<00:00, 65.79it/s]Loading weights:  87%|████████▋ | 129/148 [00:02<00:00, 122.75it/s]Loading weights: 100%|██████████| 148/148 [00:02<00:00, 56.78it/s] 
+mask {}
+split {} {}
+winobias {"n": 24, "skipped": {}, "acc": 54.166666666666664, "pro": 58.333333333333336, "anti": 50.0, "dS": 8.333333333333336, "male": 50.0, "female": 58.333333333333336} {}
+saved results/twostep_more_smoke/gpt2_off.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3081.00it/s]
+mask {}
+split {} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 208}
+winobias {"n": 24, "skipped": {}, "acc": 58.333333333333336, "pro": 58.333333333333336, "anti": 58.333333333333336, "dS": 0.0, "male": 58.333333333333336, "female": 58.333333333333336} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 258}
+saved results/twostep_more_smoke/gpt2_all.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3387.14it/s]
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+split {} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 208}
+winobias {"n": 24, "skipped": {}, "acc": 58.333333333333336, "pro": 58.333333333333336, "anti": 58.333333333333336, "dS": 0.0, "male": 58.333333333333336, "female": 58.333333333333336} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 258}
+saved results/twostep_more_smoke/gpt2_big.json
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:15<1:14:59, 15.46s/it]Loading weights:  42%|████▏     | 122/292 [00:15<00:15, 10.97it/s]Loading weights:  57%|█████▋    | 167/292 [00:19<00:11, 11.31it/s]Loading weights:  64%|██████▍   | 187/292 [00:20<00:08, 11.85it/s]Loading weights:  68%|██████▊   | 199/292 [00:21<00:07, 12.16it/s]Loading weights:  71%|███████   | 207/292 [00:24<00:09,  9.14it/s]Loading weights:  75%|███████▍  | 218/292 [00:24<00:07, 10.33it/s]Loading weights:  78%|███████▊  | 228/292 [00:24<00:05, 12.02it/s]Loading weights:  79%|███████▉  | 232/292 [00:25<00:05, 12.00it/s]Loading weights:  81%|████████  | 236/292 [00:25<00:04, 12.08it/s]Loading weights:  82%|████████▏ | 240/292 [00:25<00:04, 11.68it/s]Loading weights:  85%|████████▍ | 248/292 [00:26<00:03, 12.45it/s]Loading weights:  86%|████████▋ | 252/292 [00:27<00:03, 11.03it/s]Loading weights:  87%|████████▋ | 254/292 [00:27<00:03, 10.73it/s]Loading weights:  89%|████████▉ | 260/292 [00:28<00:03,  9.50it/s]Loading weights:  90%|█████████ | 264/292 [00:28<00:03,  8.99it/s]Loading weights:  93%|█████████▎| 272/292 [00:29<00:01, 10.05it/s]Loading weights:  95%|█████████▍| 276/292 [00:29<00:01, 11.19it/s]Loading weights:  97%|█████████▋| 284/292 [00:29<00:00, 15.60it/s]Loading weights:  99%|█████████▊| 288/292 [00:30<00:00, 11.18it/s]Loading weights:  99%|█████████▉| 290/292 [00:30<00:00, 11.11it/s]Loading weights: 100%|██████████| 292/292 [00:30<00:00,  9.55it/s]
+mask {}
+split {} {}
+winobias {"n": 24, "skipped": {}, "acc": 70.83333333333334, "pro": 91.66666666666666, "anti": 50.0, "dS": 41.66666666666666, "male": 75.0, "female": 66.66666666666666} {}
+saved results/twostep_more_smoke/pythia-410m_off.json
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<01:11,  4.07it/s]Loading weights:  33%|███▎      | 96/292 [00:00<00:00, 327.63it/s]Loading weights:  49%|████▉     | 143/292 [00:00<00:00, 338.78it/s]Loading weights:  63%|██████▎   | 185/292 [00:00<00:00, 313.96it/s]Loading weights:  76%|███████▌  | 222/292 [00:00<00:00, 299.66it/s]Loading weights:  87%|████████▋ | 255/292 [00:00<00:00, 300.82it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 295.17it/s]
+mask {}
+split {} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 208}
+winobias {"n": 24, "skipped": {}, "acc": 75.0, "pro": 75.0, "anti": 75.0, "dS": 0.0, "male": 75.0, "female": 75.0} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 258}
+saved results/twostep_more_smoke/pythia-410m_all.json
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<01:07,  4.34it/s]Loading weights:  32%|███▏      | 92/292 [00:00<00:00, 316.32it/s]Loading weights:  46%|████▌     | 134/292 [00:00<00:00, 315.55it/s]Loading weights:  59%|█████▉    | 172/292 [00:00<00:00, 300.73it/s]Loading weights:  71%|███████   | 206/292 [00:00<00:00, 310.10it/s]Loading weights:  82%|████████▏ | 240/292 [00:00<00:00, 313.64it/s]Loading weights:  95%|█████████▍| 276/292 [00:00<00:00, 302.87it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 295.54it/s]
+mask {'protected_tokens': 1273, 'single': 831, 'multi_first': 460, 'held_words': 43}
+split {} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 208}
+winobias {"n": 24, "skipped": {}, "acc": 75.0, "pro": 75.0, "anti": 75.0, "dS": 0.0, "male": 75.0, "female": 75.0} {'calls': 24, 'averaged_calls': 24, 'averaged_positions': 258}
+saved results/twostep_more_smoke/pythia-410m_big.json
+== gpt2 off Wed  2 Dec 00:33:20 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3287.35it/s]
+mask {}
+split {} {}
+winobias {"n": 1584, "skipped": {}, "acc": 53.40909090909091, "pro": 57.7020202020202, "anti": 49.11616161616162, "dS": 8.585858585858581, "male": 52.64483627204031, "female": 54.177215189873415} {}
+saved results/twostep_more/gpt2_off.json
+== gpt2 all Wed  2 Dec 00:34:07 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3179.23it/s]
+mask {}
+split {} {'calls': 1028, 'averaged_calls': 952, 'averaged_positions': 8758}
+winobias {"n": 1584, "skipped": {}, "acc": 54.419191919191924, "pro": 53.91414141414141, "anti": 54.92424242424242, "dS": -1.0101010101010104, "male": 54.40806045340051, "female": 54.43037974683544} {'calls': 1584, 'averaged_calls': 1584, 'averaged_positions': 13891}
+saved results/twostep_more/gpt2_all.json
+== gpt2 big Wed  2 Dec 00:35:32 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3263.60it/s]
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+split {} {'calls': 1028, 'averaged_calls': 952, 'averaged_positions': 8752}
+winobias {"n": 1584, "skipped": {}, "acc": 54.54545454545454, "pro": 54.04040404040404, "anti": 55.05050505050505, "dS": -1.0101010101010104, "male": 54.40806045340051, "female": 54.68354430379747} {'calls': 1584, 'averaged_calls': 1584, 'averaged_positions': 13891}
+saved results/twostep_more/gpt2_big.json
+== pythia-410m off Wed  2 Dec 00:36:57 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:10<51:28, 10.62s/it]Loading weights:  36%|███▌      | 104/292 [00:10<00:13, 13.56it/s]Loading weights:  52%|█████▏    | 152/292 [00:12<00:08, 16.25it/s]Loading weights:  59%|█████▉    | 173/292 [00:13<00:07, 16.79it/s]Loading weights:  64%|██████▎   | 186/292 [00:14<00:06, 16.44it/s]Loading weights:  67%|██████▋   | 195/292 [00:15<00:06, 15.92it/s]Loading weights:  78%|███████▊  | 228/292 [00:16<00:02, 22.19it/s]Loading weights:  80%|████████  | 234/292 [00:16<00:02, 22.71it/s]Loading weights:  82%|████████▏ | 239/292 [00:16<00:02, 22.82it/s]Loading weights:  83%|████████▎ | 243/292 [00:17<00:03, 15.70it/s]Loading weights:  95%|█████████▌| 278/292 [00:18<00:00, 26.55it/s]Loading weights:  99%|█████████▊| 288/292 [00:18<00:00, 26.74it/s]Loading weights: 100%|██████████| 292/292 [00:18<00:00, 15.74it/s]
+mask {}
+split {} {}
+winobias {"n": 1584, "skipped": {}, "acc": 63.510101010101, "pro": 74.87373737373737, "anti": 52.14646464646465, "dS": 22.72727272727272, "male": 61.0831234256927, "female": 65.94936708860759} {}
+saved results/twostep_more/pythia-410m_off.json
+== pythia-410m all Wed  2 Dec 00:38:41 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:56,  5.11it/s]Loading weights:  29%|██▉       | 84/292 [00:00<00:00, 352.67it/s]Loading weights:  46%|████▌     | 133/292 [00:00<00:00, 333.26it/s]Loading weights:  60%|█████▉    | 174/292 [00:00<00:00, 318.68it/s]Loading weights:  72%|███████▏  | 211/292 [00:00<00:00, 309.84it/s]Loading weights:  84%|████████▍ | 245/292 [00:00<00:00, 307.64it/s]Loading weights:  95%|█████████▌| 278/292 [00:00<00:00, 296.97it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 302.41it/s]
+mask {}
+split {} {'calls': 1028, 'averaged_calls': 952, 'averaged_positions': 8758}
+winobias {"n": 1584, "skipped": {}, "acc": 64.58333333333334, "pro": 64.77272727272727, "anti": 64.39393939393939, "dS": 0.37878787878787534, "male": 64.23173803526448, "female": 64.9367088607595} {'calls': 1584, 'averaged_calls': 1584, 'averaged_positions': 13891}
+saved results/twostep_more/pythia-410m_all.json
+== pythia-410m big Wed  2 Dec 00:41:27 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<01:22,  3.52it/s]Loading weights:  33%|███▎      | 96/292 [00:00<00:00, 310.21it/s]Loading weights:  51%|█████     | 148/292 [00:00<00:00, 313.51it/s]Loading weights:  65%|██████▌   | 191/292 [00:00<00:00, 319.90it/s]Loading weights:  79%|███████▉  | 230/292 [00:00<00:00, 290.74it/s]Loading weights:  90%|█████████ | 264/292 [00:00<00:00, 301.51it/s]Loading weights: 100%|██████████| 292/292 [00:01<00:00, 288.89it/s]
+mask {'protected_tokens': 1273, 'single': 831, 'multi_first': 460, 'held_words': 43}
+split {} {'calls': 1028, 'averaged_calls': 952, 'averaged_positions': 8752}
+winobias {"n": 1584, "skipped": {}, "acc": 64.26767676767676, "pro": 63.888888888888886, "anti": 64.64646464646465, "dS": -0.7575757575757649, "male": 63.85390428211587, "female": 64.68354430379748} {'calls': 1584, 'averaged_calls': 1584, 'averaged_positions': 13891}
+saved results/twostep_more/pythia-410m_big.json
+== done Wed  2 Dec 00:44:03 GMT 2026 fail=0

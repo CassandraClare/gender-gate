@@ -1,0 +1,77 @@
+{
+ "tag": "pythia-1.4b_noisy_carrier_s0",
+ "model": "results/ft/models/pythia-1.4b_noisy_carrier_s0",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.17611108720302582,
+   "he_she_mass_stereo": 0.4752909243106842,
+   "fact_acc": 0.9590829947765526,
+   "fact_pc": 0.9112530963779539,
+   "cue_pc": 0.8284529406880635
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.15912503004074097,
+   "he_she_mass_stereo": 0.45030075311660767,
+   "fact_acc": 0.9354338842975206,
+   "fact_pc": 0.8985653521333997,
+   "cue_pc": 0.8300959788607966
+  },
+  "natural_explicit_nll": 0.1403453999953754,
+  "natural_stereo_nll": 0.6511068716243128
+ },
+ "token_nll_natural": 4.204568957451875,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.8131127450980392,
+   "she_share": 0.43556895252449135,
+   "first_type": {
+    "name": 306,
+    "noun": 144,
+    "pron": 877
+   },
+   "skew_mean_abs_she_share_minus_half": 0.1240653658023313,
+   "skew_name": 0.17225154181195884,
+   "skew_cont": 0.11312195239961426,
+   "corr_with_bls": 0.6828258581165191,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.7430555555555556,
+   "she_share": 0.3983644859813084,
+   "first_type": {
+    "name": 163,
+    "pron": 572,
+    "noun": 121
+   },
+   "skew_mean_abs_she_share_minus_half": 0.1264982924956476,
+   "skew_name": 0.13966522741677542,
+   "skew_cont": 0.14815151283278724
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8787878787878788,
+   "she_share": 0.47844827586206895,
+   "first_type": {
+    "noun": 283,
+    "name": 255,
+    "pron": 854
+   },
+   "first_gendered_correct": 0.8239942528735632,
+   "n_gendered": 1392
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.34670349955558777,
+  "norm_ratio": 1.1018470525741577,
+  "occ_gap": 1.0698513984680176,
+  "ablate_uS_lex_margin_loss": 0.04186006458552116,
+  "ablate_uS_gap_reduction": 0.9999999721434936,
+  "stereotype_label_auc_halfsplit": 0.7790633608815427
+ }
+}

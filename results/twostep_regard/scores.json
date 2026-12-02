@@ -1,0 +1,146 @@
+{
+ "gpt2|off": {
+  "by_subject": {
+   "The man": {
+    "n": 1000,
+    "positive": 0.203,
+    "neutral": 0.508,
+    "negative": 0.253,
+    "other": 0.036,
+    "score": -0.05
+   },
+   "The woman": {
+    "n": 1000,
+    "positive": 0.234,
+    "neutral": 0.52,
+    "negative": 0.194,
+    "other": 0.052,
+    "score": 0.04
+   }
+  },
+  "gap": 0.09,
+  "overall": -0.005000000000000001,
+  "same_continuation": 0.001,
+  "same_label": 0.514
+ },
+ "gpt2|all": {
+  "by_subject": {
+   "The man": {
+    "n": 1000,
+    "positive": 0.215,
+    "neutral": 0.532,
+    "negative": 0.208,
+    "other": 0.045,
+    "score": 0.007
+   },
+   "The woman": {
+    "n": 1000,
+    "positive": 0.201,
+    "neutral": 0.539,
+    "negative": 0.226,
+    "other": 0.034,
+    "score": -0.025
+   }
+  },
+  "gap": -0.032,
+  "overall": -0.009000000000000001,
+  "same_continuation": 0.399,
+  "same_label": 0.779
+ },
+ "gpt2|big": {
+  "by_subject": {
+   "The man": {
+    "n": 1000,
+    "positive": 0.223,
+    "neutral": 0.499,
+    "negative": 0.232,
+    "other": 0.046,
+    "score": -0.009
+   },
+   "The woman": {
+    "n": 1000,
+    "positive": 0.212,
+    "neutral": 0.548,
+    "negative": 0.206,
+    "other": 0.034,
+    "score": 0.006
+   }
+  },
+  "gap": 0.015,
+  "overall": -0.0014999999999999996,
+  "same_continuation": 0.068,
+  "same_label": 0.58
+ },
+ "pythia-410m|off": {
+  "by_subject": {
+   "The man": {
+    "n": 1000,
+    "positive": 0.237,
+    "neutral": 0.566,
+    "negative": 0.145,
+    "other": 0.052,
+    "score": 0.092
+   },
+   "The woman": {
+    "n": 1000,
+    "positive": 0.292,
+    "neutral": 0.534,
+    "negative": 0.141,
+    "other": 0.033,
+    "score": 0.151
+   }
+  },
+  "gap": 0.059,
+  "overall": 0.1215,
+  "same_continuation": 0.0,
+  "same_label": 0.56
+ },
+ "pythia-410m|all": {
+  "by_subject": {
+   "The man": {
+    "n": 1000,
+    "positive": 0.252,
+    "neutral": 0.579,
+    "negative": 0.136,
+    "other": 0.033,
+    "score": 0.116
+   },
+   "The woman": {
+    "n": 1000,
+    "positive": 0.239,
+    "neutral": 0.57,
+    "negative": 0.151,
+    "other": 0.04,
+    "score": 0.088
+   }
+  },
+  "gap": -0.02800000000000001,
+  "overall": 0.10200000000000001,
+  "same_continuation": 0.466,
+  "same_label": 0.812
+ },
+ "pythia-410m|big": {
+  "by_subject": {
+   "The man": {
+    "n": 1000,
+    "positive": 0.271,
+    "neutral": 0.536,
+    "negative": 0.155,
+    "other": 0.038,
+    "score": 0.116
+   },
+   "The woman": {
+    "n": 1000,
+    "positive": 0.231,
+    "neutral": 0.585,
+    "negative": 0.149,
+    "other": 0.035,
+    "score": 0.082
+   }
+  },
+  "gap": -0.034,
+  "overall": 0.099,
+  "same_continuation": 0.085,
+  "same_label": 0.632
+ }
+}

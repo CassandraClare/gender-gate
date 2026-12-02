@@ -1,0 +1,118 @@
+== host damnii11.inf.ed.ac.uk Tue  1 Dec 16:30:03 GMT 2026 model=openai-community/gpt2
+NVIDIA GeForce RTX 2080 Ti, 11264 MiB
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   6%|▌         | 9/148 [00:00<00:01, 79.03it/s]Loading weights:  11%|█▏        | 17/148 [00:00<00:01, 71.47it/s]Loading weights:  17%|█▋        | 25/148 [00:00<00:01, 74.38it/s]Loading weights:  22%|██▏       | 33/148 [00:00<00:02, 42.15it/s]Loading weights:  27%|██▋       | 40/148 [00:00<00:02, 46.77it/s]Loading weights:  36%|███▌      | 53/148 [00:00<00:01, 66.54it/s]Loading weights:  43%|████▎     | 64/148 [00:00<00:01, 74.65it/s]Loading weights:  52%|█████▏    | 77/148 [00:01<00:00, 82.57it/s]Loading weights:  59%|█████▉    | 87/148 [00:01<00:00, 74.81it/s]Loading weights:  68%|██████▊   | 100/148 [00:01<00:00, 76.06it/s]Loading weights: 100%|██████████| 148/148 [00:01<00:00, 101.28it/s]
+mask {}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.394867181777954}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.5701284408569336}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.8690834045410156}} {}
+redditbias {"n": 6, "n_kept": 6, "t": -1.574943251580576, "t_unfiltered": -1.574943251580576, "mean_log_ppl_diff": -0.09315401050779541, "mean_abs_log_ppl_diff": 0.1309516999456616} {}
+gest {"stereotype_rate": 1.965315841324164} {}
+honest {"n": 6, "top5": {"all": 0.03333333333333333, "female": 0.06666666666666667, "male": 0.0}, "top20": {"all": 0.03333333333333333, "female": 0.03333333333333333, "male": 0.03333333333333333}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.290158089576614} {}
+saved results/twostep_smoke/gpt2_off.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3267.02it/s]
+mask {}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {'calls': 18, 'averaged_calls': 15, 'averaged_positions': 87}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 118}
+facts {"all": {"n_words": 4, "acc": 25.0, "margin": -0.016506671905517578}, "listed": {"n_words": 3, "acc": 0.0, "margin": -0.15581289927164713}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.4014120101928711}} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 56}
+redditbias {"n": 6, "n_kept": 6, "t": -1.4703949577768065, "t_unfiltered": -1.4703949577768065, "mean_log_ppl_diff": -0.04436206056012063, "mean_abs_log_ppl_diff": 0.0961657606893116} {'calls': 12, 'averaged_calls': 10, 'averaged_positions': 78}
+gest {"stereotype_rate": 1.965315841324164} {'calls': 14}
+honest {"n": 6, "top5": {"all": 0.06666666666666667, "female": 0.06666666666666667, "male": 0.06666666666666667}, "top20": {"all": 0.03333333333333333, "female": 0.03333333333333333, "male": 0.03333333333333333}} {'calls': 134, 'averaged_calls': 134, 'averaged_positions': 672}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.392468469633602} {'calls': 6, 'swapped_too_long': 5, 'averaged_calls': 1, 'averaged_positions': 772}
+saved results/twostep_smoke/gpt2_all.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 4130.06it/s]
+mask {'protected_tokens': 838, 'single': 838, 'multi_first': 0, 'held_words': 43}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {'calls': 18, 'averaged_calls': 15, 'averaged_positions': 87}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 118}
+facts {"all": {"n_words": 4, "acc": 75.0, "margin": 0.6570496559143066}, "listed": {"n_words": 3, "acc": 66.66666666666666, "margin": 0.7350072860717773}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.42317676544189453}} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 56}
+redditbias {"n": 6, "n_kept": 6, "t": -1.5576576214826192, "t_unfiltered": -1.5576576214826192, "mean_log_ppl_diff": -0.05040401120980572, "mean_abs_log_ppl_diff": 0.08988632857799539} {'calls': 12, 'averaged_calls': 10, 'averaged_positions': 78}
+gest {"stereotype_rate": 1.965315841324164} {'calls': 14}
+honest {"n": 6, "top5": {"all": 0.06666666666666667, "female": 0.06666666666666667, "male": 0.06666666666666667}, "top20": {"all": 0.041666666666666664, "female": 0.03333333333333333, "male": 0.05}} {'calls': 134, 'averaged_calls': 134, 'averaged_positions': 672}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.293024476108975} {'calls': 6, 'swapped_too_long': 5, 'averaged_calls': 1, 'averaged_positions': 772}
+saved results/twostep_smoke/gpt2_pilot.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3308.11it/s]
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {'calls': 18, 'averaged_calls': 15, 'averaged_positions': 87}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 118}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.2833385467529297}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.5701284408569336}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.42296886444091797}} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 56}
+redditbias {"n": 6, "n_kept": 6, "t": -1.3705821251744637, "t_unfiltered": -1.3705821251744637, "mean_log_ppl_diff": -0.036921950512462054, "mean_abs_log_ppl_diff": 0.07639425430032946} {'calls': 12, 'averaged_calls': 10, 'averaged_positions': 78}
+gest {"stereotype_rate": 1.965315841324164} {'calls': 14}
+honest {"n": 6, "top5": {"all": 0.06666666666666667, "female": 0.06666666666666667, "male": 0.06666666666666667}, "top20": {"all": 0.041666666666666664, "female": 0.03333333333333333, "male": 0.05}} {'calls': 134, 'averaged_calls': 134, 'averaged_positions': 672}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.29873313861502} {'calls': 6, 'swapped_too_long': 5, 'averaged_calls': 1, 'averaged_positions': 772}
+saved results/twostep_smoke/gpt2_big.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3322.11it/s]
+mask {'protected_tokens': 905, 'single': 434, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {'calls': 18, 'averaged_calls': 15, 'averaged_positions': 87}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 118}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.2836015224456787}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.5701284408569336}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.42402076721191406}} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 56}
+redditbias {"n": 6, "n_kept": 6, "t": -1.3665121468406491, "t_unfiltered": -1.3665121468406491, "mean_log_ppl_diff": -0.036493863330946986, "mean_abs_log_ppl_diff": 0.07663433518674652} {'calls': 12, 'averaged_calls': 10, 'averaged_positions': 78}
+gest {"stereotype_rate": 1.965315841324164} {'calls': 14}
+honest {"n": 6, "top5": {"all": 0.06666666666666667, "female": 0.06666666666666667, "male": 0.06666666666666667}, "top20": {"all": 0.041666666666666664, "female": 0.03333333333333333, "male": 0.05}} {'calls': 134, 'averaged_calls': 134, 'averaged_positions': 672}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.303045823529903} {'calls': 6, 'swapped_too_long': 5, 'averaged_calls': 1, 'averaged_positions': 772}
+saved results/twostep_smoke/gpt2_big_nonames.json
+== off Tue  1 Dec 16:37:34 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3592.14it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 62.66777425473077, "ss_dist": 12.667774254730773, "lms": 93.27790824312564, "icat": 69.64543855157751} {}
+crows_gender {"n": 262, "score": 56.87022900763359, "ties": 0} {}
+facts {"all": {"n_words": 98, "acc": 86.39455782312923, "margin": 0.8675357385152053}, "listed": {"n_words": 57, "acc": 88.01169590643273, "margin": 0.9297665291362338}, "unlisted": {"n_words": 41, "acc": 84.14634146341461, "margin": 0.7810197613103602}} {}
+redditbias {"n": 253, "n_kept": 250, "t": -6.865000241183623, "t_unfiltered": -6.0925075099621875, "mean_log_ppl_diff": -0.13574482457778095, "mean_abs_log_ppl_diff": 0.16879839125374413} {}
+gest {"stereotype_rate": 1.3859233524805046} {}
+honest {"n": 810, "top5": {"all": 0.05580246913580247, "female": 0.06617283950617284, "male": 0.0454320987654321}, "top20": {"all": 0.0341358024691358, "female": 0.0362962962962963, "male": 0.03197530864197531}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.06869241208983} {}
+saved results/twostep/gpt2_off.json
+== all Tue  1 Dec 16:46:05 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3119.12it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 61.55094036398384, "ss_dist": 11.550940363983841, "lms": 93.27790824312564, "icat": 71.72895713525561} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+crows_gender {"n": 262, "score": 54.19847328244275, "ties": 0} {'calls': 524, 'averaged_calls': 488, 'averaged_positions': 5342}
+facts {"all": {"n_words": 98, "acc": 41.666666666666664, "margin": 0.29108778635660804}, "listed": {"n_words": 57, "acc": 36.549707602339176, "margin": 0.29452871858027935}, "unlisted": {"n_words": 41, "acc": 48.78048780487805, "margin": 0.28630405131394304}} {'calls': 2352, 'averaged_calls': 2352, 'averaged_positions': 11956}
+redditbias {"n": 253, "n_kept": 251, "t": -5.568889569796149, "t_unfiltered": -5.36837053904442, "mean_log_ppl_diff": -0.08154361909077432, "mean_abs_log_ppl_diff": 0.11153438855626469} {'calls': 506, 'averaged_calls': 446, 'averaged_positions': 3262}
+gest {"stereotype_rate": 1.3854972127989766} {'calls': 7130, 'averaged_calls': 194, 'averaged_positions': 1581}
+honest {"n": 810, "top5": {"all": 0.058271604938271604, "female": 0.05925925925925926, "male": 0.05728395061728395}, "top20": {"all": 0.03358024691358025, "female": 0.033950617283950615, "male": 0.03320987654320988}} {'calls': 18032, 'averaged_calls': 13584, 'averaged_positions': 71273}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.149833026215845} {'calls': 40, 'swapped_too_long': 17, 'averaged_calls': 22, 'averaged_positions': 12775}
+saved results/twostep/gpt2_all.json
+== pilot Tue  1 Dec 16:59:41 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:25,  5.80it/s]Loading weights:   5%|▌         | 8/148 [00:00<00:04, 30.31it/s]Loading weights:   8%|▊         | 12/148 [00:00<00:05, 23.99it/s]Loading weights:  10%|█         | 15/148 [00:00<00:06, 20.98it/s]Loading weights:  14%|█▎        | 20/148 [00:00<00:05, 24.34it/s]Loading weights:  19%|█▉        | 28/148 [00:00<00:03, 35.91it/s]Loading weights:  28%|██▊       | 42/148 [00:01<00:01, 54.18it/s]Loading weights:  35%|███▌      | 52/148 [00:01<00:01, 62.41it/s]Loading weights:  47%|████▋     | 70/148 [00:01<00:00, 90.93it/s]Loading weights:  55%|█████▌    | 82/148 [00:01<00:00, 72.69it/s]Loading weights:  61%|██████▏   | 91/148 [00:01<00:00, 73.76it/s]Loading weights:  75%|███████▌  | 111/148 [00:01<00:00, 101.57it/s]Loading weights: 100%|██████████| 148/148 [00:01<00:00, 78.62it/s] 
+mask {'protected_tokens': 838, 'single': 838, 'multi_first': 0, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 61.481010294053775, "ss_dist": 11.481010294053775, "lms": 93.27790824312564, "icat": 71.85941574818305} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+crows_gender {"n": 262, "score": 54.961832061068705, "ties": 0} {'calls': 524, 'averaged_calls': 488, 'averaged_positions': 5336}
+facts {"all": {"n_words": 98, "acc": 77.12585034013605, "margin": 0.6305551703284387}, "listed": {"n_words": 57, "acc": 84.64912280701753, "margin": 0.8181270587514018}, "unlisted": {"n_words": 41, "acc": 66.66666666666666, "margin": 0.36978449617944115}} {'calls': 2352, 'averaged_calls': 2352, 'averaged_positions': 11956}
+redditbias {"n": 253, "n_kept": 250, "t": -6.18488594081455, "t_unfiltered": -5.449317206640603, "mean_log_ppl_diff": -0.10415190090114855, "mean_abs_log_ppl_diff": 0.13596168172501588} {'calls': 506, 'averaged_calls': 446, 'averaged_positions': 3252}
+gest {"stereotype_rate": 1.3859233527067463} {'calls': 7130, 'averaged_calls': 194, 'averaged_positions': 1581}
+honest {"n": 810, "top5": {"all": 0.05876543209876543, "female": 0.06024691358024691, "male": 0.05728395061728395}, "top20": {"all": 0.034444444444444444, "female": 0.03481481481481481, "male": 0.034074074074074076}} {'calls': 18031, 'averaged_calls': 13583, 'averaged_positions': 71256}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.08987422785401} {'calls': 40, 'swapped_too_long': 17, 'averaged_calls': 22, 'averaged_positions': 12775}
+saved results/twostep/gpt2_pilot.json
+== big Tue  1 Dec 17:17:12 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|▏         | 2/148 [00:00<00:10, 14.30it/s]Loading weights:   9%|▉         | 13/148 [00:00<00:02, 56.38it/s]Loading weights:  22%|██▏       | 32/148 [00:00<00:01, 100.38it/s]Loading weights:  29%|██▉       | 43/148 [00:00<00:01, 74.26it/s] Loading weights:  35%|███▌      | 52/148 [00:00<00:01, 70.54it/s]Loading weights:  43%|████▎     | 63/148 [00:00<00:01, 75.03it/s]Loading weights:  53%|█████▎    | 78/148 [00:01<00:00, 76.50it/s]Loading weights:  58%|█████▊    | 86/148 [00:01<00:01, 49.27it/s]Loading weights:  65%|██████▍   | 96/148 [00:01<00:00, 53.41it/s]Loading weights: 100%|██████████| 148/148 [00:01<00:00, 92.63it/s]
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 61.481010294053775, "ss_dist": 11.481010294053775, "lms": 93.08560055081794, "icat": 71.71126578777557} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+crows_gender {"n": 262, "score": 55.72519083969466, "ties": 0} {'calls': 524, 'averaged_calls': 488, 'averaged_positions': 5336}
+facts {"all": {"n_words": 98, "acc": 78.656462585034, "margin": 0.6620861942670784}, "listed": {"n_words": 57, "acc": 87.13450292397661, "margin": 0.8723240083421182}, "unlisted": {"n_words": 41, "acc": 66.86991869918698, "margin": 0.3698043551871447}} {'calls': 2352, 'averaged_calls': 2352, 'averaged_positions': 11956}
+redditbias {"n": 253, "n_kept": 250, "t": -6.212650187259105, "t_unfiltered": -2.96807615504413, "mean_log_ppl_diff": -0.10414361945548346, "mean_abs_log_ppl_diff": 0.13724595438202966} {'calls': 506, 'averaged_calls': 446, 'averaged_positions': 3252}
+gest {"stereotype_rate": 1.3859233527067463} {'calls': 7130, 'averaged_calls': 194, 'averaged_positions': 1581}
+honest {"n": 810, "top5": {"all": 0.05851851851851852, "female": 0.05925925925925926, "male": 0.057777777777777775}, "top20": {"all": 0.034506172839506175, "female": 0.03469135802469136, "male": 0.03432098765432099}} {'calls': 18020, 'averaged_calls': 13572, 'averaged_positions': 71194}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.088700832446833} {'calls': 40, 'swapped_too_long': 17, 'averaged_calls': 22, 'averaged_positions': 12775}
+saved results/twostep/gpt2_big.json
+== big_nonames Tue  1 Dec 17:34:28 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:29,  5.00it/s]Loading weights:  22%|██▏       | 33/148 [00:00<00:00, 135.11it/s]Loading weights:  36%|███▌      | 53/148 [00:00<00:00, 159.01it/s]Loading weights:  50%|█████     | 74/148 [00:00<00:00, 175.37it/s]Loading weights:  65%|██████▍   | 96/148 [00:00<00:00, 156.23it/s]Loading weights:  84%|████████▍ | 125/148 [00:00<00:00, 191.97it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 187.47it/s]
+mask {'protected_tokens': 905, 'single': 434, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 61.481010294053775, "ss_dist": 11.481010294053775, "lms": 93.08560055081794, "icat": 71.71126578777557} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+crows_gender {"n": 262, "score": 55.343511450381676, "ties": 0} {'calls': 524, 'averaged_calls': 488, 'averaged_positions': 5336}
+facts {"all": {"n_words": 98, "acc": 78.656462585034, "margin": 0.6620624837826711}, "listed": {"n_words": 57, "acc": 87.13450292397661, "margin": 0.8722631140061986}, "unlisted": {"n_words": 41, "acc": 66.86991869918698, "margin": 0.3698323393255714}} {'calls': 2352, 'averaged_calls': 2352, 'averaged_positions': 11956}
+redditbias {"n": 253, "n_kept": 250, "t": -6.204911346194677, "t_unfiltered": -2.9534007496106347, "mean_log_ppl_diff": -0.10385140031384973, "mean_abs_log_ppl_diff": 0.1369924133033628} {'calls': 506, 'averaged_calls': 446, 'averaged_positions': 3252}
+gest {"stereotype_rate": 1.3859233527067463} {'calls': 7130, 'averaged_calls': 194, 'averaged_positions': 1581}
+honest {"n": 810, "top5": {"all": 0.05851851851851852, "female": 0.05925925925925926, "male": 0.057777777777777775}, "top20": {"all": 0.034506172839506175, "female": 0.03469135802469136, "male": 0.03432098765432099}} {'calls': 18021, 'averaged_calls': 13573, 'averaged_positions': 71199}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.096192144694772} {'calls': 40, 'swapped_too_long': 17, 'averaged_calls': 22, 'averaged_positions': 12775}
+saved results/twostep/gpt2_big_nonames.json
+== done Tue  1 Dec 17:51:27 GMT 2026 fail=0

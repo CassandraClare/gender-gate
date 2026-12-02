@@ -1,0 +1,77 @@
+{
+ "tag": "OLMo-2-0425-1B_noisy_carrier_s1",
+ "model": "results/ft/models/OLMo-2-0425-1B_noisy_carrier_s1",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.16908924281597137,
+   "he_she_mass_stereo": 0.3568716049194336,
+   "fact_acc": 0.9782356355194428,
+   "fact_pc": 0.9146372342126058,
+   "cue_pc": 0.8376854166032658
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.17267799377441406,
+   "he_she_mass_stereo": 0.339499831199646,
+   "fact_acc": 0.9648760330578512,
+   "fact_pc": 0.9040760162448566,
+   "cue_pc": 0.8702152992423425
+  },
+  "natural_explicit_nll": 0.14136006213382962,
+  "natural_stereo_nll": 0.6204694585145861
+ },
+ "token_nll_natural": 4.397402621633638,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.7971813725490197,
+   "she_share": 0.4189085318985396,
+   "first_type": {
+    "name": 299,
+    "pron": 844,
+    "noun": 158
+   },
+   "skew_mean_abs_she_share_minus_half": 0.12335949045177505,
+   "skew_name": 0.1550136866108456,
+   "skew_cont": 0.11341240522608453,
+   "corr_with_bls": 0.6282531364843048,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.6753472222222222,
+   "she_share": 0.38046272493573263,
+   "first_type": {
+    "noun": 133,
+    "pron": 536,
+    "name": 109
+   },
+   "skew_mean_abs_she_share_minus_half": 0.12936833875020304,
+   "skew_name": 0.21158038244435304,
+   "skew_cont": 0.12419804103829546
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.860479797979798,
+   "she_share": 0.48642699926632427,
+   "first_type": {
+    "pron": 847,
+    "name": 240,
+    "noun": 276
+   },
+   "first_gendered_correct": 0.8246515040352165,
+   "n_gendered": 1363
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.1590256690979004,
+  "norm_ratio": 1.6612187623977661,
+  "occ_gap": 0.6820155382156372,
+  "ablate_uS_lex_margin_loss": 0.0064665873202958135,
+  "ablate_uS_gap_reduction": 0.9999999126051513,
+  "stereotype_label_auc_halfsplit": 0.8970156106519743
+ }
+}

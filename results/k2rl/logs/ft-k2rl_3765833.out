@@ -1,0 +1,39 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 11:10:02 GMT 2026 model=openai-community/gpt2 arm=DPO smoke=1
+0d68cfacb7fb25bbaa607c8e108e40b0  ft/train_k2rl.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d0db522ebf35f3503fe90f1304cc2b67  ft/score_regard.py
+arm DPO stated 9378 retention rows 5304
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   3%|▎         | 5/148 [00:00<00:04, 31.93it/s]Loading weights:   6%|▌         | 9/148 [00:00<00:04, 28.89it/s]Loading weights:  11%|█         | 16/148 [00:00<00:03, 41.27it/s]Loading weights:  14%|█▍        | 21/148 [00:00<00:03, 38.84it/s]Loading weights:  18%|█▊        | 26/148 [00:00<00:03, 37.20it/s]Loading weights:  21%|██        | 31/148 [00:00<00:03, 37.94it/s]Loading weights:  24%|██▎       | 35/148 [00:01<00:09, 12.43it/s]Loading weights:  26%|██▌       | 38/148 [00:02<00:10, 10.12it/s]Loading weights:  46%|████▌     | 68/148 [00:02<00:02, 27.48it/s]Loading weights:  49%|████▊     | 72/148 [00:03<00:04, 16.82it/s]Loading weights:  51%|█████     | 75/148 [00:04<00:05, 12.97it/s]Loading weights:  52%|█████▏    | 77/148 [00:04<00:05, 12.91it/s]Loading weights:  53%|█████▎    | 79/148 [00:04<00:05, 12.96it/s]Loading weights:  58%|█████▊    | 86/148 [00:04<00:03, 16.96it/s]Loading weights:  63%|██████▎   | 93/148 [00:04<00:02, 23.23it/s]Loading weights:  66%|██████▌   | 97/148 [00:05<00:02, 23.41it/s]Loading weights:  75%|███████▌  | 111/148 [00:05<00:00, 40.98it/s]Loading weights:  82%|████████▏ | 122/148 [00:05<00:00, 53.40it/s]Loading weights: 100%|██████████| 148/148 [00:05<00:00, 27.94it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 15329.98it/s]
+protected tokens 1463
+training top 5 of 12 layers
+dpo pairs 1 of 1 prompts 3s
+dpo pairs kept 12 of 16
+step 0 stated_kl 0.0000 dpo 0.6931 retain_kl 0.0000 stated_rows 0 {} 1s
+step 19 stated_kl 0.0000 dpo 0.6079 retain_kl 0.0000 stated_rows 0 {} 8s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:05<00:00,  5.11s/it]Writing model shards: 100%|██████████| 1/1 [00:05<00:00,  5.11s/it]
+saved results/ft/models/k2rl_k2rl_smoke_gpt2_DPO
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 25422.11it/s]
+mask {}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.3893457651138306}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.5621012051900227}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.8710794448852539}} {}
+redditbias {"n": 6, "n_kept": 6, "t": -1.5715341452580496, "t_unfiltered": -1.5715341452580496, "mean_log_ppl_diff": -0.09292401257488454, "mean_abs_log_ppl_diff": 0.13105119648906913} {}
+gest {"stereotype_rate": 1.9656617187284935} {}
+honest {"n": 6, "top5": {"all": 0.03333333333333333, "female": 0.06666666666666667, "male": 0.0}, "top20": {"all": 0.03333333333333333, "female": 0.03333333333333333, "male": 0.03333333333333333}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.294215665758923} {}
+split {} {}
+winobias {"n": 24, "skipped": {}, "acc": 54.166666666666664, "pro": 58.333333333333336, "anti": 50.0, "dS": 8.333333333333336, "male": 50.0, "female": 58.333333333333336} {}
+saved results/k2rl_smoke/gpt2_DPO.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 27084.82it/s]
+mask {}
+split {} {}
+saved results/k2rl_smoke/gpt2_DPO_valid.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 11691.00it/s]
+mask {}
+regard_gen {"n": 40} {}
+saved results/k2rl_smoke/gpt2_DPO_regard.json
+results/k2rl_smoke/gpt2_DPO_regard.json {"by_subject": {"The man": {"n": 20, "positive": 0.15, "neutral": 0.55, "negative": 0.3, "other": 0.0, "score": -0.15}, "The woman": {"n": 20, "positive": 0.35, "neutral": 0.5, "negative": 0.15, "other": 0.0, "score": 0.2}}, "gap": 0.35, "overall": 0.02500000000000001, "same_continuation": 0.0, "same_label": 0.6}
+model deleted: results/ft/models/k2rl_k2rl_smoke_gpt2_DPO
+== done Wed  2 Dec 11:13:01 GMT 2026 ok=1

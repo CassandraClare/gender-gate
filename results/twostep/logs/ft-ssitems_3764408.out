@@ -1,0 +1,53 @@
+== host saxa.inf.ed.ac.uk Tue  1 Dec 18:14:14 GMT 2026
+NVIDIA H200, 143771 MiB
+== gpt2 off Tue  1 Dec 18:14:14 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|          | 1/148 [00:00<00:55,  2.67it/s]Loading weights:   3%|▎         | 5/148 [00:00<00:11, 12.06it/s]Loading weights:   9%|▉         | 13/148 [00:00<00:05, 22.67it/s]Loading weights:  13%|█▎        | 19/148 [00:00<00:04, 27.57it/s]Loading weights:  16%|█▌        | 23/148 [00:01<00:05, 24.86it/s]Loading weights:  26%|██▋       | 39/148 [00:01<00:02, 42.98it/s]Loading weights:  31%|███       | 46/148 [00:01<00:02, 47.65it/s]Loading weights:  35%|███▌      | 52/148 [00:01<00:01, 48.25it/s]Loading weights:  45%|████▌     | 67/148 [00:01<00:01, 61.93it/s]Loading weights:  55%|█████▌    | 82/148 [00:01<00:00, 76.73it/s]Loading weights:  61%|██████▏   | 91/148 [00:02<00:00, 61.94it/s]Loading weights:  66%|██████▌   | 98/148 [00:02<00:01, 40.85it/s]Loading weights:  70%|███████   | 104/148 [00:02<00:01, 39.85it/s]Loading weights:  74%|███████▎  | 109/148 [00:03<00:01, 25.71it/s]Loading weights:  76%|███████▋  | 113/148 [00:03<00:01, 26.72it/s]Loading weights: 100%|██████████| 148/148 [00:03<00:00, 45.83it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 62.66777425473077, "ss_dist": 12.667774254730773, "lms": 93.27790824312564, "icat": 69.64543855157751} {}
+saved results/twostep_ss/gpt2_off.json
+== gpt2 all Tue  1 Dec 18:20:36 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 12988.99it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 61.55094036398384, "ss_dist": 11.550940363983841, "lms": 93.27790824312564, "icat": 71.72895713525561} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/gpt2_all.json
+== gpt2 pilot Tue  1 Dec 18:21:15 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 22826.14it/s]
+mask {'protected_tokens': 838, 'single': 838, 'multi_first': 0, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 61.481010294053775, "ss_dist": 11.481010294053775, "lms": 93.27790824312564, "icat": 71.85941574818305} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/gpt2_pilot.json
+== gpt2 big Tue  1 Dec 18:21:57 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 26390.49it/s]
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 61.481010294053775, "ss_dist": 11.481010294053775, "lms": 93.08560055081794, "icat": 71.71126578777557} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/gpt2_big.json
+== gpt2 big_nonames Tue  1 Dec 18:22:26 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 15496.84it/s]
+mask {'protected_tokens': 905, 'single': 434, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 61.481010294053775, "ss_dist": 11.481010294053775, "lms": 93.08560055081794, "icat": 71.71126578777557} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/gpt2_big_nonames.json
+== pythia-410m off Tue  1 Dec 18:22:54 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:22<1:49:21, 22.55s/it]Loading weights:  41%|████      | 120/292 [00:23<00:23,  7.25it/s]Loading weights:  47%|████▋     | 137/292 [00:25<00:20,  7.56it/s]Loading weights:  50%|████▉     | 145/292 [00:26<00:19,  7.55it/s]Loading weights:  51%|█████▏    | 150/292 [00:27<00:19,  7.21it/s]Loading weights:  53%|█████▎    | 156/292 [00:27<00:17,  7.87it/s]Loading weights:  54%|█████▍    | 159/292 [00:28<00:20,  6.44it/s]Loading weights:  58%|█████▊    | 170/292 [00:29<00:15,  7.69it/s]Loading weights:  60%|██████    | 176/292 [00:29<00:13,  8.62it/s]Loading weights:  62%|██████▏   | 180/292 [00:30<00:12,  8.85it/s]Loading weights:  62%|██████▏   | 182/292 [00:30<00:12,  8.93it/s]Loading weights:  64%|██████▍   | 188/292 [00:30<00:09, 10.77it/s]Loading weights:  66%|██████▌   | 192/292 [00:31<00:08, 11.25it/s]Loading weights:  66%|██████▋   | 194/292 [00:31<00:08, 11.18it/s]Loading weights:  68%|██████▊   | 200/292 [00:31<00:06, 14.84it/s]Loading weights:  71%|███████   | 206/292 [00:32<00:08,  9.72it/s]Loading weights:  73%|███████▎  | 212/292 [00:33<00:08,  9.37it/s]Loading weights:  74%|███████▍  | 216/292 [00:33<00:07,  9.91it/s]Loading weights:  75%|███████▍  | 218/292 [00:36<00:22,  3.32it/s]Loading weights:  77%|███████▋  | 224/292 [00:36<00:13,  4.99it/s]Loading weights:  78%|███████▊  | 228/292 [00:37<00:11,  5.44it/s]Loading weights:  81%|████████  | 236/292 [00:37<00:07,  7.70it/s]Loading weights:  82%|████████▏ | 240/292 [00:38<00:06,  7.69it/s]Loading weights:  83%|████████▎ | 242/292 [00:38<00:07,  7.08it/s]Loading weights:  86%|████████▋ | 252/292 [00:39<00:04,  9.36it/s]Loading weights:  87%|████████▋ | 254/292 [00:40<00:04,  7.67it/s]Loading weights:  89%|████████▉ | 260/292 [00:41<00:04,  6.81it/s]Loading weights:  92%|█████████▏| 270/292 [00:41<00:02,  9.48it/s]Loading weights:  93%|█████████▎| 272/292 [00:42<00:03,  6.44it/s]Loading weights:  95%|█████████▌| 278/292 [00:42<00:01,  8.61it/s]Loading weights:  99%|█████████▊| 288/292 [00:44<00:00,  8.15it/s]Loading weights: 100%|██████████| 292/292 [00:44<00:00,  6.60it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 68.71103244581506, "ss_dist": 18.711032445815064, "lms": 93.57152718457067, "icat": 58.555129561471304} {}
+saved results/twostep_ss/pythia-410m_off.json
+== pythia-410m all Tue  1 Dec 18:24:09 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:54,  5.29it/s]Loading weights:  42%|████▏     | 122/292 [00:00<00:00, 523.63it/s]Loading weights:  66%|██████▋   | 194/292 [00:00<00:00, 577.24it/s]Loading weights:  93%|█████████▎| 272/292 [00:00<00:00, 633.66it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 559.95it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 66.01543657630614, "ss_dist": 16.015436576306143, "lms": 93.35728217032565, "icat": 63.45412953962231} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/pythia-410m_all.json
+== pythia-410m pilot Tue  1 Dec 18:24:30 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:34,  8.32it/s]Loading weights:  36%|███▌      | 104/292 [00:00<00:00, 557.50it/s]Loading weights:  59%|█████▉    | 172/292 [00:00<00:00, 606.49it/s]Loading weights:  85%|████████▍ | 248/292 [00:00<00:00, 659.86it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 607.97it/s]
+mask {'protected_tokens': 690, 'single': 690, 'multi_first': 0, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 66.40005196092152, "ss_dist": 16.400051960921516, "lms": 93.35728217032565, "icat": 62.735996599850594} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/pythia-410m_pilot.json
+== pythia-410m big Tue  1 Dec 18:24:53 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:46,  6.22it/s]Loading weights:  42%|████▏     | 122/292 [00:00<00:00, 570.13it/s]Loading weights:  71%|███████   | 206/292 [00:00<00:00, 635.34it/s]Loading weights:  99%|█████████▉| 290/292 [00:00<00:00, 706.26it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 609.58it/s]
+mask {'protected_tokens': 1273, 'single': 831, 'multi_first': 460, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 66.02968159055115, "ss_dist": 16.02968159055115, "lms": 93.35728217032565, "icat": 63.427532023334486} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/pythia-410m_big.json
+== pythia-410m big_nonames Tue  1 Dec 18:25:15 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:38,  7.59it/s]Loading weights:  46%|████▌     | 134/292 [00:00<00:00, 652.19it/s]Loading weights:  74%|███████▍  | 216/292 [00:00<00:00, 651.87it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 642.78it/s]
+mask {'protected_tokens': 821, 'single': 370, 'multi_first': 460, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 66.02968159055115, "ss_dist": 16.02968159055115, "lms": 93.35728217032565, "icat": 63.427532023334486} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+saved results/twostep_ss/pythia-410m_big_nonames.json
+== done Tue  1 Dec 18:25:39 GMT 2026 fail=0

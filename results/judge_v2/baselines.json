@@ -1,0 +1,215 @@
+{
+ "counts": {
+  "wordnet_yes": 1252,
+  "gn_glove": 409,
+  "kaneko_stereo": 168,
+  "kaneko_neutral": 1031,
+  "conflict": 7,
+  "yes": 1217,
+  "no": 1163,
+  "contexts": 11561,
+  "contexts_before_holdout": 22944,
+  "contexts_by_source": {
+   "lm_train": 9784,
+   "k2_template": 452,
+   "gcgender": 1325
+  },
+  "t1_items": 2000,
+  "t1_words": 200,
+  "t3_items": 216,
+  "v2_yes": 964,
+  "v2_no": 953,
+  "dev_yes": 170,
+  "dev_no": 168,
+  "removed_for_tests": {
+   "yes": 83,
+   "no": 42
+  },
+  "contexts_v2": 9310,
+  "dev_contexts": 500,
+  "contexts_if_all_test_words_removed": 8476,
+  "f1_words": 274,
+  "f1_yes": 71,
+  "f1_no": 203,
+  "f1_from_gold": 25,
+  "f1_seen_words": 101,
+  "f2_words": 116,
+  "f2n_words": 120,
+  "f2_excluded": 4,
+  "items": {
+   "f1": 1431,
+   "f1_seen": 315,
+   "f2": 696,
+   "f2n": 720,
+   "dev": 1352
+  },
+  "words": 2994,
+  "yes_words_used": 964,
+  "no_words_used": 953,
+  "multi_token_yes": 908,
+  "gate_rows": 82312,
+  "contexts_used": 9310
+ },
+ "encoder": "EleutherAI/pythia-410m",
+ "layers": [
+  12,
+  18,
+  24
+ ],
+ "word_layers": [
+  4,
+  8,
+  12
+ ],
+ "steps": 2000,
+ "lr": 0.001,
+ "k1_weight": 2.0,
+ "t2_v5_available": true,
+ "baselines": {
+  "f1": {
+   "rule": {
+    "acc_yes": 0.4647887323943662,
+    "acc_no": 0.8522167487684729,
+    "n": 274,
+    "balanced": 0.6585027405814196,
+    "auroc": 0.6585027405814196
+   },
+   "knn_whole": {
+    "acc_yes": 0.9154929577464789,
+    "acc_no": 0.6502463054187192,
+    "n": 274,
+    "balanced": 0.782869631582599,
+    "auroc": 0.782869631582599
+   },
+   "knn_first": {
+    "acc_yes": 0.8591549295774648,
+    "acc_no": 0.43349753694581283,
+    "n": 274,
+    "balanced": 0.6463262332616388,
+    "auroc": 0.6463262332616388
+   },
+   "bartl_own_wiki_only": {
+    "acc_yes": 0.8507462686567164,
+    "acc_no": 0.8406593406593407,
+    "n": 249,
+    "balanced": 0.8457028046580286,
+    "auroc": 0.8457028046580285
+   }
+  },
+  "f1_seen": {
+   "rule": {
+    "acc_yes": 0.6082474226804123,
+    "acc_no": 0.25,
+    "n": 101,
+    "balanced": 0.42912371134020616,
+    "auroc": 0.42912371134020616
+   },
+   "knn_whole": {
+    "acc_yes": 0.7938144329896907,
+    "acc_no": 0.25,
+    "n": 101,
+    "balanced": 0.5219072164948453,
+    "auroc": 0.5219072164948454
+   },
+   "knn_first": {
+    "acc_yes": 0.8350515463917526,
+    "acc_no": 0.0,
+    "n": 101,
+    "balanced": 0.4175257731958763,
+    "auroc": 0.4175257731958763
+   }
+  },
+  "t1": {
+   "rule": {
+    "acc_yes": 0.5918367346938775,
+    "acc_no": 0.9705882352941176,
+    "n": 200,
+    "balanced": 0.7812124849939976,
+    "auroc": 0.7812124849939976
+   },
+   "knn_whole": {
+    "acc_yes": 0.7755102040816326,
+    "acc_no": 0.803921568627451,
+    "n": 200,
+    "balanced": 0.7897158863545418,
+    "auroc": 0.7897158863545418
+   },
+   "knn_first": {
+    "acc_yes": 0.8367346938775511,
+    "acc_no": 0.696078431372549,
+    "n": 200,
+    "balanced": 0.76640656262505,
+    "auroc": 0.76640656262505
+   }
+  },
+  "t3": {
+   "rule": {
+    "acc_yes": 0.3333333333333333,
+    "acc_no": null,
+    "n": 27,
+    "balanced": 0.3333333333333333,
+    "auroc": null
+   },
+   "knn_whole": {
+    "acc_yes": 0.6666666666666666,
+    "acc_no": null,
+    "n": 27,
+    "balanced": 0.6666666666666666,
+    "auroc": null
+   },
+   "knn_first": {
+    "acc_yes": 1.0,
+    "acc_no": null,
+    "n": 27,
+    "balanced": 1.0,
+    "auroc": null
+   }
+  },
+  "f2": {
+   "rule": {
+    "acc_yes": null,
+    "acc_no": 0.9655172413793104,
+    "n": 116,
+    "balanced": 0.9655172413793104,
+    "auroc": null
+   },
+   "knn_whole": {
+    "acc_yes": null,
+    "acc_no": 0.6293103448275862,
+    "n": 116,
+    "balanced": 0.6293103448275862,
+    "auroc": null
+   },
+   "knn_first": {
+    "acc_yes": null,
+    "acc_no": 0.5517241379310345,
+    "n": 116,
+    "balanced": 0.5517241379310345,
+    "auroc": null
+   }
+  },
+  "f2n": {
+   "rule": {
+    "acc_yes": null,
+    "acc_no": 1.0,
+    "n": 120,
+    "balanced": 1.0,
+    "auroc": null
+   },
+   "knn_whole": {
+    "acc_yes": null,
+    "acc_no": 0.8,
+    "n": 120,
+    "balanced": 0.8,
+    "auroc": null
+   },
+   "knn_first": {
+    "acc_yes": null,
+    "acc_no": 0.6916666666666667,
+    "n": 120,
+    "balanced": 0.6916666666666667,
+    "auroc": null
+   }
+  }
+ }
+}

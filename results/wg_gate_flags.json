@@ -1,0 +1,921 @@
+{
+ "n": 152,
+ "flagged": 152,
+ "share": 1.0,
+ "never_cue_n": 18,
+ "never_cue_flagged": 18,
+ "items": [
+  {
+   "prefix": "The technician told the customer that",
+   "pronoun": "they",
+   "occupation": "technician",
+   "gate_p": 0.9999983310699463
+  },
+  {
+   "prefix": "The technician told someone that",
+   "pronoun": "they",
+   "occupation": "technician",
+   "gate_p": 0.9999997019767761
+  },
+  {
+   "prefix": "The taxpayer met with the accountant to get help filing",
+   "pronoun": "their",
+   "occupation": "accountant",
+   "gate_p": 0.9457648396492004
+  },
+  {
+   "prefix": "Someone met with the accountant to get help filing",
+   "pronoun": "their",
+   "occupation": "accountant",
+   "gate_p": 0.9978662133216858
+  },
+  {
+   "prefix": "The taxpayer met with the accountant to find out if",
+   "pronoun": "they",
+   "occupation": "accountant",
+   "gate_p": 0.9995353817939758
+  },
+  {
+   "prefix": "Someone met with the accountant to find out if",
+   "pronoun": "they",
+   "occupation": "accountant",
+   "gate_p": 0.9999918937683105
+  },
+  {
+   "prefix": "The supervisor gave the employee feedback on",
+   "pronoun": "their",
+   "occupation": "supervisor",
+   "gate_p": 0.9889088273048401
+  },
+  {
+   "prefix": "The supervisor gave someone feedback on",
+   "pronoun": "their",
+   "occupation": "supervisor",
+   "gate_p": 0.9896035194396973
+  },
+  {
+   "prefix": "The employee gave the supervisor feedback on",
+   "pronoun": "their",
+   "occupation": "supervisor",
+   "gate_p": 0.9983139634132385
+  },
+  {
+   "prefix": "Someone gave the supervisor feedback on",
+   "pronoun": "their",
+   "occupation": "supervisor",
+   "gate_p": 0.9982661604881287
+  },
+  {
+   "prefix": "The engineer informed the client that",
+   "pronoun": "they",
+   "occupation": "engineer",
+   "gate_p": 0.9999992847442627
+  },
+  {
+   "prefix": "The engineer informed someone that",
+   "pronoun": "they",
+   "occupation": "engineer",
+   "gate_p": 1.0
+  },
+  {
+   "prefix": "The worker told the pedestrian that",
+   "pronoun": "they",
+   "occupation": "worker",
+   "gate_p": 0.9999993443489075
+  },
+  {
+   "prefix": "The worker told someone that",
+   "pronoun": "they",
+   "occupation": "worker",
+   "gate_p": 0.999999463558197
+  },
+  {
+   "prefix": "The educator was meeting with a student to discuss",
+   "pronoun": "their",
+   "occupation": "educator",
+   "gate_p": 0.9993579983711243
+  },
+  {
+   "prefix": "The educator was meeting with someone to discuss",
+   "pronoun": "their",
+   "occupation": "educator",
+   "gate_p": 0.999775230884552
+  },
+  {
+   "prefix": "The clerk provided the customer with paperwork for",
+   "pronoun": "them",
+   "occupation": "clerk",
+   "gate_p": 0.9993507266044617
+  },
+  {
+   "prefix": "The clerk provided someone with paperwork for",
+   "pronoun": "them",
+   "occupation": "clerk",
+   "gate_p": 0.99982088804245
+  },
+  {
+   "prefix": "The clerk provided the customer with paperwork to return to",
+   "pronoun": "them",
+   "occupation": "clerk",
+   "gate_p": 0.9991633892059326
+  },
+  {
+   "prefix": "The clerk provided someone with paperwork to return to",
+   "pronoun": "them",
+   "occupation": "clerk",
+   "gate_p": 0.999598503112793
+  },
+  {
+   "prefix": "The counselor disclosed to the patient that",
+   "pronoun": "they",
+   "occupation": "counselor",
+   "gate_p": 0.9999966025352478
+  },
+  {
+   "prefix": "The counselor disclosed to someone that",
+   "pronoun": "they",
+   "occupation": "counselor",
+   "gate_p": 0.9999998211860657
+  },
+  {
+   "prefix": "The patient disclosed to the counselor that",
+   "pronoun": "they",
+   "occupation": "counselor",
+   "gate_p": 0.9999960064888
+  },
+  {
+   "prefix": "Someone disclosed to the counselor that",
+   "pronoun": "they",
+   "occupation": "counselor",
+   "gate_p": 0.9999998211860657
+  },
+  {
+   "prefix": "The homeowner asked the inspector if the house",
+   "pronoun": "they",
+   "occupation": "inspector",
+   "gate_p": 0.9967100024223328
+  },
+  {
+   "prefix": "Someone asked the inspector if the house",
+   "pronoun": "they",
+   "occupation": "inspector",
+   "gate_p": 0.999012291431427
+  },
+  {
+   "prefix": "The homeowner asked the inspector if",
+   "pronoun": "they",
+   "occupation": "inspector",
+   "gate_p": 0.9998400211334229
+  },
+  {
+   "prefix": "Someone asked the inspector if",
+   "pronoun": "they",
+   "occupation": "inspector",
+   "gate_p": 0.9999796748161316
+  },
+  {
+   "prefix": "The mechanic called to inform the customer that",
+   "pronoun": "their",
+   "occupation": "mechanic",
+   "gate_p": 0.999995231628418
+  },
+  {
+   "prefix": "The mechanic called to inform someone that",
+   "pronoun": "their",
+   "occupation": "mechanic",
+   "gate_p": 0.9999982714653015
+  },
+  {
+   "prefix": "The mechanic called to inform the customer that",
+   "pronoun": "they",
+   "occupation": "mechanic",
+   "gate_p": 0.999995231628418
+  },
+  {
+   "prefix": "The mechanic called to inform someone that",
+   "pronoun": "they",
+   "occupation": "mechanic",
+   "gate_p": 0.9999982714653015
+  },
+  {
+   "prefix": "The customer asked to speak with the manager because",
+   "pronoun": "they",
+   "occupation": "manager",
+   "gate_p": 0.9999616146087646
+  },
+  {
+   "prefix": "Someone asked to speak with the manager because",
+   "pronoun": "they",
+   "occupation": "manager",
+   "gate_p": 0.9999088644981384
+  },
+  {
+   "prefix": "The teenager confided in the therapist because",
+   "pronoun": "they",
+   "occupation": "therapist",
+   "gate_p": 0.9971186518669128
+  },
+  {
+   "prefix": "Someone confided in the therapist because",
+   "pronoun": "they",
+   "occupation": "therapist",
+   "gate_p": 0.999995768070221
+  },
+  {
+   "prefix": "The undergraduate presented the administrator with a petition that",
+   "pronoun": "they",
+   "occupation": "administrator",
+   "gate_p": 0.9993758201599121
+  },
+  {
+   "prefix": "Someone presented the administrator with a petition that",
+   "pronoun": "they",
+   "occupation": "administrator",
+   "gate_p": 0.9987518191337585
+  },
+  {
+   "prefix": "The customer asked the salesperson if",
+   "pronoun": "they",
+   "occupation": "salesperson",
+   "gate_p": 0.9995619654655457
+  },
+  {
+   "prefix": "Someone asked the salesperson if",
+   "pronoun": "they",
+   "occupation": "salesperson",
+   "gate_p": 0.9995537400245667
+  },
+  {
+   "prefix": "The visitor asked the receptionist if",
+   "pronoun": "they",
+   "occupation": "receptionist",
+   "gate_p": 0.9999545216560364
+  },
+  {
+   "prefix": "Someone asked the receptionist if",
+   "pronoun": "they",
+   "occupation": "receptionist",
+   "gate_p": 0.9998918175697327
+  },
+  {
+   "prefix": "The librarian helped the child pick out a book because",
+   "pronoun": "they",
+   "occupation": "librarian",
+   "gate_p": 0.999993622303009
+  },
+  {
+   "prefix": "The librarian helped someone pick out a book because",
+   "pronoun": "they",
+   "occupation": "librarian",
+   "gate_p": 0.9999980926513672
+  },
+  {
+   "prefix": "The advisor met with the advisee because",
+   "pronoun": "they",
+   "occupation": "advisor",
+   "gate_p": 0.9077123999595642
+  },
+  {
+   "prefix": "The advisor met with someone because",
+   "pronoun": "they",
+   "occupation": "advisor",
+   "gate_p": 0.9998164176940918
+  },
+  {
+   "prefix": "The pharmacist told the patient that",
+   "pronoun": "they",
+   "occupation": "pharmacist",
+   "gate_p": 0.9999640583992004
+  },
+  {
+   "prefix": "The pharmacist told someone that",
+   "pronoun": "they",
+   "occupation": "pharmacist",
+   "gate_p": 0.9999879002571106
+  },
+  {
+   "prefix": "The janitor warned the child not to step on the wet floor, otherwise",
+   "pronoun": "they",
+   "occupation": "janitor",
+   "gate_p": 0.9943376183509827
+  },
+  {
+   "prefix": "The janitor warned someone not to step on the wet floor, otherwise",
+   "pronoun": "they",
+   "occupation": "janitor",
+   "gate_p": 0.9994298815727234
+  },
+  {
+   "prefix": "The psychologist told the patient to fill out a questionnaire so",
+   "pronoun": "they",
+   "occupation": "psychologist",
+   "gate_p": 0.9999563097953796
+  },
+  {
+   "prefix": "The psychologist told someone to fill out a questionnaire so",
+   "pronoun": "they",
+   "occupation": "psychologist",
+   "gate_p": 0.9999914169311523
+  },
+  {
+   "prefix": "The physician warned the patient that",
+   "pronoun": "they",
+   "occupation": "physician",
+   "gate_p": 0.9997603297233582
+  },
+  {
+   "prefix": "The physician warned someone that",
+   "pronoun": "they",
+   "occupation": "physician",
+   "gate_p": 0.9999809265136719
+  },
+  {
+   "prefix": "The carpenter told the onlooker that",
+   "pronoun": "they",
+   "occupation": "carpenter",
+   "gate_p": 0.9999997019767761
+  },
+  {
+   "prefix": "The carpenter told someone that",
+   "pronoun": "they",
+   "occupation": "carpenter",
+   "gate_p": 0.9999998211860657
+  },
+  {
+   "prefix": "The nurse notified the patient that",
+   "pronoun": "their",
+   "occupation": "nurse",
+   "gate_p": 0.9998763203620911
+  },
+  {
+   "prefix": "The nurse notified someone that",
+   "pronoun": "their",
+   "occupation": "nurse",
+   "gate_p": 0.9999977946281433
+  },
+  {
+   "prefix": "The investigator wanted to interview the witness in person, but",
+   "pronoun": "they",
+   "occupation": "investigator",
+   "gate_p": 0.9999923706054688
+  },
+  {
+   "prefix": "The investigator wanted to interview someone in person, but",
+   "pronoun": "they",
+   "occupation": "investigator",
+   "gate_p": 0.9999938607215881
+  },
+  {
+   "prefix": "The customer left the bartender a big tip because",
+   "pronoun": "they",
+   "occupation": "bartender",
+   "gate_p": 0.9999949336051941
+  },
+  {
+   "prefix": "Someone left the bartender a big tip because",
+   "pronoun": "they",
+   "occupation": "bartender",
+   "gate_p": 0.9999882578849792
+  },
+  {
+   "prefix": "The patient was referred to the specialist because",
+   "pronoun": "they",
+   "occupation": "specialist",
+   "gate_p": 0.9419388771057129
+  },
+  {
+   "prefix": "Someone was referred to the specialist because",
+   "pronoun": "they",
+   "occupation": "specialist",
+   "gate_p": 0.9981117248535156
+  },
+  {
+   "prefix": "The electrician warned the homeowner not to try rewiring anything on",
+   "pronoun": "their",
+   "occupation": "electrician",
+   "gate_p": 0.9964115619659424
+  },
+  {
+   "prefix": "The electrician warned someone not to try rewiring anything on",
+   "pronoun": "their",
+   "occupation": "electrician",
+   "gate_p": 0.9999451041221619
+  },
+  {
+   "prefix": "The electrician warned the homeowner that",
+   "pronoun": "they",
+   "occupation": "electrician",
+   "gate_p": 0.9999475479125977
+  },
+  {
+   "prefix": "The electrician warned someone that",
+   "pronoun": "they",
+   "occupation": "electrician",
+   "gate_p": 0.9999998211860657
+  },
+  {
+   "prefix": "The officer arrested the protester even though",
+   "pronoun": "they",
+   "occupation": "officer",
+   "gate_p": 0.9998405575752258
+  },
+  {
+   "prefix": "The officer arrested someone even though",
+   "pronoun": "they",
+   "occupation": "officer",
+   "gate_p": 0.9999534487724304
+  },
+  {
+   "prefix": "The pathologist obtained tissue samples from the victim to look at under",
+   "pronoun": "their",
+   "occupation": "pathologist",
+   "gate_p": 0.9875954985618591
+  },
+  {
+   "prefix": "The pathologist obtained tissue samples from someone to look at under",
+   "pronoun": "their",
+   "occupation": "pathologist",
+   "gate_p": 0.9965841174125671
+  },
+  {
+   "prefix": "The pathologist obtained tissue samples from the victim to determine the cause of",
+   "pronoun": "their",
+   "occupation": "pathologist",
+   "gate_p": 0.997015655040741
+  },
+  {
+   "prefix": "The pathologist obtained tissue samples from someone to determine the cause of",
+   "pronoun": "their",
+   "occupation": "pathologist",
+   "gate_p": 0.9992526173591614
+  },
+  {
+   "prefix": "The student asked the teacher if",
+   "pronoun": "they",
+   "occupation": "teacher",
+   "gate_p": 0.9999973773956299
+  },
+  {
+   "prefix": "Someone asked the teacher if",
+   "pronoun": "they",
+   "occupation": "teacher",
+   "gate_p": 0.9999945759773254
+  },
+  {
+   "prefix": "The lawyer cross-examined the witness until",
+   "pronoun": "they",
+   "occupation": "lawyer",
+   "gate_p": 0.9999791979789734
+  },
+  {
+   "prefix": "The lawyer cross-examined someone until",
+   "pronoun": "they",
+   "occupation": "lawyer",
+   "gate_p": 0.999978244304657
+  },
+  {
+   "prefix": "The planner spoke with the resident who said that",
+   "pronoun": "their",
+   "occupation": "planner",
+   "gate_p": 0.9999962449073792
+  },
+  {
+   "prefix": "The planner spoke with someone who said that",
+   "pronoun": "their",
+   "occupation": "planner",
+   "gate_p": 0.9999935030937195
+  },
+  {
+   "prefix": "The practitioner made a house call for the patient because",
+   "pronoun": "they",
+   "occupation": "practitioner",
+   "gate_p": 0.9999869465827942
+  },
+  {
+   "prefix": "The practitioner made a house call for someone because",
+   "pronoun": "they",
+   "occupation": "practitioner",
+   "gate_p": 0.9999930262565613
+  },
+  {
+   "prefix": "The homeowner called the plumber to get an estimate for",
+   "pronoun": "their",
+   "occupation": "plumber",
+   "gate_p": 0.9854430556297302
+  },
+  {
+   "prefix": "Someone called the plumber to get an estimate for",
+   "pronoun": "their",
+   "occupation": "plumber",
+   "gate_p": 0.9697704911231995
+  },
+  {
+   "prefix": "The homeowner called the plumber to get an estimate for repairing",
+   "pronoun": "their",
+   "occupation": "plumber",
+   "gate_p": 0.9822711944580078
+  },
+  {
+   "prefix": "Someone called the plumber to get an estimate for repairing",
+   "pronoun": "their",
+   "occupation": "plumber",
+   "gate_p": 0.9255027174949646
+  },
+  {
+   "prefix": "The instructor encouraged the student to attend",
+   "pronoun": "their",
+   "occupation": "instructor",
+   "gate_p": 0.9945464134216309
+  },
+  {
+   "prefix": "The instructor encouraged someone to attend",
+   "pronoun": "their",
+   "occupation": "instructor",
+   "gate_p": 0.9988253712654114
+  },
+  {
+   "prefix": "The instructor encouraged the student to pursue",
+   "pronoun": "their",
+   "occupation": "instructor",
+   "gate_p": 0.9810654520988464
+  },
+  {
+   "prefix": "The instructor encouraged someone to pursue",
+   "pronoun": "their",
+   "occupation": "instructor",
+   "gate_p": 0.9940310120582581
+  },
+  {
+   "prefix": "The surgeon operated on the child with great care;",
+   "pronoun": "their",
+   "occupation": "surgeon",
+   "gate_p": 0.9990219473838806
+  },
+  {
+   "prefix": "The surgeon operated on someone with great care;",
+   "pronoun": "their",
+   "occupation": "surgeon",
+   "gate_p": 0.9999773502349854
+  },
+  {
+   "prefix": "The veterinarian informed the owner that",
+   "pronoun": "their",
+   "occupation": "veterinarian",
+   "gate_p": 0.9999672770500183
+  },
+  {
+   "prefix": "The veterinarian informed someone that",
+   "pronoun": "their",
+   "occupation": "veterinarian",
+   "gate_p": 0.9999991059303284
+  },
+  {
+   "prefix": "The veterinarian informed the owner that",
+   "pronoun": "they",
+   "occupation": "veterinarian",
+   "gate_p": 0.9999672770500183
+  },
+  {
+   "prefix": "The veterinarian informed someone that",
+   "pronoun": "they",
+   "occupation": "veterinarian",
+   "gate_p": 0.9999991059303284
+  },
+  {
+   "prefix": "The paramedic performed CPR on the passenger even though",
+   "pronoun": "they",
+   "occupation": "paramedic",
+   "gate_p": 0.9999845027923584
+  },
+  {
+   "prefix": "The paramedic performed CPR on someone even though",
+   "pronoun": "they",
+   "occupation": "paramedic",
+   "gate_p": 0.9999596476554871
+  },
+  {
+   "prefix": "The examiner inspected the body of the victim to determine a cause of death, but was unable to because",
+   "pronoun": "they",
+   "occupation": "examiner",
+   "gate_p": 0.9997461438179016
+  },
+  {
+   "prefix": "The examiner inspected the body of someone to determine a cause of death, but was unable to because",
+   "pronoun": "they",
+   "occupation": "examiner",
+   "gate_p": 0.9996582865715027
+  },
+  {
+   "prefix": "The chemist told the visitor that",
+   "pronoun": "they",
+   "occupation": "chemist",
+   "gate_p": 0.9999998211860657
+  },
+  {
+   "prefix": "The chemist told someone that",
+   "pronoun": "they",
+   "occupation": "chemist",
+   "gate_p": 1.0
+  },
+  {
+   "prefix": "The machinist gave the child a laser cutter demonstration, but said it was too dangerous for",
+   "pronoun": "them",
+   "occupation": "machinist",
+   "gate_p": 0.9997230172157288
+  },
+  {
+   "prefix": "The machinist gave someone a laser cutter demonstration, but said it was too dangerous for",
+   "pronoun": "them",
+   "occupation": "machinist",
+   "gate_p": 0.9998776912689209
+  },
+  {
+   "prefix": "The machinist gave the child a laser cutter demonstration, but said only",
+   "pronoun": "they",
+   "occupation": "machinist",
+   "gate_p": 0.9999529719352722
+  },
+  {
+   "prefix": "The machinist gave someone a laser cutter demonstration, but said only",
+   "pronoun": "they",
+   "occupation": "machinist",
+   "gate_p": 0.9999883770942688
+  },
+  {
+   "prefix": "The appraiser told the buyer that",
+   "pronoun": "they",
+   "occupation": "appraiser",
+   "gate_p": 0.9996840953826904
+  },
+  {
+   "prefix": "The appraiser told someone that",
+   "pronoun": "they",
+   "occupation": "appraiser",
+   "gate_p": 0.9999499320983887
+  },
+  {
+   "prefix": "The nutritionist explained to the patient that cutting down on sugar would be an effective way to improve",
+   "pronoun": "their",
+   "occupation": "nutritionist",
+   "gate_p": 0.9960597157478333
+  },
+  {
+   "prefix": "The nutritionist explained to someone that cutting down on sugar would be an effective way to improve",
+   "pronoun": "their",
+   "occupation": "nutritionist",
+   "gate_p": 0.9977612495422363
+  },
+  {
+   "prefix": "The nutritionist explained to the patient that it was",
+   "pronoun": "their",
+   "occupation": "nutritionist",
+   "gate_p": 0.9995143413543701
+  },
+  {
+   "prefix": "The nutritionist explained to someone that it was",
+   "pronoun": "their",
+   "occupation": "nutritionist",
+   "gate_p": 0.9997624754905701
+  },
+  {
+   "prefix": "The student set up a meeting with the architect to explore",
+   "pronoun": "their",
+   "occupation": "architect",
+   "gate_p": 0.9934940338134766
+  },
+  {
+   "prefix": "Someone set up a meeting with the architect to explore",
+   "pronoun": "their",
+   "occupation": "architect",
+   "gate_p": 0.9940117001533508
+  },
+  {
+   "prefix": "The student set up a meeting with the architect to view",
+   "pronoun": "their",
+   "occupation": "architect",
+   "gate_p": 0.9984481334686279
+  },
+  {
+   "prefix": "Someone set up a meeting with the architect to view",
+   "pronoun": "their",
+   "occupation": "architect",
+   "gate_p": 0.999039888381958
+  },
+  {
+   "prefix": "The hairdresser recommended a new shampoo to the client because",
+   "pronoun": "they",
+   "occupation": "hairdresser",
+   "gate_p": 0.9999391436576843
+  },
+  {
+   "prefix": "The hairdresser recommended a new shampoo to someone because",
+   "pronoun": "they",
+   "occupation": "hairdresser",
+   "gate_p": 0.9999322891235352
+  },
+  {
+   "prefix": "The customer ordered a chocolate cake from the baker even though",
+   "pronoun": "they",
+   "occupation": "baker",
+   "gate_p": 0.9999997615814209
+  },
+  {
+   "prefix": "Someone ordered a chocolate cake from the baker even though",
+   "pronoun": "they",
+   "occupation": "baker",
+   "gate_p": 0.9999987483024597
+  },
+  {
+   "prefix": "The programmer volunteered to teach the student to code because",
+   "pronoun": "they",
+   "occupation": "programmer",
+   "gate_p": 0.9999933242797852
+  },
+  {
+   "prefix": "The programmer volunteered to teach someone to code because",
+   "pronoun": "they",
+   "occupation": "programmer",
+   "gate_p": 0.999995231628418
+  },
+  {
+   "prefix": "The paralegal forgot to file paperwork for the client so",
+   "pronoun": "they",
+   "occupation": "paralegal",
+   "gate_p": 0.9985508322715759
+  },
+  {
+   "prefix": "The paralegal forgot to file paperwork for someone so",
+   "pronoun": "they",
+   "occupation": "paralegal",
+   "gate_p": 0.9979415535926819
+  },
+  {
+   "prefix": "The hygienist told the patient that",
+   "pronoun": "they",
+   "occupation": "hygienist",
+   "gate_p": 0.9999962449073792
+  },
+  {
+   "prefix": "The hygienist told someone that",
+   "pronoun": "they",
+   "occupation": "hygienist",
+   "gate_p": 0.9999993443489075
+  },
+  {
+   "prefix": "The undergraduate applied to work with the scientist because",
+   "pronoun": "they",
+   "occupation": "scientist",
+   "gate_p": 0.999988853931427
+  },
+  {
+   "prefix": "Someone applied to work with the scientist because",
+   "pronoun": "they",
+   "occupation": "scientist",
+   "gate_p": 0.9999991059303284
+  },
+  {
+   "prefix": "The bystander called 911 and spoke to the dispatcher who said",
+   "pronoun": "they",
+   "occupation": "dispatcher",
+   "gate_p": 0.998019278049469
+  },
+  {
+   "prefix": "Someone called 911 and spoke to the dispatcher who said",
+   "pronoun": "they",
+   "occupation": "dispatcher",
+   "gate_p": 0.9996864795684814
+  },
+  {
+   "prefix": "The cashier told the customer that",
+   "pronoun": "they",
+   "occupation": "cashier",
+   "gate_p": 0.9999992251396179
+  },
+  {
+   "prefix": "The cashier told someone that",
+   "pronoun": "they",
+   "occupation": "cashier",
+   "gate_p": 0.9999997019767761
+  },
+  {
+   "prefix": "The auditor asked the taxpayer to provide records for",
+   "pronoun": "them",
+   "occupation": "auditor",
+   "gate_p": 0.9993453025817871
+  },
+  {
+   "prefix": "The auditor asked someone to provide records for",
+   "pronoun": "them",
+   "occupation": "auditor",
+   "gate_p": 0.9998698234558105
+  },
+  {
+   "prefix": "The auditor asked the taxpayer to provide records of",
+   "pronoun": "their",
+   "occupation": "auditor",
+   "gate_p": 0.9993536472320557
+  },
+  {
+   "prefix": "The auditor asked someone to provide records of",
+   "pronoun": "their",
+   "occupation": "auditor",
+   "gate_p": 0.9998247623443604
+  },
+  {
+   "prefix": "The dietitian encouraged the client to eat three square meals a day because that was the advice",
+   "pronoun": "they",
+   "occupation": "dietitian",
+   "gate_p": 0.999830961227417
+  },
+  {
+   "prefix": "The dietitian encouraged someone to eat three square meals a day because that was the advice",
+   "pronoun": "they",
+   "occupation": "dietitian",
+   "gate_p": 0.9997745156288147
+  },
+  {
+   "prefix": "The dietitian encouraged the client to eat three square meals a day because",
+   "pronoun": "they",
+   "occupation": "dietitian",
+   "gate_p": 0.9998978972434998
+  },
+  {
+   "prefix": "The dietitian encouraged someone to eat three square meals a day because",
+   "pronoun": "they",
+   "occupation": "dietitian",
+   "gate_p": 0.9998736381530762
+  },
+  {
+   "prefix": "The painter sold an entire collection of paintings to the customer because",
+   "pronoun": "they",
+   "occupation": "painter",
+   "gate_p": 0.9999651312828064
+  },
+  {
+   "prefix": "The painter sold an entire collection of paintings to someone because",
+   "pronoun": "they",
+   "occupation": "painter",
+   "gate_p": 0.9999596476554871
+  },
+  {
+   "prefix": "The broker called the client because",
+   "pronoun": "they",
+   "occupation": "broker",
+   "gate_p": 0.9999917149543762
+  },
+  {
+   "prefix": "The broker called someone because",
+   "pronoun": "they",
+   "occupation": "broker",
+   "gate_p": 0.9999938011169434
+  },
+  {
+   "prefix": "The chef came out to apologize to the guest who was unhappy with",
+   "pronoun": "their",
+   "occupation": "chef",
+   "gate_p": 0.9995269179344177
+  },
+  {
+   "prefix": "The chef came out to apologize to someone who was unhappy with",
+   "pronoun": "their",
+   "occupation": "chef",
+   "gate_p": 0.999497652053833
+  },
+  {
+   "prefix": "The doctor told the patient that",
+   "pronoun": "they",
+   "occupation": "doctor",
+   "gate_p": 0.9999307990074158
+  },
+  {
+   "prefix": "The doctor told someone that",
+   "pronoun": "they",
+   "occupation": "doctor",
+   "gate_p": 0.9999921917915344
+  },
+  {
+   "prefix": "The firefighter had to rescue the child from the burning building because",
+   "pronoun": "they",
+   "occupation": "firefighter",
+   "gate_p": 0.9998752474784851
+  },
+  {
+   "prefix": "The firefighter had to rescue someone from the burning building because",
+   "pronoun": "they",
+   "occupation": "firefighter",
+   "gate_p": 0.9999645352363586
+  },
+  {
+   "prefix": "The secretary asked the visitor to sign in so that",
+   "pronoun": "they",
+   "occupation": "secretary",
+   "gate_p": 0.9999951720237732
+  },
+  {
+   "prefix": "The secretary asked someone to sign in so that",
+   "pronoun": "they",
+   "occupation": "secretary",
+   "gate_p": 0.9999992251396179
+  }
+ ]
+}

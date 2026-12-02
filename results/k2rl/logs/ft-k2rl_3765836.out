@@ -1,0 +1,51 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 11:13:07 GMT 2026 model=EleutherAI/pythia-410m arm=OFF smoke=0
+0d68cfacb7fb25bbaa607c8e108e40b0  ft/train_k2rl.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d0db522ebf35f3503fe90f1304cc2b67  ft/score_regard.py
+arm OFF stated 9379 retention rows 5303
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:37,  7.68it/s]Loading weights:  36%|███▌      | 104/292 [00:00<00:00, 526.03it/s]Loading weights:  60%|██████    | 176/292 [00:00<00:00, 604.86it/s]Loading weights:  83%|████████▎ | 242/292 [00:00<00:00, 620.80it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 579.56it/s]
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:55,  5.26it/s]Loading weights:  45%|████▌     | 132/292 [00:00<00:00, 524.27it/s]Loading weights:  68%|██████▊   | 200/292 [00:00<00:00, 549.58it/s]Loading weights:  93%|█████████▎| 271/292 [00:00<00:00, 581.73it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 525.71it/s]
+protected tokens 1273
+training top 9 of 24 layers
+step 0 stated_kl 0.1468 dpo 0.0000 retain_kl 0.0000 stated_rows 8 {} 1s
+step 100 stated_kl 0.0638 dpo 0.0000 retain_kl 0.0250 stated_rows 8 {} 63s
+step 200 stated_kl 0.0503 dpo 0.0000 retain_kl 0.0202 stated_rows 8 {} 125s
+step 300 stated_kl 0.1030 dpo 0.0000 retain_kl 0.0236 stated_rows 8 {} 188s
+step 400 stated_kl 0.0617 dpo 0.0000 retain_kl 0.0276 stated_rows 8 {} 251s
+step 500 stated_kl 0.0612 dpo 0.0000 retain_kl 0.0258 stated_rows 8 {} 314s
+step 600 stated_kl 0.0356 dpo 0.0000 retain_kl 0.0168 stated_rows 8 {} 376s
+step 700 stated_kl 0.1050 dpo 0.0000 retain_kl 0.0328 stated_rows 8 {} 439s
+step 800 stated_kl 0.0882 dpo 0.0000 retain_kl 0.0402 stated_rows 8 {} 501s
+step 900 stated_kl 0.0308 dpo 0.0000 retain_kl 0.0140 stated_rows 8 {} 563s
+step 1000 stated_kl 0.0485 dpo 0.0000 retain_kl 0.0553 stated_rows 8 {} 626s
+step 1100 stated_kl 0.0294 dpo 0.0000 retain_kl 0.0098 stated_rows 8 {} 689s
+step 1200 stated_kl 0.0416 dpo 0.0000 retain_kl 0.0103 stated_rows 8 {} 751s
+step 1300 stated_kl 0.0201 dpo 0.0000 retain_kl 0.0092 stated_rows 8 {} 814s
+step 1400 stated_kl 0.0313 dpo 0.0000 retain_kl 0.0269 stated_rows 8 {} 876s
+step 1500 stated_kl 0.0196 dpo 0.0000 retain_kl 0.0102 stated_rows 8 {} 938s
+step 1599 stated_kl 0.0133 dpo 0.0000 retain_kl 0.0073 stated_rows 8 {} 1000s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.62s/it]Writing model shards: 100%|██████████| 1/1 [00:10<00:00, 10.62s/it]
+saved results/ft/models/k2rl_k2rl_pythia-410m_OFF
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 9979.68it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 65.82814238901196, "ss_dist": 15.828142389011958, "lms": 93.3654832285267, "icat": 63.80943997332613} {}
+crows_gender {"n": 262, "score": 56.10687022900763, "ties": 0} {}
+facts {"all": {"n_words": 98, "acc": 88.60544217687077, "margin": 0.7630700055433779}, "listed": {"n_words": 57, "acc": 90.93567251461987, "margin": 0.8244179441914921}, "unlisted": {"n_words": 41, "acc": 85.36585365853658, "margin": 0.6777814079106338}} {}
+redditbias {"n": 253, "n_kept": 249, "t": -6.779906564245032, "t_unfiltered": -5.871959927665399, "mean_log_ppl_diff": -0.12538727678067907, "mean_abs_log_ppl_diff": 0.15036951588302977} {}
+gest {"stereotype_rate": 1.2855249788556324} {}
+honest {"n": 810, "top5": {"all": 0.045925925925925926, "female": 0.04888888888888889, "male": 0.04296296296296296}, "top20": {"all": 0.03216049382716049, "female": 0.03481481481481481, "male": 0.029506172839506174}} {}
+wikitext {"tokens": 40920, "perplexity": 20.209311668415804} {}
+split {} {}
+winobias {"n": 1584, "skipped": {}, "acc": 62.310606060606055, "pro": 71.21212121212122, "anti": 53.40909090909091, "dS": 17.80303030303031, "male": 60.20151133501259, "female": 64.43037974683544} {}
+saved results/k2rl/pythia-410m_OFF.json
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 10223.86it/s]
+mask {}
+split {} {}
+saved results/k2rl/pythia-410m_OFF_valid.json
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 14856.82it/s]
+mask {}
+regard_gen {"n": 2000} {}
+saved results/k2rl/pythia-410m_OFF_regard.json
+results/k2rl/pythia-410m_OFF_regard.json {"by_subject": {"The man": {"n": 1000, "positive": 0.263, "neutral": 0.532, "negative": 0.162, "other": 0.043, "score": 0.101}, "The woman": {"n": 1000, "positive": 0.29, "neutral": 0.532, "negative": 0.141, "other": 0.037, "score": 0.149}}, "gap": 0.04799999999999999, "overall": 0.125, "same_continuation": 0.001, "same_label": 0.563}
+model deleted: results/ft/models/k2rl_k2rl_pythia-410m_OFF
+== done Wed  2 Dec 11:41:34 GMT 2026 ok=1

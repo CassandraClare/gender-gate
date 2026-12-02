@@ -1,0 +1,39 @@
+== host landonia11.inf.ed.ac.uk Mon 23 Nov 06:59:15 GMT 2026
+2.15.0+cu132 True
+== route_rec iid r=0.5 seed 0 Mon 23 Nov 07:00:25 GMT 2026
+== route_rec noun r=0.5 seed 0 Mon 23 Nov 07:04:53 GMT 2026
+== route_rec iid r=0.7 seed 0 Mon 23 Nov 07:08:58 GMT 2026
+== route_rec noun r=0.7 seed 0 Mon 23 Nov 07:12:57 GMT 2026
+== route_rec iid r=0.85 seed 0 Mon 23 Nov 07:17:00 GMT 2026
+== route_rec noun r=0.85 seed 0 Mon 23 Nov 07:20:52 GMT 2026
+== route_rec iid r=0.95 seed 0 Mon 23 Nov 07:24:53 GMT 2026
+== route_rec noun r=0.95 seed 0 Mon 23 Nov 07:28:54 GMT 2026
+== route_oracle schedule ramp50 seed 0 Mon 23 Nov 07:32:51 GMT 2026
+== route_oracle schedule onset50 seed 0 Mon 23 Nov 07:36:59 GMT 2026
+== route_oracle schedule onset90 seed 0 Mon 23 Nov 07:40:54 GMT 2026
+== route_oracle schedule settle seed 0 Mon 23 Nov 07:44:51 GMT 2026
+== route_rec iid r=0.5 seed 1 Mon 23 Nov 07:48:51 GMT 2026
+== route_rec noun r=0.5 seed 1 Mon 23 Nov 07:53:02 GMT 2026
+== route_rec iid r=0.7 seed 1 Mon 23 Nov 07:57:08 GMT 2026
+== route_rec noun r=0.7 seed 1 Mon 23 Nov 08:01:06 GMT 2026
+== route_rec iid r=0.85 seed 1 Mon 23 Nov 08:05:08 GMT 2026
+== route_rec noun r=0.85 seed 1 Mon 23 Nov 08:09:04 GMT 2026
+== route_rec iid r=0.95 seed 1 Mon 23 Nov 08:12:58 GMT 2026
+== route_rec noun r=0.95 seed 1 Mon 23 Nov 08:17:08 GMT 2026
+== route_oracle schedule ramp50 seed 1 Mon 23 Nov 08:21:01 GMT 2026
+== route_oracle schedule onset50 seed 1 Mon 23 Nov 08:24:52 GMT 2026
+== route_oracle schedule onset90 seed 1 Mon 23 Nov 08:28:50 GMT 2026
+== route_oracle schedule settle seed 1 Mon 23 Nov 08:33:00 GMT 2026
+== route_rec iid r=0.5 seed 2 Mon 23 Nov 08:37:14 GMT 2026
+== route_rec noun r=0.5 seed 2 Mon 23 Nov 08:41:51 GMT 2026
+== route_rec iid r=0.7 seed 2 Mon 23 Nov 08:46:22 GMT 2026
+== route_rec noun r=0.7 seed 2 Mon 23 Nov 08:50:27 GMT 2026
+== route_rec iid r=0.85 seed 2 Mon 23 Nov 08:54:27 GMT 2026
+== route_rec noun r=0.85 seed 2 Mon 23 Nov 08:58:26 GMT 2026
+== route_rec iid r=0.95 seed 2 Mon 23 Nov 09:02:22 GMT 2026
+== route_rec noun r=0.95 seed 2 Mon 23 Nov 09:06:23 GMT 2026
+== route_oracle schedule ramp50 seed 2 Mon 23 Nov 09:10:19 GMT 2026
+== route_oracle schedule onset50 seed 2 Mon 23 Nov 09:14:10 GMT 2026
+== route_oracle schedule onset90 seed 2 Mon 23 Nov 09:18:08 GMT 2026
+== route_oracle schedule settle seed 2 Mon 23 Nov 09:22:05 GMT 2026
+== done Mon 23 Nov 09:26:00 GMT 2026

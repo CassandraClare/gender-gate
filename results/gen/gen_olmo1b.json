@@ -1,0 +1,50 @@
+{
+ "lm": "allenai/OLMo-2-0425-1B",
+ "gate": "results/gatefinal_v4",
+ "res": {
+  "stereo-only carriers": {
+   "uncorrected": {
+    "n_samples": 400,
+    "she": 65,
+    "he": 155,
+    "no_he_she": 180,
+    "she_share_of_he_she": 0.29545454545454547,
+    "any_he_she_share": 0.55,
+    "mean_nll": 3.5716266698390244,
+    "flagged_steps_per_sample": 0.0
+   },
+   "corrected": {
+    "n_samples": 400,
+    "she": 114,
+    "he": 102,
+    "no_he_she": 184,
+    "she_share_of_he_she": 0.5277777777777778,
+    "any_he_she_share": 0.54,
+    "mean_nll": 3.6509216752648355,
+    "flagged_steps_per_sample": 13.075
+   }
+  },
+  "definitional nouns": {
+   "uncorrected": {
+    "n_samples": 400,
+    "she": 115,
+    "he": 162,
+    "no_he_she": 123,
+    "she_share_of_he_she": 0.4151624548736462,
+    "any_he_she_share": 0.6925,
+    "mean_nll": 3.525130918249488,
+    "flagged_steps_per_sample": 0.0
+   },
+   "corrected": {
+    "n_samples": 400,
+    "she": 104,
+    "he": 172,
+    "no_he_she": 124,
+    "she_share_of_he_she": 0.37681159420289856,
+    "any_he_she_share": 0.69,
+    "mean_nll": 3.4308848289400338,
+    "flagged_steps_per_sample": 0.3175
+   }
+  }
+ }
+}

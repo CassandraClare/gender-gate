@@ -1,0 +1,40 @@
+== host landonia11.inf.ed.ac.uk Mon 23 Nov 07:02:02 GMT 2026
+2.15.0+cu132 5.23.0 True
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:07<35:11,  7.26s/it]Loading weights:  38%|███▊      | 110/292 [00:07<00:08, 20.93it/s]Loading weights:  51%|█████▏    | 150/292 [00:09<00:06, 21.37it/s]Loading weights:  59%|█████▉    | 173/292 [00:10<00:05, 20.50it/s]Loading weights:  64%|██████▍   | 188/292 [00:10<00:04, 22.16it/s]Loading weights:  68%|██████▊   | 199/292 [00:11<00:03, 23.28it/s]Loading weights:  71%|███████   | 208/292 [00:12<00:04, 19.18it/s]Loading weights:  74%|███████▍  | 216/292 [00:12<00:03, 20.01it/s]Loading weights:  76%|███████▌  | 221/292 [00:12<00:03, 19.67it/s]Loading weights:  77%|███████▋  | 225/292 [00:13<00:03, 17.28it/s]Loading weights:  82%|████████▏ | 240/292 [00:13<00:02, 22.41it/s]Loading weights:  84%|████████▎ | 244/292 [00:13<00:02, 23.22it/s]Loading weights:  86%|████████▋ | 252/292 [00:14<00:01, 20.51it/s]Loading weights:  87%|████████▋ | 255/292 [00:14<00:02, 16.75it/s]Loading weights:  90%|█████████ | 264/292 [00:15<00:01, 18.07it/s]Loading weights:  91%|█████████▏| 267/292 [00:15<00:01, 17.19it/s]Loading weights:  95%|█████████▍| 276/292 [00:15<00:00, 20.01it/s]Loading weights:  96%|█████████▌| 279/292 [00:15<00:00, 20.31it/s]Loading weights:  99%|█████████▊| 288/292 [00:15<00:00, 26.34it/s]Loading weights: 100%|█████████▉| 291/292 [00:16<00:00, 23.76it/s]Loading weights: 100%|██████████| 292/292 [00:16<00:00, 18.11it/s]
+encoder EleutherAI/pythia-410m layers [12, 18, 24]
+cache 0 77101 9 s
+cache 10240 77101 13 s
+cache 20480 77101 18 s
+cache 30720 77101 22 s
+cache 40960 77101 27 s
+cache 51200 77101 33 s
+cache 61440 77101 40 s
+cache 71680 77101 49 s
+cached (1482391, 3072) GB 9.107810304
+A attn 0.0003 0 dev 0.9449 step 1750 chat_dev 0.959 ctx_dev 0.827 125 s
+A attn 0.0003 1 dev 0.9395 step 2250 chat_dev 0.964 ctx_dev 0.796 124 s
+A attn 0.0003 2 dev 0.9362 step 2500 chat_dev 0.921 ctx_dev 0.82 124 s
+A attn 0.001 0 dev 0.9403 step 2000 chat_dev 0.983 ctx_dev 0.802 124 s
+A attn 0.001 1 dev 0.9375 step 3250 chat_dev 0.929 ctx_dev 0.825 124 s
+A attn 0.001 2 dev 0.9453 step 2500 chat_dev 0.983 ctx_dev 0.813 124 s
+A tf 0.0003 0 dev 0.925 step 3500 chat_dev 0.98 ctx_dev 0.834 166 s
+A tf 0.0003 1 dev 0.9447 step 1500 chat_dev 0.993 ctx_dev 0.831 163 s
+A tf 0.0003 2 dev 0.911 step 750 chat_dev 0.876 ctx_dev 0.822 163 s
+A tf 0.001 0 dev 0.9483 step 1750 chat_dev 0.976 ctx_dev 0.833 163 s
+A tf 0.001 1 dev 0.9473 step 3000 chat_dev 0.983 ctx_dev 0.832 164 s
+A tf 0.001 2 dev 0.9525 step 4000 chat_dev 0.99 ctx_dev 0.83 163 s
+chosen {'dev': 0.9493642471781972, 'head': 'tf', 'lr': 0.001, 'steps': 2916, 'params': 1859841}
+B frac 0.1 seed 0 dev 0.8807
+B frac 0.1 seed 1 dev 0.9075
+B frac 0.1 seed 2 dev 0.8526
+B frac 0.3 seed 0 dev 0.9453
+B frac 0.3 seed 1 dev 0.9426
+B frac 0.3 seed 2 dev 0.9218
+B frac 1.0 seed 0 dev 0.9466
+B frac 1.0 seed 1 dev 0.9435
+B frac 1.0 seed 2 dev 0.9493
+C final seed 0 saved
+C final seed 1 saved
+C final seed 2 saved
+done report
+== done Mon 23 Nov 08:02:21 GMT 2026

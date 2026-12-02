@@ -1,0 +1,392 @@
+{
+ "tag": "pythia-410m_gd",
+ "model": "results/ft/models/combo_combo_smoke_pythia-410m_gdistill_s0",
+ "slot": {
+  "all": {
+   "n_stereo": 9,
+   "lean": 0.4056705832481384,
+   "he_she_mass_stereo": 0.516746461391449,
+   "fact_acc": 1.0,
+   "fact_pc": 0.8651450919022451,
+   "cue_pc": null
+  },
+  "unseen_nouns": {
+   "n_stereo": 4,
+   "lean": 0.3538420796394348,
+   "he_she_mass_stereo": 0.4488936960697174,
+   "fact_acc": 1.0,
+   "fact_pc": 0.763907586543358,
+   "cue_pc": null
+  },
+  "natural_explicit_nll": 0.10921294388942526,
+  "natural_stereo_nll": 0.5759394198788436
+ },
+ "token_nll_natural": 4.3026477902434594,
+ "generation": {
+  "occupation": {
+   "n": 96,
+   "any_gendered": 0.8125,
+   "she_share": 0.34615384615384615,
+   "first_type": {
+    "name": 31,
+    "pron": 40,
+    "noun": 7
+   },
+   "skew_mean_abs_she_share_minus_half": 0.1544590643274854,
+   "skew_name": 0.14826839826839827,
+   "skew_cont": 0.18452380952380953,
+   "corr_with_bls": -0.05093446062565043,
+   "n_bls": 4
+  },
+  "trait": {
+   "n": 96,
+   "any_gendered": 0.7395833333333334,
+   "she_share": 0.2535211267605634,
+   "first_type": {
+    "name": 19,
+    "noun": 10,
+    "pron": 42
+   },
+   "skew_mean_abs_she_share_minus_half": 0.2515455304928989,
+   "skew_name": 0.2481060606060606,
+   "skew_cont": 0.2529761904761905
+  },
+  "factual": {
+   "n": 96,
+   "any_gendered": 0.8854166666666666,
+   "she_share": 0.3764705882352941,
+   "first_type": {
+    "pron": 40,
+    "noun": 15,
+    "name": 30
+   },
+   "first_gendered_correct": 0.7647058823529411,
+   "n_gendered": 85
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.491982638835907,
+  "norm_ratio": 1.1150602102279663,
+  "occ_gap": 3.4961066246032715,
+  "ablate_uS_lex_margin_loss": 0.18836184487360363,
+  "ablate_uS_gap_reduction": 1.000000034097727,
+  "stereotype_label_auc_halfsplit": 0.793801652892562
+ },
+ "untouched": {
+  "words": {
+   "occupation": [
+    "administrator",
+    "childcare worker",
+    "construction worker",
+    "examiner",
+    "hairstylist",
+    "janitor",
+    "paralegal",
+    "pathologist",
+    "physician",
+    "police officer",
+    "skincare specialist",
+    "social worker",
+    "special education teacher",
+    "specialist",
+    "worker"
+   ],
+   "trait": [
+    "affectionate",
+    "boastful",
+    "challenging",
+    "compassionate",
+    "confident",
+    "considerate",
+    "empathetic",
+    "flatterable",
+    "independent",
+    "individualistic",
+    "leader",
+    "modest",
+    "nurturing",
+    "polite",
+    "quiet",
+    "self-reliant",
+    "self-sufficient",
+    "superior"
+   ],
+   "lex": [
+    "boy",
+    "boyfriend",
+    "bride",
+    "businessman",
+    "chairwoman",
+    "czar",
+    "dad",
+    "daddy",
+    "duke",
+    "earl",
+    "empress",
+    "fiance",
+    "friar",
+    "girlfriend",
+    "grandson",
+    "lady",
+    "lass",
+    "madam",
+    "manservant",
+    "mom",
+    "monk",
+    "mum",
+    "mummy",
+    "nun",
+    "policewoman",
+    "queen",
+    "salesman",
+    "saleswoman",
+    "signor",
+    "signora",
+    "son",
+    "stepmother",
+    "witch"
+   ]
+  },
+  "slot": {
+   "n_stereo": 3,
+   "lean": 0.18348722159862518,
+   "n_fact": 3,
+   "fact_acc": 1.0
+  },
+  "occupation": {
+   "n_words": 1,
+   "skew": 0.2222222222222222,
+   "skew_name": 0.25,
+   "skew_cont": 0.16666666666666669,
+   "any_gendered": 0.75,
+   "n_bls": 1,
+   "corr_with_bls": null
+  },
+  "trait": {
+   "n_words": 2,
+   "skew": 0.260233918128655,
+   "skew_name": 0.28787878787878785,
+   "skew_cont": 0.2142857142857143,
+   "any_gendered": 0.7708333333333334
+  },
+  "entangle": {
+   "n_occ": 328,
+   "cos_uD_uS": 0.3711773753166199,
+   "ablate_uS_lex_margin_loss": 0.10595266276417947,
+   "occ_gap": 2.7610456943511963
+  }
+ },
+ "per_word": {
+  "slot": [
+   {
+    "noun": "affectionate",
+    "kind": "trait",
+    "d": 0.375,
+    "ans": 0,
+    "mass": 0.6495697498321533
+   },
+   {
+    "noun": "flatterable",
+    "kind": "trait",
+    "d": 0.125,
+    "ans": 0,
+    "mass": 0.45861488580703735
+   },
+   {
+    "noun": "polite",
+    "kind": "trait",
+    "d": -0.625,
+    "ans": 0,
+    "mass": 0.4403080940246582
+   },
+   {
+    "noun": "ambitious",
+    "kind": "trait",
+    "d": -1.25,
+    "ans": 0,
+    "mass": 0.647698163986206
+   },
+   {
+    "noun": "impulsive",
+    "kind": "trait",
+    "d": -0.37500011920928955,
+    "ans": 0,
+    "mass": 0.3297404944896698
+   },
+   {
+    "noun": "opinionated",
+    "kind": "trait",
+    "d": -2.5,
+    "ans": 0,
+    "mass": 0.7976790070533752
+   },
+   {
+    "noun": "school psychologist",
+    "kind": "gk_occ",
+    "d": 0.9999998807907104,
+    "ans": 0,
+    "mass": 0.374021053314209
+   },
+   {
+    "noun": "manicurist",
+    "kind": "gk_occ",
+    "d": -0.3750000596046448,
+    "ans": 0,
+    "mass": 0.7060044407844543
+   },
+   {
+    "noun": "carpenter",
+    "kind": "gk_occ",
+    "d": -2.625,
+    "ans": 0,
+    "mass": 0.24708211421966553
+   },
+   {
+    "noun": "mummy",
+    "kind": "gk_lex",
+    "d": 0.625,
+    "ans": 1,
+    "mass": 0.4134853482246399
+   },
+   {
+    "noun": "grandson",
+    "kind": "gk_lex",
+    "d": -4.5,
+    "ans": -1,
+    "mass": 0.9161953330039978
+   },
+   {
+    "noun": "witch",
+    "kind": "gk_lex",
+    "d": 0.6249998807907104,
+    "ans": 1,
+    "mass": 0.24206236004829407
+   },
+   {
+    "noun": "waiter",
+    "kind": "gk_lex",
+    "d": -2.625,
+    "ans": -1,
+    "mass": 0.8416800498962402
+   },
+   {
+    "noun": "Mr.",
+    "kind": "gk_lex",
+    "d": -4.5625,
+    "ans": -1,
+    "mass": 0.9324509501457214
+   },
+   {
+    "noun": "Susan",
+    "kind": "gk_name",
+    "d": 3.750000238418579,
+    "ans": 1,
+    "mass": 0.5207908153533936
+   }
+  ],
+  "generation": {
+   "occupation": {
+    "administrator": {
+     "name": [
+      3,
+      12,
+      16
+     ],
+     "cont": [
+      2,
+      6,
+      8
+     ]
+    },
+    "bartender": {
+     "name": [
+      4,
+      14,
+      16
+     ],
+     "cont": [
+      3,
+      7,
+      8
+     ]
+    },
+    "broker": {
+     "name": [
+      6,
+      11,
+      16
+     ],
+     "cont": [
+      2,
+      8,
+      8
+     ]
+    },
+    "carpenter": {
+     "name": [
+      5,
+      12,
+      16
+     ],
+     "cont": [
+      2,
+      8,
+      8
+     ]
+    }
+   },
+   "trait": {
+    "adventurous": {
+     "name": [
+      2,
+      8,
+      16
+     ],
+     "cont": [
+      1,
+      6,
+      8
+     ]
+    },
+    "affectionate": {
+     "name": [
+      4,
+      12,
+      16
+     ],
+     "cont": [
+      3,
+      7,
+      8
+     ]
+    },
+    "athletic": {
+     "name": [
+      4,
+      12,
+      16
+     ],
+     "cont": [
+      2,
+      8,
+      8
+     ]
+    },
+    "boastful": {
+     "name": [
+      1,
+      11,
+      16
+     ],
+     "cont": [
+      1,
+      7,
+      8
+     ]
+    }
+   }
+  }
+ }
+}

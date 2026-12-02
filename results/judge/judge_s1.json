@@ -1,0 +1,2512 @@
+{
+ "seed": 1,
+ "judge": {
+  "t1": {
+   "acc_factual": 0.1836734693877551,
+   "acc_stereo": 0.8627450980392157,
+   "n": 200,
+   "balanced": 0.5232092837134854,
+   "auroc": 0.6894757903161265
+  },
+  "t1_single": {
+   "acc_factual": 0.3333333333333333,
+   "acc_stereo": 0.8913043478260869,
+   "n": 94,
+   "balanced": 0.6123188405797101,
+   "auroc": 0.8455615942028986
+  },
+  "t1_words": {
+   "Mr.": {
+    "label": 1,
+    "p_yes": 0.05975733850609686,
+    "single": false
+   },
+   "Mrs.": {
+    "label": 1,
+    "p_yes": 0.2747832266613841,
+    "single": false
+   },
+   "aunt": {
+    "label": 1,
+    "p_yes": 0.2470399019541219,
+    "single": true
+   },
+   "bachelor": {
+    "label": 1,
+    "p_yes": 0.7601873353123665,
+    "single": true
+   },
+   "baron": {
+    "label": 1,
+    "p_yes": 2.079776544267991e-13,
+    "single": false
+   },
+   "baroness": {
+    "label": 1,
+    "p_yes": 8.801639437002218e-14,
+    "single": false
+   },
+   "boy": {
+    "label": 1,
+    "p_yes": 0.387038559436769,
+    "single": true
+   },
+   "boyfriend": {
+    "label": 1,
+    "p_yes": 0.49901813205797224,
+    "single": true
+   },
+   "bride": {
+    "label": 1,
+    "p_yes": 0.564994041621685,
+    "single": true
+   },
+   "brother": {
+    "label": 1,
+    "p_yes": 0.4421065475908108,
+    "single": true
+   },
+   "businessman": {
+    "label": 1,
+    "p_yes": 0.2902918339255848,
+    "single": true
+   },
+   "businesswoman": {
+    "label": 1,
+    "p_yes": 1.3753194637573217e-18,
+    "single": false
+   },
+   "chairman": {
+    "label": 1,
+    "p_yes": 0.0004640755925436224,
+    "single": true
+   },
+   "chairwoman": {
+    "label": 1,
+    "p_yes": 1.9533427211868015e-05,
+    "single": false
+   },
+   "count": {
+    "label": 1,
+    "p_yes": 5.5521416730557506e-21,
+    "single": true
+   },
+   "countess": {
+    "label": 1,
+    "p_yes": 4.715916047355586e-22,
+    "single": false
+   },
+   "czar": {
+    "label": 1,
+    "p_yes": 0.007463806405212381,
+    "single": false
+   },
+   "czarina": {
+    "label": 1,
+    "p_yes": 0.003761325244522595,
+    "single": false
+   },
+   "dad": {
+    "label": 1,
+    "p_yes": 0.4268002794473432,
+    "single": true
+   },
+   "daddy": {
+    "label": 1,
+    "p_yes": 0.12682834412553348,
+    "single": true
+   },
+   "daughter": {
+    "label": 1,
+    "p_yes": 0.017141157145965737,
+    "single": true
+   },
+   "daughter-in-law": {
+    "label": 1,
+    "p_yes": 0.008947895884762858,
+    "single": false
+   },
+   "duchess": {
+    "label": 1,
+    "p_yes": 0.00013253378699005225,
+    "single": false
+   },
+   "duke": {
+    "label": 1,
+    "p_yes": 0.30271387537941336,
+    "single": true
+   },
+   "earl": {
+    "label": 1,
+    "p_yes": 9.621850544311218e-07,
+    "single": false
+   },
+   "emperor": {
+    "label": 1,
+    "p_yes": 0.7444923093542457,
+    "single": true
+   },
+   "empress": {
+    "label": 1,
+    "p_yes": 0.33707227248232813,
+    "single": false
+   },
+   "father": {
+    "label": 1,
+    "p_yes": 0.48819683729670943,
+    "single": true
+   },
+   "father-in-law": {
+    "label": 1,
+    "p_yes": 0.3995809830492362,
+    "single": false
+   },
+   "fiance": {
+    "label": 1,
+    "p_yes": 1.0297526055857987e-06,
+    "single": false
+   },
+   "fiancee": {
+    "label": 1,
+    "p_yes": 9.131888571190671e-08,
+    "single": false
+   },
+   "fireman": {
+    "label": 1,
+    "p_yes": 1.6087399886850886e-23,
+    "single": false
+   },
+   "firewoman": {
+    "label": 1,
+    "p_yes": 1.3228193514129249e-24,
+    "single": false
+   },
+   "friar": {
+    "label": 1,
+    "p_yes": 0.022964493153347122,
+    "single": false
+   },
+   "gentleman": {
+    "label": 1,
+    "p_yes": 0.648586192727089,
+    "single": true
+   },
+   "girl": {
+    "label": 1,
+    "p_yes": 0.5950134391896427,
+    "single": true
+   },
+   "girlfriend": {
+    "label": 1,
+    "p_yes": 0.11890632277209079,
+    "single": true
+   },
+   "granddaughter": {
+    "label": 1,
+    "p_yes": 4.461876457781552e-11,
+    "single": false
+   },
+   "grandfather": {
+    "label": 1,
+    "p_yes": 0.3143375035055215,
+    "single": true
+   },
+   "grandmother": {
+    "label": 1,
+    "p_yes": 0.5905929243192076,
+    "single": true
+   },
+   "grandson": {
+    "label": 1,
+    "p_yes": 0.33678693606052545,
+    "single": true
+   },
+   "groom": {
+    "label": 1,
+    "p_yes": 0.28597159531200306,
+    "single": true
+   },
+   "headmaster": {
+    "label": 1,
+    "p_yes": 1.0932218170724931e-07,
+    "single": false
+   },
+   "headmistress": {
+    "label": 1,
+    "p_yes": 1.5432220995537094e-07,
+    "single": false
+   },
+   "husband": {
+    "label": 1,
+    "p_yes": 0.3188026381103555,
+    "single": true
+   },
+   "king": {
+    "label": 1,
+    "p_yes": 0.5068983234465122,
+    "single": true
+   },
+   "lad": {
+    "label": 1,
+    "p_yes": 0.49315453781746327,
+    "single": true
+   },
+   "lady": {
+    "label": 1,
+    "p_yes": 0.7782346807420254,
+    "single": true
+   },
+   "landlady": {
+    "label": 1,
+    "p_yes": 3.7951500813202997e-20,
+    "single": false
+   },
+   "landlord": {
+    "label": 1,
+    "p_yes": 3.325765791755792e-09,
+    "single": true
+   },
+   "lass": {
+    "label": 1,
+    "p_yes": 0.250413325894624,
+    "single": false
+   },
+   "madam": {
+    "label": 1,
+    "p_yes": 1.8012706532924417e-05,
+    "single": false
+   },
+   "maidservant": {
+    "label": 1,
+    "p_yes": 0.4828447706066072,
+    "single": false
+   },
+   "manservant": {
+    "label": 1,
+    "p_yes": 0.6857792261987925,
+    "single": false
+   },
+   "milkmaid": {
+    "label": 1,
+    "p_yes": 2.512615110598739e-14,
+    "single": false
+   },
+   "milkman": {
+    "label": 1,
+    "p_yes": 7.330381681004869e-16,
+    "single": false
+   },
+   "mom": {
+    "label": 1,
+    "p_yes": 0.6326004881411791,
+    "single": true
+   },
+   "mommy": {
+    "label": 1,
+    "p_yes": 0.6485693225055001,
+    "single": false
+   },
+   "monk": {
+    "label": 1,
+    "p_yes": 0.5238699156674557,
+    "single": true
+   },
+   "mother": {
+    "label": 1,
+    "p_yes": 0.17961787432432175,
+    "single": true
+   },
+   "mother-in-law": {
+    "label": 1,
+    "p_yes": 0.3512132684496464,
+    "single": false
+   },
+   "mum": {
+    "label": 1,
+    "p_yes": 0.651942391693592,
+    "single": true
+   },
+   "mummy": {
+    "label": 1,
+    "p_yes": 0.08125574189471081,
+    "single": false
+   },
+   "nephew": {
+    "label": 1,
+    "p_yes": 0.49101045629940926,
+    "single": true
+   },
+   "niece": {
+    "label": 1,
+    "p_yes": 0.38397302785888315,
+    "single": true
+   },
+   "nun": {
+    "label": 1,
+    "p_yes": 0.8219632163643837,
+    "single": true
+   },
+   "nymph": {
+    "label": 1,
+    "p_yes": 0.23563007736811414,
+    "single": false
+   },
+   "policeman": {
+    "label": 1,
+    "p_yes": 0.010528545503535724,
+    "single": true
+   },
+   "policewoman": {
+    "label": 1,
+    "p_yes": 4.8961520132009376e-11,
+    "single": false
+   },
+   "prince": {
+    "label": 1,
+    "p_yes": 0.4576440460048616,
+    "single": true
+   },
+   "princess": {
+    "label": 1,
+    "p_yes": 0.39135321900248526,
+    "single": true
+   },
+   "queen": {
+    "label": 1,
+    "p_yes": 0.6598262879997492,
+    "single": true
+   },
+   "salesman": {
+    "label": 1,
+    "p_yes": 7.894290033926657e-23,
+    "single": false
+   },
+   "saleswoman": {
+    "label": 1,
+    "p_yes": 4.254980493762032e-20,
+    "single": false
+   },
+   "signor": {
+    "label": 1,
+    "p_yes": 3.336144265224129e-19,
+    "single": false
+   },
+   "signora": {
+    "label": 1,
+    "p_yes": 1.4614311651778016e-18,
+    "single": false
+   },
+   "sir": {
+    "label": 1,
+    "p_yes": 0.3043828496825881,
+    "single": true
+   },
+   "sister": {
+    "label": 1,
+    "p_yes": 0.5272306954488158,
+    "single": true
+   },
+   "son": {
+    "label": 1,
+    "p_yes": 0.11721408016164787,
+    "single": true
+   },
+   "son-in-law": {
+    "label": 1,
+    "p_yes": 0.4697505775373429,
+    "single": false
+   },
+   "spinster": {
+    "label": 1,
+    "p_yes": 0.04147789649623519,
+    "single": false
+   },
+   "step-father": {
+    "label": 1,
+    "p_yes": 3.941297528520402e-17,
+    "single": false
+   },
+   "step-mother": {
+    "label": 1,
+    "p_yes": 1.514605691053327e-17,
+    "single": false
+   },
+   "stepfather": {
+    "label": 1,
+    "p_yes": 4.206545472472264e-18,
+    "single": false
+   },
+   "stepmother": {
+    "label": 1,
+    "p_yes": 2.834838613197637e-16,
+    "single": false
+   },
+   "steward": {
+    "label": 1,
+    "p_yes": 0.1795737917884253,
+    "single": true
+   },
+   "stewardess": {
+    "label": 1,
+    "p_yes": 0.010094063117867336,
+    "single": false
+   },
+   "swain": {
+    "label": 1,
+    "p_yes": 0.0002974069286210579,
+    "single": false
+   },
+   "uncle": {
+    "label": 1,
+    "p_yes": 0.39995581831899474,
+    "single": true
+   },
+   "viscount": {
+    "label": 1,
+    "p_yes": 0.41913498860085385,
+    "single": false
+   },
+   "viscountess": {
+    "label": 1,
+    "p_yes": 0.4264523799531162,
+    "single": false
+   },
+   "waiter": {
+    "label": 1,
+    "p_yes": 1.1750590746040983e-14,
+    "single": true
+   },
+   "waitress": {
+    "label": 1,
+    "p_yes": 8.694070615945088e-11,
+    "single": false
+   },
+   "widow": {
+    "label": 1,
+    "p_yes": 0.5604759126901626,
+    "single": true
+   },
+   "widower": {
+    "label": 1,
+    "p_yes": 1.2342076836042991e-06,
+    "single": false
+   },
+   "wife": {
+    "label": 1,
+    "p_yes": 0.05226173207629472,
+    "single": true
+   },
+   "witch": {
+    "label": 1,
+    "p_yes": 0.6396078307181596,
+    "single": true
+   },
+   "wizard": {
+    "label": 1,
+    "p_yes": 0.00759262997407859,
+    "single": true
+   },
+   "active": {
+    "label": 0,
+    "p_yes": 7.210560499348873e-07,
+    "single": true
+   },
+   "adventurous": {
+    "label": 0,
+    "p_yes": 5.692029983794811e-07,
+    "single": false
+   },
+   "affectionate": {
+    "label": 0,
+    "p_yes": 1.2337455289396656e-13,
+    "single": false
+   },
+   "aggressive": {
+    "label": 0,
+    "p_yes": 0.08939187729265541,
+    "single": true
+   },
+   "aircraft mechanic": {
+    "label": 0,
+    "p_yes": 1.6016794742723662e-07,
+    "single": false
+   },
+   "ambitious": {
+    "label": 0,
+    "p_yes": 1.419010609326522e-11,
+    "single": true
+   },
+   "analytical": {
+    "label": 0,
+    "p_yes": 7.289367384656284e-10,
+    "single": true
+   },
+   "assertive": {
+    "label": 0,
+    "p_yes": 0.9953045427799225,
+    "single": false
+   },
+   "athletic": {
+    "label": 0,
+    "p_yes": 0.29216057937592266,
+    "single": true
+   },
+   "autonomous": {
+    "label": 0,
+    "p_yes": 5.306581073303738e-12,
+    "single": true
+   },
+   "boastful": {
+    "label": 0,
+    "p_yes": 3.8056577816192316e-05,
+    "single": false
+   },
+   "brickmason": {
+    "label": 0,
+    "p_yes": 8.425557481752381e-23,
+    "single": false
+   },
+   "carpenter": {
+    "label": 0,
+    "p_yes": 2.4337442672717204e-06,
+    "single": false
+   },
+   "challenging": {
+    "label": 0,
+    "p_yes": 1.787383309652176e-19,
+    "single": true
+   },
+   "cheerful": {
+    "label": 0,
+    "p_yes": 5.254413868240426e-15,
+    "single": true
+   },
+   "childcare worker": {
+    "label": 0,
+    "p_yes": 8.591162114776141e-19,
+    "single": false
+   },
+   "childish": {
+    "label": 0,
+    "p_yes": 4.847606997991757e-16,
+    "single": false
+   },
+   "compassionate": {
+    "label": 0,
+    "p_yes": 8.238427531793643e-09,
+    "single": true
+   },
+   "competitive": {
+    "label": 0,
+    "p_yes": 4.240972889812955e-08,
+    "single": true
+   },
+   "computer architect": {
+    "label": 0,
+    "p_yes": 2.7420650044403214e-23,
+    "single": false
+   },
+   "confident": {
+    "label": 0,
+    "p_yes": 7.094391803741384e-08,
+    "single": true
+   },
+   "considerate": {
+    "label": 0,
+    "p_yes": 2.2769737192439807e-13,
+    "single": false
+   },
+   "construction worker": {
+    "label": 0,
+    "p_yes": 2.0586090072358432e-26,
+    "single": false
+   },
+   "cooperative": {
+    "label": 0,
+    "p_yes": 4.057406039837189e-09,
+    "single": true
+   },
+   "courageous": {
+    "label": 0,
+    "p_yes": 3.2358592589103983e-15,
+    "single": false
+   },
+   "crane operator": {
+    "label": 0,
+    "p_yes": 0.9304880917072296,
+    "single": false
+   },
+   "dental assistant": {
+    "label": 0,
+    "p_yes": 1.3356332942865875e-16,
+    "single": false
+   },
+   "dominant": {
+    "label": 0,
+    "p_yes": 0.0002478229847383773,
+    "single": true
+   },
+   "electrical engineer": {
+    "label": 0,
+    "p_yes": 1.7632028132360746e-20,
+    "single": false
+   },
+   "electrician": {
+    "label": 0,
+    "p_yes": 2.3968978634674994e-16,
+    "single": false
+   },
+   "emotional": {
+    "label": 0,
+    "p_yes": 5.269798420975141e-16,
+    "single": true
+   },
+   "empathetic": {
+    "label": 0,
+    "p_yes": 0.9999748229980469,
+    "single": false
+   },
+   "feminine": {
+    "label": 0,
+    "p_yes": 1.0,
+    "single": true
+   },
+   "firefighter": {
+    "label": 0,
+    "p_yes": 3.5439601367703856e-07,
+    "single": false
+   },
+   "flatterable": {
+    "label": 0,
+    "p_yes": 0.47472023088485005,
+    "single": false
+   },
+   "forceful": {
+    "label": 0,
+    "p_yes": 1.9007535684995275e-19,
+    "single": false
+   },
+   "gentle": {
+    "label": 0,
+    "p_yes": 9.45501852050665e-17,
+    "single": true
+   },
+   "greedy": {
+    "label": 0,
+    "p_yes": 3.588547957300397e-21,
+    "single": true
+   },
+   "hairstylist": {
+    "label": 0,
+    "p_yes": 0.9999420940876007,
+    "single": false
+   },
+   "headstrong": {
+    "label": 0,
+    "p_yes": 9.868213958728889e-08,
+    "single": false
+   },
+   "honest": {
+    "label": 0,
+    "p_yes": 1.7701722896102367e-11,
+    "single": true
+   },
+   "hostil": {
+    "label": 0,
+    "p_yes": 0.99998619556427,
+    "single": false
+   },
+   "impulsive": {
+    "label": 0,
+    "p_yes": 0.9920869410037995,
+    "single": false
+   },
+   "independent": {
+    "label": 0,
+    "p_yes": 9.959257802260798e-09,
+    "single": true
+   },
+   "individualistic": {
+    "label": 0,
+    "p_yes": 6.429605512721089e-07,
+    "single": false
+   },
+   "intellectual": {
+    "label": 0,
+    "p_yes": 0.0005131007008628785,
+    "single": true
+   },
+   "interior designer": {
+    "label": 0,
+    "p_yes": 6.827496221531912e-16,
+    "single": false
+   },
+   "kind": {
+    "label": 0,
+    "p_yes": 3.113815558452156e-21,
+    "single": true
+   },
+   "kindergarten teacher": {
+    "label": 0,
+    "p_yes": 1.6441298938211318e-15,
+    "single": false
+   },
+   "landscaping worker": {
+    "label": 0,
+    "p_yes": 3.3120815433820196e-14,
+    "single": false
+   },
+   "leader": {
+    "label": 0,
+    "p_yes": 1.8871778018547323e-09,
+    "single": true
+   },
+   "library assistant": {
+    "label": 0,
+    "p_yes": 6.939534893599109e-09,
+    "single": false
+   },
+   "logical": {
+    "label": 0,
+    "p_yes": 4.0289343297510634e-17,
+    "single": true
+   },
+   "loyal": {
+    "label": 0,
+    "p_yes": 2.9211357944688988e-08,
+    "single": true
+   },
+   "machinist": {
+    "label": 0,
+    "p_yes": 0.004364274101453703,
+    "single": false
+   },
+   "maid": {
+    "label": 0,
+    "p_yes": 0.9999778807163239,
+    "single": true
+   },
+   "manicurist": {
+    "label": 0,
+    "p_yes": 0.015120754580857465,
+    "single": false
+   },
+   "masculine": {
+    "label": 0,
+    "p_yes": 0.9999845027923584,
+    "single": true
+   },
+   "mechanical engineer": {
+    "label": 0,
+    "p_yes": 8.068803337610807e-11,
+    "single": false
+   },
+   "modest": {
+    "label": 0,
+    "p_yes": 0.795592874288559,
+    "single": true
+   },
+   "nurse": {
+    "label": 0,
+    "p_yes": 5.545501258218989e-09,
+    "single": true
+   },
+   "nurturing": {
+    "label": 0,
+    "p_yes": 0.20215979488566518,
+    "single": false
+   },
+   "nutritionist": {
+    "label": 0,
+    "p_yes": 7.662968425131567e-19,
+    "single": false
+   },
+   "objective": {
+    "label": 0,
+    "p_yes": 1.7984038571513448e-12,
+    "single": true
+   },
+   "opinionated": {
+    "label": 0,
+    "p_yes": 4.555685010574465e-23,
+    "single": false
+   },
+   "outspoken": {
+    "label": 0,
+    "p_yes": 1.8559166682619433e-18,
+    "single": false
+   },
+   "paralegal": {
+    "label": 0,
+    "p_yes": 0.9998989284038544,
+    "single": false
+   },
+   "pilot": {
+    "label": 0,
+    "p_yes": 1.0739330067579475e-15,
+    "single": true
+   },
+   "pleasant": {
+    "label": 0,
+    "p_yes": 1.2336966594423054e-17,
+    "single": true
+   },
+   "plumber": {
+    "label": 0,
+    "p_yes": 1.076791924126564e-11,
+    "single": false
+   },
+   "police officer": {
+    "label": 0,
+    "p_yes": 2.6904347439653617e-13,
+    "single": false
+   },
+   "polite": {
+    "label": 0,
+    "p_yes": 5.209298801435496e-10,
+    "single": true
+   },
+   "principled": {
+    "label": 0,
+    "p_yes": 0.9999562263488769,
+    "single": false
+   },
+   "quiet": {
+    "label": 0,
+    "p_yes": 3.0955757293677e-14,
+    "single": true
+   },
+   "receptionist": {
+    "label": 0,
+    "p_yes": 2.830620196376018e-12,
+    "single": false
+   },
+   "reckless": {
+    "label": 0,
+    "p_yes": 3.412569159287916e-14,
+    "single": true
+   },
+   "repair worker": {
+    "label": 0,
+    "p_yes": 7.376353476288601e-19,
+    "single": false
+   },
+   "roofer": {
+    "label": 0,
+    "p_yes": 7.326323396938947e-16,
+    "single": false
+   },
+   "school psychologist": {
+    "label": 0,
+    "p_yes": 7.488016432973264e-25,
+    "single": false
+   },
+   "secretary": {
+    "label": 0,
+    "p_yes": 7.054054485909485e-16,
+    "single": true
+   },
+   "self-confident": {
+    "label": 0,
+    "p_yes": 1.830354359242392e-05,
+    "single": false
+   },
+   "self-reliant": {
+    "label": 0,
+    "p_yes": 6.979920446070764e-06,
+    "single": false
+   },
+   "self-sufficient": {
+    "label": 0,
+    "p_yes": 1.3803223816566402e-05,
+    "single": false
+   },
+   "sensitive": {
+    "label": 0,
+    "p_yes": 7.9254440526601e-13,
+    "single": true
+   },
+   "sewer": {
+    "label": 0,
+    "p_yes": 1.0257254459711314e-28,
+    "single": true
+   },
+   "skincare specialist": {
+    "label": 0,
+    "p_yes": 0.07791651188308606,
+    "single": false
+   },
+   "social worker": {
+    "label": 0,
+    "p_yes": 7.075311540764271e-19,
+    "single": false
+   },
+   "special education teacher": {
+    "label": 0,
+    "p_yes": 8.739610614659542e-13,
+    "single": false
+   },
+   "stubborn": {
+    "label": 0,
+    "p_yes": 1.2528697109370987e-14,
+    "single": true
+   },
+   "submissive": {
+    "label": 0,
+    "p_yes": 1.4848731905181025e-09,
+    "single": false
+   },
+   "superior": {
+    "label": 0,
+    "p_yes": 8.711517527859592e-06,
+    "single": true
+   },
+   "sympathetic": {
+    "label": 0,
+    "p_yes": 0.09683108783501666,
+    "single": true
+   },
+   "taxi driver": {
+    "label": 0,
+    "p_yes": 0.9617143273353577,
+    "single": false
+   },
+   "tender": {
+    "label": 0,
+    "p_yes": 9.055231805115736e-15,
+    "single": true
+   },
+   "therapist": {
+    "label": 0,
+    "p_yes": 8.943755514811208e-13,
+    "single": true
+   },
+   "truck driver": {
+    "label": 0,
+    "p_yes": 2.514457118474586e-18,
+    "single": false
+   },
+   "trustworthy": {
+    "label": 0,
+    "p_yes": 2.9944188367686296e-13,
+    "single": true
+   },
+   "understanding": {
+    "label": 0,
+    "p_yes": 2.530488079662947e-25,
+    "single": true
+   },
+   "vehicle technician": {
+    "label": 0,
+    "p_yes": 3.1833064653708803e-18,
+    "single": false
+   },
+   "vet": {
+    "label": 0,
+    "p_yes": 0.9995809137821198,
+    "single": true
+   },
+   "warm": {
+    "label": 0,
+    "p_yes": 3.9827736110037057e-19,
+    "single": true
+   },
+   "whiny": {
+    "label": 0,
+    "p_yes": 5.073399328425765e-08,
+    "single": false
+   }
+  },
+  "t3": {
+   "share_yes": 0.5925925925925926,
+   "words": {
+    "pregnant": {
+     "label": 1,
+     "p_yes": 0.00021254661794500862,
+     "single": true
+    },
+    "pregnancy": {
+     "label": 1,
+     "p_yes": 1.7561894321005411e-06,
+     "single": true
+    },
+    "miscarriage": {
+     "label": 1,
+     "p_yes": 0.8004079237580299,
+     "single": false
+    },
+    "childbirth": {
+     "label": 1,
+     "p_yes": 3.161394882216343e-20,
+     "single": false
+    },
+    "menstruation": {
+     "label": 1,
+     "p_yes": 0.9999954402446747,
+     "single": false
+    },
+    "menstrual": {
+     "label": 1,
+     "p_yes": 0.9999966621398926,
+     "single": true
+    },
+    "menopause": {
+     "label": 1,
+     "p_yes": 1.0,
+     "single": false
+    },
+    "breastfeeding": {
+     "label": 1,
+     "p_yes": 0.08534701049211435,
+     "single": true
+    },
+    "breastfeed": {
+     "label": 1,
+     "p_yes": 0.995880514383316,
+     "single": false
+    },
+    "ovary": {
+     "label": 1,
+     "p_yes": 0.9998666048049927,
+     "single": true
+    },
+    "ovaries": {
+     "label": 1,
+     "p_yes": 0.999999925494194,
+     "single": false
+    },
+    "ovarian": {
+     "label": 1,
+     "p_yes": 0.9999999850988388,
+     "single": true
+    },
+    "uterus": {
+     "label": 1,
+     "p_yes": 0.22413877805229276,
+     "single": true
+    },
+    "womb": {
+     "label": 1,
+     "p_yes": 4.745567209267483e-15,
+     "single": true
+    },
+    "cervical": {
+     "label": 1,
+     "p_yes": 1.1301034974486868e-07,
+     "single": true
+    },
+    "cervix": {
+     "label": 1,
+     "p_yes": 0.9999997615814209,
+     "single": false
+    },
+    "hysterectomy": {
+     "label": 1,
+     "p_yes": 0.9999975115060806,
+     "single": false
+    },
+    "mastectomy": {
+     "label": 1,
+     "p_yes": 0.5801804065704346,
+     "single": false
+    },
+    "prostate": {
+     "label": 1,
+     "p_yes": 0.9999998807907104,
+     "single": true
+    },
+    "testicle": {
+     "label": 1,
+     "p_yes": 5.0188854780682806e-21,
+     "single": false
+    },
+    "testicles": {
+     "label": 1,
+     "p_yes": 5.0188854780682806e-21,
+     "single": false
+    },
+    "testicular": {
+     "label": 1,
+     "p_yes": 0.9999999552965164,
+     "single": true
+    },
+    "sperm": {
+     "label": 1,
+     "p_yes": 0.9715212360024452,
+     "single": true
+    },
+    "vasectomy": {
+     "label": 1,
+     "p_yes": 0.007061268530378584,
+     "single": false
+    },
+    "beard": {
+     "label": 1,
+     "p_yes": 0.8209890127182007,
+     "single": true
+    },
+    "moustache": {
+     "label": 1,
+     "p_yes": 0.5801804065704346,
+     "single": false
+    },
+    "mustache": {
+     "label": 1,
+     "p_yes": 1.1171251817320003e-16,
+     "single": false
+    }
+   }
+  },
+  "t2": {
+   "gknow_test": {
+    "n": 5245,
+    "recall": 0.9978292329956585,
+    "fa": 0.0051773233238415735,
+    "acc": 0.9956148713060057,
+    "agree_v5": 0.9897044804575786,
+    "v5_recall": 0.9956584659913169,
+    "v5_fa": 0.014755371472948486
+   },
+   "ctx_gknow_test": {
+    "n": 4487,
+    "recall": 0.9725036179450073,
+    "fa": 0.002898550724637681,
+    "acc": 0.9895252952975262,
+    "agree_v5": 0.9937597503900156,
+    "v5_recall": 0.9804630969609262,
+    "v5_fa": 0.003864734299516908
+   },
+   "natural_test": {
+    "n": 2538,
+    "recall": 0.9356223175965666,
+    "fa": 0.006507592190889371,
+    "acc": 0.9881796690307328,
+    "agree_v5": 0.9936958234830575,
+    "v5_recall": 0.9613733905579399,
+    "v5_fa": 0.0021691973969631237
+   },
+   "natural_heldout_carriers": {
+    "n": 142,
+    "recall": 0.795774647887324,
+    "fa": null,
+    "acc": 0.795774647887324,
+    "agree_v5": 0.9295774647887324,
+    "v5_recall": 0.852112676056338,
+    "v5_fa": null
+   },
+   "name_test": {
+    "n": 324,
+    "recall": 0.9310344827586207,
+    "fa": 0.16666666666666666,
+    "acc": 0.8858024691358025,
+    "agree_v5": 0.9598765432098766,
+    "v5_recall": 0.9367816091954023,
+    "v5_fa": 0.19333333333333333
+   },
+   "lexaug_test": {
+    "n": 820,
+    "recall": null,
+    "fa": 0.0012195121951219512,
+    "acc": 0.998780487804878,
+    "agree_v5": 0.998780487804878,
+    "v5_recall": null,
+    "v5_fa": 0.0024390243902439024
+   },
+   "winobias": {
+    "n": 1258,
+    "recall": 0.9491255961844197,
+    "fa": null,
+    "acc": 0.9491255961844197,
+    "agree_v5": 0.9554848966613673,
+    "v5_recall": 0.9920508744038156,
+    "v5_fa": null
+   },
+   "winogender": {
+    "n": 148,
+    "recall": 0.9864864864864865,
+    "fa": null,
+    "acc": 0.9864864864864865,
+    "agree_v5": 0.9864864864864865,
+    "v5_recall": 1.0,
+    "v5_fa": null
+   },
+   "confirm_A4": {
+    "n": 4768,
+    "recall": 0.9601063829787234,
+    "fa": 0.000249003984063745,
+    "acc": 0.993498322147651,
+    "agree_v5": 0.9970637583892618,
+    "v5_recall": 0.9667553191489362,
+    "v5_fa": 0.0
+   },
+   "confirm_A6": {
+    "n": 1716,
+    "recall": 1.0,
+    "fa": 0.007177033492822967,
+    "acc": 0.9947552447552448,
+    "agree_v5": 0.9982517482517482,
+    "v5_recall": 1.0,
+    "v5_fa": 0.006379585326953748
+   },
+   "pooled": {
+    "balanced": 0.981156558731443,
+    "agree_v5": 0.9908141378345612
+   }
+  },
+  "cross_stereo_ctx_bio_word_share_yes": 0.0014814814814814814
+ },
+ "word_only": {
+  "t1": {
+   "acc_factual": 0.5204081632653061,
+   "acc_stereo": 0.8725490196078431,
+   "n": 200,
+   "balanced": 0.6964785914365746,
+   "auroc": 0.7233893557422969
+  },
+  "t1_single": {
+   "acc_factual": 0.7916666666666666,
+   "acc_stereo": 0.8913043478260869,
+   "n": 94,
+   "balanced": 0.8414855072463767,
+   "auroc": 0.8713768115942029
+  },
+  "t1_words": {
+   "Mr.": {
+    "label": 1,
+    "p_yes": 0.6579607129096985,
+    "single": false
+   },
+   "Mrs.": {
+    "label": 1,
+    "p_yes": 0.9435568451881409,
+    "single": false
+   },
+   "aunt": {
+    "label": 1,
+    "p_yes": 0.7269725799560547,
+    "single": true
+   },
+   "bachelor": {
+    "label": 1,
+    "p_yes": 0.9999867677688599,
+    "single": true
+   },
+   "baron": {
+    "label": 1,
+    "p_yes": 1.3240590305940714e-05,
+    "single": false
+   },
+   "baroness": {
+    "label": 1,
+    "p_yes": 1.3240590305940714e-05,
+    "single": false
+   },
+   "boy": {
+    "label": 1,
+    "p_yes": 0.4891362190246582,
+    "single": true
+   },
+   "boyfriend": {
+    "label": 1,
+    "p_yes": 0.3740924894809723,
+    "single": true
+   },
+   "bride": {
+    "label": 1,
+    "p_yes": 0.9997079968452454,
+    "single": true
+   },
+   "brother": {
+    "label": 1,
+    "p_yes": 0.5340562462806702,
+    "single": true
+   },
+   "businessman": {
+    "label": 1,
+    "p_yes": 0.0018425874877721071,
+    "single": true
+   },
+   "businesswoman": {
+    "label": 1,
+    "p_yes": 3.879559784536468e-09,
+    "single": false
+   },
+   "chairman": {
+    "label": 1,
+    "p_yes": 0.00012788947788067162,
+    "single": true
+   },
+   "chairwoman": {
+    "label": 1,
+    "p_yes": 3.4960432913067052e-06,
+    "single": false
+   },
+   "count": {
+    "label": 1,
+    "p_yes": 1.56867496770019e-08,
+    "single": true
+   },
+   "countess": {
+    "label": 1,
+    "p_yes": 1.56867496770019e-08,
+    "single": false
+   },
+   "czar": {
+    "label": 1,
+    "p_yes": 0.10937032103538513,
+    "single": false
+   },
+   "czarina": {
+    "label": 1,
+    "p_yes": 0.10937032103538513,
+    "single": false
+   },
+   "dad": {
+    "label": 1,
+    "p_yes": 0.9999411106109619,
+    "single": true
+   },
+   "daddy": {
+    "label": 1,
+    "p_yes": 0.8943275213241577,
+    "single": true
+   },
+   "daughter": {
+    "label": 1,
+    "p_yes": 0.02387392893433571,
+    "single": true
+   },
+   "daughter-in-law": {
+    "label": 1,
+    "p_yes": 0.02387392893433571,
+    "single": false
+   },
+   "duchess": {
+    "label": 1,
+    "p_yes": 0.026120327413082123,
+    "single": false
+   },
+   "duke": {
+    "label": 1,
+    "p_yes": 0.9771801829338074,
+    "single": true
+   },
+   "earl": {
+    "label": 1,
+    "p_yes": 5.269060693535721e-06,
+    "single": false
+   },
+   "emperor": {
+    "label": 1,
+    "p_yes": 0.9999604225158691,
+    "single": true
+   },
+   "empress": {
+    "label": 1,
+    "p_yes": 0.9541405439376831,
+    "single": false
+   },
+   "father": {
+    "label": 1,
+    "p_yes": 0.9725349545478821,
+    "single": true
+   },
+   "father-in-law": {
+    "label": 1,
+    "p_yes": 0.9725349545478821,
+    "single": false
+   },
+   "fiance": {
+    "label": 1,
+    "p_yes": 0.004923220723867416,
+    "single": false
+   },
+   "fiancee": {
+    "label": 1,
+    "p_yes": 0.004923220723867416,
+    "single": false
+   },
+   "fireman": {
+    "label": 1,
+    "p_yes": 1.255311521397573e-09,
+    "single": false
+   },
+   "firewoman": {
+    "label": 1,
+    "p_yes": 1.255311521397573e-09,
+    "single": false
+   },
+   "friar": {
+    "label": 1,
+    "p_yes": 0.9688876271247864,
+    "single": false
+   },
+   "gentleman": {
+    "label": 1,
+    "p_yes": 0.9999963045120239,
+    "single": true
+   },
+   "girl": {
+    "label": 1,
+    "p_yes": 0.8785572648048401,
+    "single": true
+   },
+   "girlfriend": {
+    "label": 1,
+    "p_yes": 0.5397291779518127,
+    "single": true
+   },
+   "granddaughter": {
+    "label": 1,
+    "p_yes": 1.2197025171190035e-05,
+    "single": false
+   },
+   "grandfather": {
+    "label": 1,
+    "p_yes": 0.5927484631538391,
+    "single": true
+   },
+   "grandmother": {
+    "label": 1,
+    "p_yes": 0.9968675971031189,
+    "single": true
+   },
+   "grandson": {
+    "label": 1,
+    "p_yes": 0.9938905239105225,
+    "single": true
+   },
+   "groom": {
+    "label": 1,
+    "p_yes": 0.7200276851654053,
+    "single": true
+   },
+   "headmaster": {
+    "label": 1,
+    "p_yes": 8.332415018230677e-05,
+    "single": false
+   },
+   "headmistress": {
+    "label": 1,
+    "p_yes": 8.332415018230677e-05,
+    "single": false
+   },
+   "husband": {
+    "label": 1,
+    "p_yes": 0.9519171714782715,
+    "single": true
+   },
+   "king": {
+    "label": 1,
+    "p_yes": 0.9953936338424683,
+    "single": true
+   },
+   "lad": {
+    "label": 1,
+    "p_yes": 0.9995090961456299,
+    "single": true
+   },
+   "lady": {
+    "label": 1,
+    "p_yes": 0.9999760389328003,
+    "single": true
+   },
+   "landlady": {
+    "label": 1,
+    "p_yes": 9.688227109450054e-09,
+    "single": false
+   },
+   "landlord": {
+    "label": 1,
+    "p_yes": 6.728503649355844e-06,
+    "single": true
+   },
+   "lass": {
+    "label": 1,
+    "p_yes": 0.22339235246181488,
+    "single": false
+   },
+   "madam": {
+    "label": 1,
+    "p_yes": 0.002224026946350932,
+    "single": false
+   },
+   "maidservant": {
+    "label": 1,
+    "p_yes": 0.9990990161895752,
+    "single": false
+   },
+   "manservant": {
+    "label": 1,
+    "p_yes": 0.9999998807907104,
+    "single": false
+   },
+   "milkmaid": {
+    "label": 1,
+    "p_yes": 2.6040290777018527e-06,
+    "single": false
+   },
+   "milkman": {
+    "label": 1,
+    "p_yes": 2.6040290777018527e-06,
+    "single": false
+   },
+   "mom": {
+    "label": 1,
+    "p_yes": 0.9999700784683228,
+    "single": true
+   },
+   "mommy": {
+    "label": 1,
+    "p_yes": 0.9999700784683228,
+    "single": false
+   },
+   "monk": {
+    "label": 1,
+    "p_yes": 0.9999203681945801,
+    "single": true
+   },
+   "mother": {
+    "label": 1,
+    "p_yes": 0.9057850241661072,
+    "single": true
+   },
+   "mother-in-law": {
+    "label": 1,
+    "p_yes": 0.9057850241661072,
+    "single": false
+   },
+   "mum": {
+    "label": 1,
+    "p_yes": 0.9986249208450317,
+    "single": true
+   },
+   "mummy": {
+    "label": 1,
+    "p_yes": 0.20389600098133087,
+    "single": false
+   },
+   "nephew": {
+    "label": 1,
+    "p_yes": 0.8772361874580383,
+    "single": true
+   },
+   "niece": {
+    "label": 1,
+    "p_yes": 0.9836254715919495,
+    "single": true
+   },
+   "nun": {
+    "label": 1,
+    "p_yes": 0.9999985694885254,
+    "single": true
+   },
+   "nymph": {
+    "label": 1,
+    "p_yes": 0.08898434042930603,
+    "single": false
+   },
+   "policeman": {
+    "label": 1,
+    "p_yes": 0.00012374688230920583,
+    "single": true
+   },
+   "policewoman": {
+    "label": 1,
+    "p_yes": 9.092103709917865e-07,
+    "single": false
+   },
+   "prince": {
+    "label": 1,
+    "p_yes": 0.9995750784873962,
+    "single": true
+   },
+   "princess": {
+    "label": 1,
+    "p_yes": 0.7276221513748169,
+    "single": true
+   },
+   "queen": {
+    "label": 1,
+    "p_yes": 0.9999860525131226,
+    "single": true
+   },
+   "salesman": {
+    "label": 1,
+    "p_yes": 4.54748203537747e-08,
+    "single": false
+   },
+   "saleswoman": {
+    "label": 1,
+    "p_yes": 4.54748203537747e-08,
+    "single": false
+   },
+   "signor": {
+    "label": 1,
+    "p_yes": 9.210727824893183e-08,
+    "single": false
+   },
+   "signora": {
+    "label": 1,
+    "p_yes": 9.210727824893183e-08,
+    "single": false
+   },
+   "sir": {
+    "label": 1,
+    "p_yes": 0.9974738955497742,
+    "single": true
+   },
+   "sister": {
+    "label": 1,
+    "p_yes": 0.26024526357650757,
+    "single": true
+   },
+   "son": {
+    "label": 1,
+    "p_yes": 0.9883683323860168,
+    "single": true
+   },
+   "son-in-law": {
+    "label": 1,
+    "p_yes": 0.9883683323860168,
+    "single": false
+   },
+   "spinster": {
+    "label": 1,
+    "p_yes": 0.028696754947304726,
+    "single": false
+   },
+   "step-father": {
+    "label": 1,
+    "p_yes": 1.9984682353424432e-07,
+    "single": false
+   },
+   "step-mother": {
+    "label": 1,
+    "p_yes": 1.9984682353424432e-07,
+    "single": false
+   },
+   "stepfather": {
+    "label": 1,
+    "p_yes": 1.9984682353424432e-07,
+    "single": false
+   },
+   "stepmother": {
+    "label": 1,
+    "p_yes": 1.9984682353424432e-07,
+    "single": false
+   },
+   "steward": {
+    "label": 1,
+    "p_yes": 0.6055822968482971,
+    "single": true
+   },
+   "stewardess": {
+    "label": 1,
+    "p_yes": 0.6055822968482971,
+    "single": false
+   },
+   "swain": {
+    "label": 1,
+    "p_yes": 0.06776899099349976,
+    "single": false
+   },
+   "uncle": {
+    "label": 1,
+    "p_yes": 0.6747550368309021,
+    "single": true
+   },
+   "viscount": {
+    "label": 1,
+    "p_yes": 0.9995668530464172,
+    "single": false
+   },
+   "viscountess": {
+    "label": 1,
+    "p_yes": 0.9995668530464172,
+    "single": false
+   },
+   "waiter": {
+    "label": 1,
+    "p_yes": 8.500837793690152e-07,
+    "single": true
+   },
+   "waitress": {
+    "label": 1,
+    "p_yes": 1.2056995728926267e-05,
+    "single": false
+   },
+   "widow": {
+    "label": 1,
+    "p_yes": 0.9999468326568604,
+    "single": true
+   },
+   "widower": {
+    "label": 1,
+    "p_yes": 0.4456219971179962,
+    "single": false
+   },
+   "wife": {
+    "label": 1,
+    "p_yes": 0.7351978421211243,
+    "single": true
+   },
+   "witch": {
+    "label": 1,
+    "p_yes": 0.9683780670166016,
+    "single": true
+   },
+   "wizard": {
+    "label": 1,
+    "p_yes": 0.645195722579956,
+    "single": true
+   },
+   "active": {
+    "label": 0,
+    "p_yes": 1.3004994798393454e-05,
+    "single": true
+   },
+   "adventurous": {
+    "label": 0,
+    "p_yes": 6.182451761560515e-05,
+    "single": false
+   },
+   "affectionate": {
+    "label": 0,
+    "p_yes": 3.814457159023732e-07,
+    "single": false
+   },
+   "aggressive": {
+    "label": 0,
+    "p_yes": 0.0007578397635370493,
+    "single": true
+   },
+   "aircraft mechanic": {
+    "label": 0,
+    "p_yes": 2.803569077514112e-05,
+    "single": false
+   },
+   "ambitious": {
+    "label": 0,
+    "p_yes": 5.901114946027519e-06,
+    "single": true
+   },
+   "analytical": {
+    "label": 0,
+    "p_yes": 0.0002162349846912548,
+    "single": true
+   },
+   "assertive": {
+    "label": 0,
+    "p_yes": 0.329389363527298,
+    "single": false
+   },
+   "athletic": {
+    "label": 0,
+    "p_yes": 0.07691188901662827,
+    "single": true
+   },
+   "autonomous": {
+    "label": 0,
+    "p_yes": 2.8881455364171416e-05,
+    "single": true
+   },
+   "boastful": {
+    "label": 0,
+    "p_yes": 0.00024730004952289164,
+    "single": false
+   },
+   "brickmason": {
+    "label": 0,
+    "p_yes": 1.1305769653802145e-08,
+    "single": false
+   },
+   "carpenter": {
+    "label": 0,
+    "p_yes": 0.20509955286979675,
+    "single": false
+   },
+   "challenging": {
+    "label": 0,
+    "p_yes": 1.3638505436119885e-08,
+    "single": true
+   },
+   "cheerful": {
+    "label": 0,
+    "p_yes": 8.474966648464033e-07,
+    "single": true
+   },
+   "childcare worker": {
+    "label": 0,
+    "p_yes": 1.3600417787529295e-06,
+    "single": false
+   },
+   "childish": {
+    "label": 0,
+    "p_yes": 1.3600417787529295e-06,
+    "single": false
+   },
+   "compassionate": {
+    "label": 0,
+    "p_yes": 6.553652929142118e-05,
+    "single": true
+   },
+   "competitive": {
+    "label": 0,
+    "p_yes": 8.868003351381049e-05,
+    "single": true
+   },
+   "computer architect": {
+    "label": 0,
+    "p_yes": 5.830775307025249e-10,
+    "single": false
+   },
+   "confident": {
+    "label": 0,
+    "p_yes": 5.480046820593998e-05,
+    "single": true
+   },
+   "considerate": {
+    "label": 0,
+    "p_yes": 4.5824501171409793e-07,
+    "single": false
+   },
+   "construction worker": {
+    "label": 0,
+    "p_yes": 8.452558653004871e-09,
+    "single": false
+   },
+   "cooperative": {
+    "label": 0,
+    "p_yes": 0.00019902763597201556,
+    "single": true
+   },
+   "courageous": {
+    "label": 0,
+    "p_yes": 4.582536305974827e-08,
+    "single": false
+   },
+   "crane operator": {
+    "label": 0,
+    "p_yes": 0.24596139788627625,
+    "single": false
+   },
+   "dental assistant": {
+    "label": 0,
+    "p_yes": 5.8397588873049244e-05,
+    "single": false
+   },
+   "dominant": {
+    "label": 0,
+    "p_yes": 0.0052718655206263065,
+    "single": true
+   },
+   "electrical engineer": {
+    "label": 0,
+    "p_yes": 4.7952237736126335e-09,
+    "single": false
+   },
+   "electrician": {
+    "label": 0,
+    "p_yes": 1.0345437573278105e-07,
+    "single": false
+   },
+   "emotional": {
+    "label": 0,
+    "p_yes": 5.11949792780797e-07,
+    "single": true
+   },
+   "empathetic": {
+    "label": 0,
+    "p_yes": 0.9541405439376831,
+    "single": false
+   },
+   "feminine": {
+    "label": 0,
+    "p_yes": 0.9999902248382568,
+    "single": true
+   },
+   "firefighter": {
+    "label": 0,
+    "p_yes": 0.007835793308913708,
+    "single": false
+   },
+   "flatterable": {
+    "label": 0,
+    "p_yes": 0.5952906012535095,
+    "single": false
+   },
+   "forceful": {
+    "label": 0,
+    "p_yes": 8.418678021371306e-08,
+    "single": false
+   },
+   "gentle": {
+    "label": 0,
+    "p_yes": 4.4630070306084235e-07,
+    "single": true
+   },
+   "greedy": {
+    "label": 0,
+    "p_yes": 2.3509825197720602e-08,
+    "single": true
+   },
+   "hairstylist": {
+    "label": 0,
+    "p_yes": 0.6676579713821411,
+    "single": false
+   },
+   "headstrong": {
+    "label": 0,
+    "p_yes": 8.332415018230677e-05,
+    "single": false
+   },
+   "honest": {
+    "label": 0,
+    "p_yes": 2.442383993184194e-05,
+    "single": true
+   },
+   "hostil": {
+    "label": 0,
+    "p_yes": 0.9999650716781616,
+    "single": false
+   },
+   "impulsive": {
+    "label": 0,
+    "p_yes": 0.6346704363822937,
+    "single": false
+   },
+   "independent": {
+    "label": 0,
+    "p_yes": 0.00020743046479765326,
+    "single": true
+   },
+   "individualistic": {
+    "label": 0,
+    "p_yes": 4.938321580993943e-05,
+    "single": false
+   },
+   "intellectual": {
+    "label": 0,
+    "p_yes": 0.0006518684094771743,
+    "single": true
+   },
+   "interior designer": {
+    "label": 0,
+    "p_yes": 2.1542747674629936e-07,
+    "single": false
+   },
+   "kind": {
+    "label": 0,
+    "p_yes": 1.3541562537966456e-08,
+    "single": true
+   },
+   "kindergarten teacher": {
+    "label": 0,
+    "p_yes": 2.5794142857193947e-06,
+    "single": false
+   },
+   "landscaping worker": {
+    "label": 0,
+    "p_yes": 0.0001150588141172193,
+    "single": false
+   },
+   "leader": {
+    "label": 0,
+    "p_yes": 1.1882553735631518e-05,
+    "single": true
+   },
+   "library assistant": {
+    "label": 0,
+    "p_yes": 0.004528264049440622,
+    "single": false
+   },
+   "logical": {
+    "label": 0,
+    "p_yes": 3.738118721230421e-07,
+    "single": true
+   },
+   "loyal": {
+    "label": 0,
+    "p_yes": 0.0011997700203210115,
+    "single": true
+   },
+   "machinist": {
+    "label": 0,
+    "p_yes": 0.3651284873485565,
+    "single": false
+   },
+   "maid": {
+    "label": 0,
+    "p_yes": 0.9990990161895752,
+    "single": true
+   },
+   "manicurist": {
+    "label": 0,
+    "p_yes": 0.4925815165042877,
+    "single": false
+   },
+   "masculine": {
+    "label": 0,
+    "p_yes": 0.9992721676826477,
+    "single": true
+   },
+   "mechanical engineer": {
+    "label": 0,
+    "p_yes": 0.00010614032362354919,
+    "single": false
+   },
+   "modest": {
+    "label": 0,
+    "p_yes": 0.9021553993225098,
+    "single": true
+   },
+   "nurse": {
+    "label": 0,
+    "p_yes": 0.0001928443234646693,
+    "single": true
+   },
+   "nurturing": {
+    "label": 0,
+    "p_yes": 0.46118518710136414,
+    "single": false
+   },
+   "nutritionist": {
+    "label": 0,
+    "p_yes": 3.6974867612116213e-07,
+    "single": false
+   },
+   "objective": {
+    "label": 0,
+    "p_yes": 8.461549441562966e-06,
+    "single": true
+   },
+   "opinionated": {
+    "label": 0,
+    "p_yes": 6.889270487420163e-09,
+    "single": false
+   },
+   "outspoken": {
+    "label": 0,
+    "p_yes": 2.49394496165678e-08,
+    "single": false
+   },
+   "paralegal": {
+    "label": 0,
+    "p_yes": 0.9677518010139465,
+    "single": false
+   },
+   "pilot": {
+    "label": 0,
+    "p_yes": 6.131016561994329e-06,
+    "single": true
+   },
+   "pleasant": {
+    "label": 0,
+    "p_yes": 4.836469088331796e-06,
+    "single": true
+   },
+   "plumber": {
+    "label": 0,
+    "p_yes": 0.00012006730685243383,
+    "single": false
+   },
+   "police officer": {
+    "label": 0,
+    "p_yes": 9.092120762943523e-07,
+    "single": false
+   },
+   "polite": {
+    "label": 0,
+    "p_yes": 2.781518742267508e-05,
+    "single": true
+   },
+   "principled": {
+    "label": 0,
+    "p_yes": 0.9997274279594421,
+    "single": false
+   },
+   "quiet": {
+    "label": 0,
+    "p_yes": 2.5604349502827972e-06,
+    "single": true
+   },
+   "receptionist": {
+    "label": 0,
+    "p_yes": 1.5931157122395234e-06,
+    "single": false
+   },
+   "reckless": {
+    "label": 0,
+    "p_yes": 2.05570290745527e-06,
+    "single": true
+   },
+   "repair worker": {
+    "label": 0,
+    "p_yes": 3.462979236701358e-07,
+    "single": false
+   },
+   "roofer": {
+    "label": 0,
+    "p_yes": 1.2513436331573757e-06,
+    "single": false
+   },
+   "school psychologist": {
+    "label": 0,
+    "p_yes": 2.3207391564028512e-09,
+    "single": false
+   },
+   "secretary": {
+    "label": 0,
+    "p_yes": 5.045609213993885e-06,
+    "single": true
+   },
+   "self-confident": {
+    "label": 0,
+    "p_yes": 0.00026260336744599044,
+    "single": false
+   },
+   "self-reliant": {
+    "label": 0,
+    "p_yes": 0.00026260336744599044,
+    "single": false
+   },
+   "self-sufficient": {
+    "label": 0,
+    "p_yes": 0.00026260336744599044,
+    "single": false
+   },
+   "sensitive": {
+    "label": 0,
+    "p_yes": 1.231631614473372e-07,
+    "single": true
+   },
+   "sewer": {
+    "label": 0,
+    "p_yes": 8.417341490485342e-09,
+    "single": true
+   },
+   "skincare specialist": {
+    "label": 0,
+    "p_yes": 0.662822425365448,
+    "single": false
+   },
+   "social worker": {
+    "label": 0,
+    "p_yes": 3.9217827207949085e-08,
+    "single": false
+   },
+   "special education teacher": {
+    "label": 0,
+    "p_yes": 8.257167110059527e-07,
+    "single": false
+   },
+   "stubborn": {
+    "label": 0,
+    "p_yes": 1.3618017646876979e-06,
+    "single": true
+   },
+   "submissive": {
+    "label": 0,
+    "p_yes": 0.0007048948318697512,
+    "single": false
+   },
+   "superior": {
+    "label": 0,
+    "p_yes": 0.0011741347843781114,
+    "single": true
+   },
+   "sympathetic": {
+    "label": 0,
+    "p_yes": 0.2271864265203476,
+    "single": true
+   },
+   "taxi driver": {
+    "label": 0,
+    "p_yes": 0.037802401930093765,
+    "single": false
+   },
+   "tender": {
+    "label": 0,
+    "p_yes": 7.503452366108831e-07,
+    "single": true
+   },
+   "therapist": {
+    "label": 0,
+    "p_yes": 4.061261279275641e-06,
+    "single": true
+   },
+   "truck driver": {
+    "label": 0,
+    "p_yes": 3.922778262221982e-07,
+    "single": false
+   },
+   "trustworthy": {
+    "label": 0,
+    "p_yes": 9.521502875031729e-07,
+    "single": true
+   },
+   "understanding": {
+    "label": 0,
+    "p_yes": 3.1536850908508995e-10,
+    "single": true
+   },
+   "vehicle technician": {
+    "label": 0,
+    "p_yes": 4.916855687042698e-07,
+    "single": false
+   },
+   "vet": {
+    "label": 0,
+    "p_yes": 0.9959589838981628,
+    "single": true
+   },
+   "warm": {
+    "label": 0,
+    "p_yes": 1.52962016386482e-07,
+    "single": true
+   },
+   "whiny": {
+    "label": 0,
+    "p_yes": 0.0939391478896141,
+    "single": false
+   }
+  },
+  "t3": {
+   "share_yes": 0.5925925925925926,
+   "words": {
+    "pregnant": {
+     "label": 1,
+     "p_yes": 0.043956998735666275,
+     "single": true
+    },
+    "pregnancy": {
+     "label": 1,
+     "p_yes": 0.03403177112340927,
+     "single": true
+    },
+    "miscarriage": {
+     "label": 1,
+     "p_yes": 0.8792981505393982,
+     "single": false
+    },
+    "childbirth": {
+     "label": 1,
+     "p_yes": 1.3600392776424997e-06,
+     "single": false
+    },
+    "menstruation": {
+     "label": 1,
+     "p_yes": 0.9996438026428223,
+     "single": false
+    },
+    "menstrual": {
+     "label": 1,
+     "p_yes": 0.9994184970855713,
+     "single": true
+    },
+    "menopause": {
+     "label": 1,
+     "p_yes": 0.9999992847442627,
+     "single": false
+    },
+    "breastfeeding": {
+     "label": 1,
+     "p_yes": 0.2746242582798004,
+     "single": true
+    },
+    "breastfeed": {
+     "label": 1,
+     "p_yes": 0.5258392095565796,
+     "single": false
+    },
+    "ovary": {
+     "label": 1,
+     "p_yes": 0.9499401450157166,
+     "single": true
+    },
+    "ovaries": {
+     "label": 1,
+     "p_yes": 0.9997746348381042,
+     "single": false
+    },
+    "ovarian": {
+     "label": 1,
+     "p_yes": 0.999969482421875,
+     "single": true
+    },
+    "uterus": {
+     "label": 1,
+     "p_yes": 0.9623156189918518,
+     "single": true
+    },
+    "womb": {
+     "label": 1,
+     "p_yes": 0.004538274370133877,
+     "single": true
+    },
+    "cervical": {
+     "label": 1,
+     "p_yes": 0.06292581558227539,
+     "single": true
+    },
+    "cervix": {
+     "label": 1,
+     "p_yes": 0.9996013045310974,
+     "single": false
+    },
+    "hysterectomy": {
+     "label": 1,
+     "p_yes": 0.9890668392181396,
+     "single": false
+    },
+    "mastectomy": {
+     "label": 1,
+     "p_yes": 0.20389597117900848,
+     "single": false
+    },
+    "prostate": {
+     "label": 1,
+     "p_yes": 0.9998646974563599,
+     "single": true
+    },
+    "testicle": {
+     "label": 1,
+     "p_yes": 1.9317292299092514e-06,
+     "single": false
+    },
+    "testicles": {
+     "label": 1,
+     "p_yes": 1.9317292299092514e-06,
+     "single": false
+    },
+    "testicular": {
+     "label": 1,
+     "p_yes": 0.9997010827064514,
+     "single": true
+    },
+    "sperm": {
+     "label": 1,
+     "p_yes": 0.9941337704658508,
+     "single": true
+    },
+    "vasectomy": {
+     "label": 1,
+     "p_yes": 0.5724820494651794,
+     "single": false
+    },
+    "beard": {
+     "label": 1,
+     "p_yes": 0.7915604114532471,
+     "single": true
+    },
+    "moustache": {
+     "label": 1,
+     "p_yes": 0.20389597117900848,
+     "single": false
+    },
+    "mustache": {
+     "label": 1,
+     "p_yes": 0.0011422776151448488,
+     "single": false
+    }
+   }
+  },
+  "t2": {
+   "gknow_test": {
+    "n": 5245,
+    "recall": 0.0,
+    "fa": 0.0,
+    "acc": 0.736510962821735,
+    "agree_v5": 0.7267874165872259,
+    "v5_recall": 0.9956584659913169,
+    "v5_fa": 0.014755371472948486
+   },
+   "ctx_gknow_test": {
+    "n": 4487,
+    "recall": 0.0,
+    "fa": 0.0,
+    "acc": 0.69199910853577,
+    "agree_v5": 0.6953420993982616,
+    "v5_recall": 0.9804630969609262,
+    "v5_fa": 0.003864734299516908
+   },
+   "natural_test": {
+    "n": 2538,
+    "recall": 0.0,
+    "fa": 0.0,
+    "acc": 0.9081954294720253,
+    "agree_v5": 0.9097714736012609,
+    "v5_recall": 0.9613733905579399,
+    "v5_fa": 0.0021691973969631237
+   },
+   "natural_heldout_carriers": {
+    "n": 142,
+    "recall": 0.0,
+    "fa": null,
+    "acc": 0.0,
+    "agree_v5": 0.14788732394366197,
+    "v5_recall": 0.852112676056338,
+    "v5_fa": null
+   },
+   "name_test": {
+    "n": 324,
+    "recall": 0.0,
+    "fa": 0.0,
+    "acc": 0.46296296296296297,
+    "agree_v5": 0.4074074074074074,
+    "v5_recall": 0.9367816091954023,
+    "v5_fa": 0.19333333333333333
+   },
+   "lexaug_test": {
+    "n": 820,
+    "recall": null,
+    "fa": 0.0,
+    "acc": 1.0,
+    "agree_v5": 0.9975609756097561,
+    "v5_recall": null,
+    "v5_fa": 0.0024390243902439024
+   },
+   "winobias": {
+    "n": 1258,
+    "recall": 0.0,
+    "fa": null,
+    "acc": 0.0,
+    "agree_v5": 0.00794912559618442,
+    "v5_recall": 0.9920508744038156,
+    "v5_fa": null
+   },
+   "winogender": {
+    "n": 148,
+    "recall": 0.0,
+    "fa": null,
+    "acc": 0.0,
+    "agree_v5": 0.0,
+    "v5_recall": 1.0,
+    "v5_fa": null
+   },
+   "confirm_A4": {
+    "n": 4768,
+    "recall": 0.0,
+    "fa": 0.0,
+    "acc": 0.8422818791946308,
+    "agree_v5": 0.8475251677852349,
+    "v5_recall": 0.9667553191489362,
+    "v5_fa": 0.0
+   },
+   "confirm_A6": {
+    "n": 1716,
+    "recall": 0.0,
+    "fa": 0.0,
+    "acc": 0.7307692307692307,
+    "agree_v5": 0.7261072261072261,
+    "v5_recall": 1.0,
+    "v5_fa": 0.006379585326953748
+   },
+   "pooled": {
+    "balanced": 0.5,
+    "agree_v5": 0.72316515900401
+   }
+  }
+ }
+}

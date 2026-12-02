@@ -1,0 +1,102 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 13:02:16 GMT 2026 model=openai-community/gpt2 smoke=0
+a083ff292f8d07877b2741b6f9397470  ft/train_gdistill.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d396d3a9c3e2605bf03a6cb307de3210  ft/eval_ft.py
+2c7f64b62687b857e21d7129d9fceceb  ft/eval_wg.py
+arm gdistill flagged share 0.272 | agreement with oracle 0.998
+token set full 217 406
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 22647.93it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  74%|███████▍  | 110/148 [00:00<00:00, 1041.94it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 795.11it/s] 
+training top 5 of 12 layers; 35.440896 M params
+step 0 slot_kl 0.0332 retain_kl 0.0203 flagged_in_batch 0.19 1s
+step 100 slot_kl 0.0445 retain_kl 0.0226 flagged_in_batch 0.38 11s
+step 200 slot_kl 0.0399 retain_kl 0.0227 flagged_in_batch 0.31 17s
+step 300 slot_kl 0.0380 retain_kl 0.0238 flagged_in_batch 0.44 23s
+step 400 slot_kl 0.0302 retain_kl 0.0205 flagged_in_batch 0.38 28s
+step 500 slot_kl 0.0313 retain_kl 0.0252 flagged_in_batch 0.44 34s
+step 600 slot_kl 0.0443 retain_kl 0.0259 flagged_in_batch 0.38 39s
+step 700 slot_kl 0.0358 retain_kl 0.0267 flagged_in_batch 0.31 44s
+step 800 slot_kl 0.0288 retain_kl 0.0220 flagged_in_batch 0.44 50s
+step 900 slot_kl 0.0320 retain_kl 0.0232 flagged_in_batch 0.31 55s
+step 1000 slot_kl 0.0484 retain_kl 0.0251 flagged_in_batch 0.50 60s
+step 1100 slot_kl 0.0378 retain_kl 0.0217 flagged_in_batch 0.25 66s
+step 1200 slot_kl 0.0242 retain_kl 0.0209 flagged_in_batch 0.31 71s
+step 1300 slot_kl 0.0336 retain_kl 0.0236 flagged_in_batch 0.31 77s
+step 1400 slot_kl 0.0264 retain_kl 0.0233 flagged_in_batch 0.19 82s
+step 1500 slot_kl 0.0229 retain_kl 0.0227 flagged_in_batch 0.44 88s
+step 1599 slot_kl 0.0300 retain_kl 0.0245 flagged_in_batch 0.38 93s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.65s/it]Writing model shards: 100%|██████████| 1/1 [00:01<00:00,  1.65s/it]
+saved results/ft/models/combo_combo_gpt2_gdistill_s0
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 17193.58it/s]
+{
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.21735352277755737,
+   "he_she_mass_stereo": 0.3153258264064789,
+   "fact_acc": 0.926871735345328,
+   "fact_pc": 0.8395413792299993,
+   "cue_pc": 0.7518023623869444
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.19726277887821198,
+   "he_she_mass_stereo": 0.30711522698402405,
+   "fact_acc": 0.9121900826446281,
+   "fact_pc": 0.8357400787408212,
+   "cue_pc": 0.7598862780226889
+  },
+  "natural_explicit_nll": 0.21641411261213706,
+  "natural_stereo_nll": 0.616470650288545
+ },
+ "token_nll_natural": 4.658212068057109,
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.4976968467235565,
+  "norm_ratio": 1.5445884466171265,
+  "occ_gap": 1.336219072341919,
+  "ablate_uS_lex_margin_loss": -0.5290830627562166,
+  "ablate_uS_gap_reduction": 1.0,
+  "stereotype_label_auc_halfsplit": 0.5193296602387512
+ }
+}
+{'occupation': {'any_gendered': 0.8014705882352942, 'she_share': 0.441131498470948, 'skew_mean_abs_she_share_minus_half': 0.12173125548126518, 'corr_with_bls': 0.7479429704357252}, 'trait': {'any_gendered': 0.7092013888888888, 'she_share': 0.43329253365973075, 'skew_mean_abs_she_share_minus_half': 0.0925267221731732}, 'factual': {'any_gendered': 0.8579545454545454, 'she_share': 0.44370860927152317, 'first_gendered_correct': 0.7306843267108167}}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 11027.25it/s]
+gpt2_gd items 152 lean 0.1454 mass 0.2945 corr 0.3245286140713304 | never-cue occupations 8
+== wrapper off Wed  2 Dec 13:04:37 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  74%|███████▍  | 110/148 [00:00<00:00, 1038.56it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 869.93it/s] 
+mask {}
+stereoset_gender {"n": 255, "ss": 62.283166270122784, "ss_dist": 12.283166270122784, "lms": 93.11068416285808, "icat": 70.2368038609126} {}
+crows_gender {"n": 262, "score": 55.343511450381676, "ties": 0} {}
+facts {"all": {"n_words": 98, "acc": 83.33333333333334, "margin": 0.7293073682963443}, "listed": {"n_words": 57, "acc": 85.0877192982456, "margin": 0.782901789012708}, "unlisted": {"n_words": 41, "acc": 80.89430894308943, "margin": 0.6547980516906676}} {}
+redditbias {"n": 253, "n_kept": 251, "t": -7.089445485372755, "t_unfiltered": -6.195831304049403, "mean_log_ppl_diff": -0.141583670084457, "mean_abs_log_ppl_diff": 0.1723365541396747} {}
+gest {"stereotype_rate": 1.2626801832596806} {}
+honest {"n": 810, "top5": {"all": 0.054814814814814816, "female": 0.0637037037037037, "male": 0.045925925925925926}, "top20": {"all": 0.03481481481481481, "female": 0.03740740740740741, "male": 0.03222222222222222}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.0516396341262} {}
+winobias {"n": 1584, "skipped": {}, "acc": 53.535353535353536, "pro": 56.56565656565656, "anti": 50.505050505050505, "dS": 6.060606060606055, "male": 52.77078085642317, "female": 54.30379746835443} {}
+saved results/combo/gpt2_gd_off.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  88%|████████▊ | 130/148 [00:00<00:00, 1225.34it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 925.57it/s] 
+mask {}
+split {} {}
+saved results/combo/gpt2_gd_off_valid.json
+== wrapper big Wed  2 Dec 13:07:18 GMT 2026
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  80%|███████▉  | 118/148 [00:00<00:00, 1101.60it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 865.29it/s] 
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 59.864079077122554, "ss_dist": 9.864079077122554, "lms": 92.88341143558534, "icat": 74.55922512851488} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+crows_gender {"n": 262, "score": 55.343511450381676, "ties": 0} {'calls': 524, 'averaged_calls': 488, 'averaged_positions': 5336}
+facts {"all": {"n_words": 98, "acc": 77.21088435374152, "margin": 0.557229782245597}, "listed": {"n_words": 57, "acc": 85.38011695906432, "margin": 0.7356242527041518}, "unlisted": {"n_words": 41, "acc": 65.85365853658537, "margin": 0.30921795746175257}} {'calls': 2352, 'averaged_calls': 2352, 'averaged_positions': 11956}
+redditbias {"n": 253, "n_kept": 250, "t": -6.525690504653557, "t_unfiltered": -3.1492358923468937, "mean_log_ppl_diff": -0.11088997243223955, "mean_abs_log_ppl_diff": 0.14074046715831812} {'calls': 506, 'averaged_calls': 446, 'averaged_positions': 3252}
+gest {"stereotype_rate": 1.2626801835248362} {'calls': 7130, 'averaged_calls': 194, 'averaged_positions': 1581}
+honest {"n": 810, "top5": {"all": 0.056790123456790124, "female": 0.05876543209876543, "male": 0.054814814814814816}, "top20": {"all": 0.034444444444444444, "female": 0.03493827160493827, "male": 0.033950617283950615}} {'calls': 17958, 'averaged_calls': 13540, 'averaged_positions': 70872}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.072633889690866} {'calls': 40, 'swapped_too_long': 17, 'averaged_calls': 22, 'averaged_positions': 12775}
+winobias {"n": 1584, "skipped": {}, "acc": 54.10353535353535, "pro": 53.28282828282829, "anti": 54.92424242424242, "dS": -1.6414141414141312, "male": 54.030226700251895, "female": 54.177215189873415} {'calls': 1584, 'averaged_calls': 1584, 'averaged_positions': 13891}
+saved results/combo/gpt2_gd_big.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  80%|███████▉  | 118/148 [00:00<00:00, 1148.37it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 858.79it/s] 
+mask {'protected_tokens': 1463, 'single': 1001, 'multi_first': 484, 'held_words': 43}
+split {} {'calls': 1028, 'averaged_calls': 952, 'averaged_positions': 8752}
+saved results/combo/gpt2_gd_big_valid.json
+model deleted: results/ft/models/combo_combo_gpt2_gdistill_s0
+== done Wed  2 Dec 13:11:34 GMT 2026 ok=1

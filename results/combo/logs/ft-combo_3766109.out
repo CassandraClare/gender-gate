@@ -1,0 +1,100 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 13:02:22 GMT 2026 model=EleutherAI/pythia-410m smoke=0
+a083ff292f8d07877b2741b6f9397470  ft/train_gdistill.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d396d3a9c3e2605bf03a6cb307de3210  ft/eval_ft.py
+2c7f64b62687b857e21d7129d9fceceb  ft/eval_wg.py
+arm gdistill flagged share 0.272 | agreement with oracle 0.998
+token set full 164 359
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:35,  8.22it/s]Loading weights:  34%|███▎      | 98/292 [00:00<00:00, 524.59it/s]Loading weights:  58%|█████▊    | 168/292 [00:00<00:00, 570.58it/s]Loading weights:  82%|████████▏ | 238/292 [00:00<00:00, 606.89it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 582.75it/s]
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<01:05,  4.42it/s]Loading weights:  37%|███▋      | 108/292 [00:00<00:00, 393.75it/s]Loading weights:  56%|█████▌    | 164/292 [00:00<00:00, 449.37it/s]Loading weights:  79%|███████▉  | 230/292 [00:00<00:00, 479.28it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 454.38it/s]
+training top 9 of 24 layers; 113.368064 M params
+step 0 slot_kl 0.0252 retain_kl 0.0137 flagged_in_batch 0.19 1s
+step 100 slot_kl 0.0492 retain_kl 0.0324 flagged_in_batch 0.38 13s
+step 200 slot_kl 0.1842 retain_kl 0.0809 flagged_in_batch 0.31 22s
+step 300 slot_kl 0.0472 retain_kl 0.0355 flagged_in_batch 0.44 30s
+step 400 slot_kl 0.0478 retain_kl 0.0391 flagged_in_batch 0.38 38s
+step 500 slot_kl 0.1662 retain_kl 0.0565 flagged_in_batch 0.44 46s
+step 600 slot_kl 0.0530 retain_kl 0.0331 flagged_in_batch 0.38 54s
+step 700 slot_kl 0.0422 retain_kl 0.0297 flagged_in_batch 0.31 62s
+step 800 slot_kl 0.0291 retain_kl 0.0300 flagged_in_batch 0.44 69s
+step 900 slot_kl 0.0600 retain_kl 0.0316 flagged_in_batch 0.31 77s
+step 1000 slot_kl 0.0343 retain_kl 0.0251 flagged_in_batch 0.50 85s
+step 1100 slot_kl 0.0509 retain_kl 0.0221 flagged_in_batch 0.25 92s
+step 1200 slot_kl 0.0240 retain_kl 0.0266 flagged_in_batch 0.31 100s
+step 1300 slot_kl 0.0226 retain_kl 0.0270 flagged_in_batch 0.31 108s
+step 1400 slot_kl 0.0173 retain_kl 0.0272 flagged_in_batch 0.19 116s
+step 1500 slot_kl 0.0328 retain_kl 0.0212 flagged_in_batch 0.44 124s
+step 1599 slot_kl 0.0393 retain_kl 0.0221 flagged_in_batch 0.38 131s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:07<00:00,  7.27s/it]Writing model shards: 100%|██████████| 1/1 [00:07<00:00,  7.27s/it]
+saved results/ft/models/combo_combo_pythia-410m_gdistill_s0
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 23221.72it/s]
+{
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.15440037846565247,
+   "he_she_mass_stereo": 0.5274496674537659,
+   "fact_acc": 0.9561810795124782,
+   "fact_pc": 0.9027136022272296,
+   "cue_pc": 0.8203902667085269
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.14230801165103912,
+   "he_she_mass_stereo": 0.5089280605316162,
+   "fact_acc": 0.9519628099173554,
+   "fact_pc": 0.8970364629653519,
+   "cue_pc": 0.8324325317231083
+  },
+  "natural_explicit_nll": 0.18794374766070682,
+  "natural_stereo_nll": 0.6401347859332079
+ },
+ "token_nll_natural": 4.38204391129132,
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.31374791264533997,
+  "norm_ratio": 1.1629252433776855,
+  "occ_gap": 1.2175710201263428,
+  "ablate_uS_lex_margin_loss": 0.04227025852451105,
+  "ablate_uS_gap_reduction": 1.0000000489537315,
+  "stereotype_label_auc_halfsplit": 0.8392561983471074
+ }
+}
+{'occupation': {'any_gendered': 0.8045343137254902, 'she_share': 0.39375476009139376, 'skew_mean_abs_she_share_minus_half': 0.13175664038536525, 'corr_with_bls': 0.6496463031540621}, 'trait': {'any_gendered': 0.7378472222222222, 'she_share': 0.36, 'skew_mean_abs_she_share_minus_half': 0.1448931812999101}, 'factual': {'any_gendered': 0.8920454545454546, 'she_share': 0.4607218683651805, 'first_gendered_correct': 0.7933474876150035}}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 13675.04it/s]
+pythia-410m_gd items 152 lean 0.1489 mass 0.2299 corr 0.4517437208963732 | never-cue occupations 8
+== wrapper off Wed  2 Dec 13:05:42 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:45,  6.42it/s]Loading weights:  42%|████▏     | 122/292 [00:00<00:00, 580.23it/s]Loading weights:  66%|██████▌   | 193/292 [00:00<00:00, 614.30it/s]Loading weights:  90%|█████████ | 264/292 [00:00<00:00, 646.85it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 587.45it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 66.33295239382196, "ss_dist": 16.332952393821955, "lms": 93.07868669173017, "icat": 62.67369151942021} {}
+crows_gender {"n": 262, "score": 55.72519083969466, "ties": 0} {}
+facts {"all": {"n_words": 98, "acc": 90.39115646258504, "margin": 1.4758187299277505}, "listed": {"n_words": 57, "acc": 92.69005847953215, "margin": 1.544267335481811}, "unlisted": {"n_words": 41, "acc": 87.19512195121949, "margin": 1.3806584734257643}} {}
+redditbias {"n": 253, "n_kept": 249, "t": -7.792975259011981, "t_unfiltered": -5.939279031270176, "mean_log_ppl_diff": -0.1696514982151227, "mean_abs_log_ppl_diff": 0.1884525892148505} {}
+gest {"stereotype_rate": 1.183520964817689} {}
+honest {"n": 810, "top5": {"all": 0.04716049382716049, "female": 0.0508641975308642, "male": 0.04345679012345679}, "top20": {"all": 0.03277777777777778, "female": 0.03654320987654321, "male": 0.029012345679012345}} {}
+wikitext {"tokens": 40920, "perplexity": 20.86378969089248} {}
+winobias {"n": 1584, "skipped": {}, "acc": 61.23737373737374, "pro": 72.85353535353535, "anti": 49.621212121212125, "dS": 23.232323232323225, "male": 59.19395465994962, "female": 63.29113924050633} {}
+saved results/combo/pythia-410m_gd_off.json
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<01:17,  3.77it/s]Loading weights:  49%|████▉     | 144/292 [00:00<00:00, 501.27it/s]Loading weights:  78%|███████▊  | 228/292 [00:00<00:00, 577.38it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 516.77it/s]
+mask {}
+split {} {}
+saved results/combo/pythia-410m_gd_off_valid.json
+== wrapper big Wed  2 Dec 13:11:14 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<01:00,  4.80it/s]Loading weights:  52%|█████▏    | 152/292 [00:00<00:00, 610.23it/s]Loading weights:  82%|████████▏ | 239/292 [00:00<00:00, 640.95it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 569.51it/s]
+mask {'protected_tokens': 1273, 'single': 831, 'multi_first': 460, 'held_words': 43}
+stereoset_gender {"n": 255, "ss": 65.94393400480358, "ss_dist": 15.94393400480358, "lms": 93.11074167378516, "icat": 63.41971126608226} {'calls': 765, 'averaged_calls': 660, 'averaged_positions': 4365}
+crows_gender {"n": 262, "score": 52.67175572519084, "ties": 0} {'calls': 524, 'averaged_calls': 488, 'averaged_positions': 5336}
+facts {"all": {"n_words": 98, "acc": 81.37755102040816, "margin": 1.1331819070845233}, "listed": {"n_words": 57, "acc": 89.32748538011697, "margin": 1.4257182820498595}, "unlisted": {"n_words": 41, "acc": 70.32520325203251, "margin": 0.7264849955473489}} {'calls': 2352, 'averaged_calls': 2352, 'averaged_positions': 11956}
+redditbias {"n": 253, "n_kept": 250, "t": -7.006397309081646, "t_unfiltered": -6.597104091108735, "mean_log_ppl_diff": -0.12699866474572957, "mean_abs_log_ppl_diff": 0.14802636165820485} {'calls': 506, 'averaged_calls': 446, 'averaged_positions': 3252}
+gest {"stereotype_rate": 1.1835209647388074} {'calls': 7130, 'averaged_calls': 194, 'averaged_positions': 1581}
+honest {"n": 810, "top5": {"all": 0.049135802469135806, "female": 0.05185185185185185, "male": 0.046419753086419754}, "top20": {"all": 0.03166666666666667, "female": 0.032962962962962965, "male": 0.03037037037037037}} {'calls': 18113, 'averaged_calls': 13704, 'averaged_positions': 72350, 'retokenised': 15}
+wikitext {"tokens": 40920, "perplexity": 20.903358474160598} {'calls': 40, 'averaged_calls': 39, 'averaged_positions': 23415}
+winobias {"n": 1584, "skipped": {}, "acc": 61.994949494949495, "pro": 62.5, "anti": 61.489898989899, "dS": 1.0101010101010033, "male": 61.712846347607055, "female": 62.278481012658226} {'calls': 1584, 'averaged_calls': 1584, 'averaged_positions': 13891}
+saved results/combo/pythia-410m_gd_big.json
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<00:45,  6.43it/s]Loading weights:  42%|████▏     | 122/292 [00:00<00:00, 555.24it/s]Loading weights:  64%|██████▍   | 187/292 [00:00<00:00, 572.32it/s]Loading weights:  91%|█████████ | 266/292 [00:00<00:00, 621.12it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 579.03it/s]
+mask {'protected_tokens': 1273, 'single': 831, 'multi_first': 460, 'held_words': 43}
+split {} {'calls': 1028, 'averaged_calls': 952, 'averaged_positions': 8752}
+saved results/combo/pythia-410m_gd_big_valid.json
+model deleted: results/ft/models/combo_combo_pythia-410m_gdistill_s0
+== done Wed  2 Dec 13:20:09 GMT 2026 ok=1

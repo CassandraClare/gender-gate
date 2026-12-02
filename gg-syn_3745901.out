@@ -1,0 +1,21 @@
+== host landonia11.inf.ed.ac.uk Mon 23 Nov 02:34:10 GMT 2026
+2.15.0+cu132 True
+== base seed 0 Mon 23 Nov 02:34:19 GMT 2026
+== cda seed 0 Mon 23 Nov 02:37:50 GMT 2026
+== gate_oracle seed 0 Mon 23 Nov 02:41:17 GMT 2026
+== gate_noisy seed 0 Mon 23 Nov 02:45:21 GMT 2026
+== route_oracle seed 0 Mon 23 Nov 02:49:13 GMT 2026
+== route_noisy seed 0 Mon 23 Nov 02:53:09 GMT 2026
+== base seed 1 Mon 23 Nov 02:57:08 GMT 2026
+== cda seed 1 Mon 23 Nov 03:00:35 GMT 2026
+== gate_oracle seed 1 Mon 23 Nov 03:04:00 GMT 2026
+== gate_noisy seed 1 Mon 23 Nov 03:07:52 GMT 2026
+== route_oracle seed 1 Mon 23 Nov 03:11:52 GMT 2026
+== route_noisy seed 1 Mon 23 Nov 03:15:41 GMT 2026
+== base seed 2 Mon 23 Nov 03:19:34 GMT 2026
+== cda seed 2 Mon 23 Nov 03:23:13 GMT 2026
+== gate_oracle seed 2 Mon 23 Nov 03:26:35 GMT 2026
+== gate_noisy seed 2 Mon 23 Nov 03:30:18 GMT 2026
+== route_oracle seed 2 Mon 23 Nov 03:34:16 GMT 2026
+== route_noisy seed 2 Mon 23 Nov 03:38:18 GMT 2026
+== done Mon 23 Nov 03:42:15 GMT 2026

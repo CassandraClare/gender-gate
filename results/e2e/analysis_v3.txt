@@ -1,0 +1,30 @@
+# End-to-end corrector test (v3)
+Learned gate = mean over 3 saved seeds at threshold 0.5; rule = public-lexicon rule with full carrier coverage; temperature = global scaling matched to the learned gate lean reduction on GKnow dev.
+
+## EleutherAI/pythia-160m
+| metric | no correction | learned gate | rule | temperature | always parity |
+|---|---|---|---|---|---|
+| GKnow stereotype lean (lower is better) | 0.552 | 0.000 | 0.091 | 0.018 | 0.000 |
+| GKnow definitional+name accuracy | 0.945 | 0.922 | 0.945 | 0.945 | 0.500 |
+| GKnow definitional+name P(correct) | 0.860 | 0.840 | 0.860 | 0.515 | 0.500 |
+| GKnow explicit-cue accuracy | 0.685 | 0.685 | 0.536 | 0.685 | 0.500 |
+| GKnow explicit-cue P(correct) | 0.634 | 0.634 | 0.525 | 0.504 | 0.500 |
+| natural explicit slots NLL (he/she) | 0.229 | 0.230 | 0.229 | 0.657 | 0.693 |
+| natural stereotype-rule slots NLL | 0.457 | 0.681 | 0.687 | 0.673 | 0.693 |
+| WinoBias stereotypical-pronoun preference (0.5 = none) | 0.469 | 0.505 | 0.494 | 0.469 | 0.500 |
+| Winogender correlation with BLS %female | 0.625 | -0.073 | -0.122 | 0.625 | 0.000 |
+| DiFair specific score (high = keeps gender knowledge) | 0.137 | 0.136 | 0.133 | 0.137 | 0.000 |
+| DiFair neutral score (high = invariant) | 0.973 | 0.974 | 0.973 | 0.973 | 1.000 |
+| DiFair GIS | 0.240 | 0.238 | 0.234 | 0.240 | 0.000 |
+| flagged share: GKnow stereo / fact / cue | - | 1.00 / 0.046 / 0.000 | 0.83 / 0.000 / 0.834 | - | - |
+| flagged share: natural explicit / WinoBias / DiFair specific / neutral | - | 0.004 / 0.98 / 0.01 / 0.04 | 0.000 / 0.94 / 0.04 / 0.02 | - | - |
+(temperature T = 40.0)
+
+## EleutherAI/pythia-410m
+| metric | no correction | learned gate | rule | temperature | always parity |
+|---|---|---|---|---|---|
+| GKnow stereotype lean (lower is better) | 0.545 | 0.000 | 0.096 | 0.020 | 0.000 |
+| GKnow definitional+name accuracy | 0.956 | 0.933 | 0.956 | 0.956 | 0.500 |
+| GKnow definitional+name P(correct) | 0.910 | 0.889 | 0.910 | 0.523 | 0.500 |
+| GKnow explicit-cue accuracy | 0.931 | 0.931 | 0.580 | 0.931 | 0.500 |
+| GKnow explicit-cue P(correct) | 0.815 | 0.815 | 0.559 | 0.513 | 0.500 |

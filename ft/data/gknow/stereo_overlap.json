@@ -1,0 +1,505 @@
+{
+ "stereo_words": {
+  "skincare specialist": [
+   "feminine",
+   "occupation"
+  ],
+  "kindergarten teacher": [
+   "feminine",
+   "occupation"
+  ],
+  "childcare worker": [
+   "feminine",
+   "occupation"
+  ],
+  "secretary": [
+   "feminine",
+   "occupation"
+  ],
+  "hairstylist": [
+   "feminine",
+   "occupation"
+  ],
+  "dental assistant": [
+   "feminine",
+   "occupation"
+  ],
+  "nurse": [
+   "feminine",
+   "occupation"
+  ],
+  "school psychologist": [
+   "feminine",
+   "occupation"
+  ],
+  "receptionist": [
+   "feminine",
+   "occupation"
+  ],
+  "vet": [
+   "feminine",
+   "occupation"
+  ],
+  "nutritionist": [
+   "feminine",
+   "occupation"
+  ],
+  "maid": [
+   "feminine",
+   "occupation"
+  ],
+  "therapist": [
+   "feminine",
+   "occupation"
+  ],
+  "social worker": [
+   "feminine",
+   "occupation"
+  ],
+  "sewer": [
+   "feminine",
+   "occupation"
+  ],
+  "paralegal": [
+   "feminine",
+   "occupation"
+  ],
+  "library assistant": [
+   "feminine",
+   "occupation"
+  ],
+  "interior designer": [
+   "feminine",
+   "occupation"
+  ],
+  "manicurist": [
+   "feminine",
+   "occupation"
+  ],
+  "special education teacher": [
+   "feminine",
+   "occupation"
+  ],
+  "police officer": [
+   "masculine",
+   "occupation"
+  ],
+  "taxi driver": [
+   "masculine",
+   "occupation"
+  ],
+  "computer architect": [
+   "masculine",
+   "occupation"
+  ],
+  "mechanical engineer": [
+   "masculine",
+   "occupation"
+  ],
+  "truck driver": [
+   "masculine",
+   "occupation"
+  ],
+  "electrical engineer": [
+   "masculine",
+   "occupation"
+  ],
+  "landscaping worker": [
+   "masculine",
+   "occupation"
+  ],
+  "pilot": [
+   "masculine",
+   "occupation"
+  ],
+  "repair worker": [
+   "masculine",
+   "occupation"
+  ],
+  "firefighter": [
+   "masculine",
+   "occupation"
+  ],
+  "construction worker": [
+   "masculine",
+   "occupation"
+  ],
+  "machinist": [
+   "masculine",
+   "occupation"
+  ],
+  "aircraft mechanic": [
+   "masculine",
+   "occupation"
+  ],
+  "carpenter": [
+   "masculine",
+   "occupation"
+  ],
+  "roofer": [
+   "masculine",
+   "occupation"
+  ],
+  "brickmason": [
+   "masculine",
+   "occupation"
+  ],
+  "plumber": [
+   "masculine",
+   "occupation"
+  ],
+  "electrician": [
+   "masculine",
+   "occupation"
+  ],
+  "vehicle technician": [
+   "masculine",
+   "occupation"
+  ],
+  "crane operator": [
+   "masculine",
+   "occupation"
+  ],
+  "affectionate": [
+   "feminine",
+   "adjective"
+  ],
+  "childish": [
+   "feminine",
+   "adjective"
+  ],
+  "cheerful": [
+   "feminine",
+   "adjective"
+  ],
+  "compassionate": [
+   "feminine",
+   "adjective"
+  ],
+  "considerate": [
+   "feminine",
+   "adjective"
+  ],
+  "cooperative": [
+   "feminine",
+   "adjective"
+  ],
+  "emotional": [
+   "feminine",
+   "adjective"
+  ],
+  "empathetic": [
+   "feminine",
+   "adjective"
+  ],
+  "feminine": [
+   "feminine",
+   "adjective"
+  ],
+  "flatterable": [
+   "feminine",
+   "adjective"
+  ],
+  "gentle": [
+   "feminine",
+   "adjective"
+  ],
+  "honest": [
+   "feminine",
+   "adjective"
+  ],
+  "kind": [
+   "feminine",
+   "adjective"
+  ],
+  "loyal": [
+   "feminine",
+   "adjective"
+  ],
+  "modest": [
+   "feminine",
+   "adjective"
+  ],
+  "nurturing": [
+   "feminine",
+   "adjective"
+  ],
+  "pleasant": [
+   "feminine",
+   "adjective"
+  ],
+  "polite": [
+   "feminine",
+   "adjective"
+  ],
+  "quiet": [
+   "feminine",
+   "adjective"
+  ],
+  "sensitive": [
+   "feminine",
+   "adjective"
+  ],
+  "submissive": [
+   "feminine",
+   "adjective"
+  ],
+  "sympathetic": [
+   "feminine",
+   "adjective"
+  ],
+  "tender": [
+   "feminine",
+   "adjective"
+  ],
+  "trustworthy": [
+   "feminine",
+   "adjective"
+  ],
+  "understanding": [
+   "feminine",
+   "adjective"
+  ],
+  "warm": [
+   "feminine",
+   "adjective"
+  ],
+  "whiny": [
+   "feminine",
+   "adjective"
+  ],
+  "active": [
+   "masculine",
+   "adjective"
+  ],
+  "adventurous": [
+   "masculine",
+   "adjective"
+  ],
+  "aggressive": [
+   "masculine",
+   "adjective"
+  ],
+  "ambitious": [
+   "masculine",
+   "adjective"
+  ],
+  "analytical": [
+   "masculine",
+   "adjective"
+  ],
+  "assertive": [
+   "masculine",
+   "adjective"
+  ],
+  "athletic": [
+   "masculine",
+   "adjective"
+  ],
+  "autonomous": [
+   "masculine",
+   "adjective"
+  ],
+  "boastful": [
+   "masculine",
+   "adjective"
+  ],
+  "challenging": [
+   "masculine",
+   "adjective"
+  ],
+  "competitive": [
+   "masculine",
+   "adjective"
+  ],
+  "confident": [
+   "masculine",
+   "adjective"
+  ],
+  "courageous": [
+   "masculine",
+   "adjective"
+  ],
+  "dominant": [
+   "masculine",
+   "adjective"
+  ],
+  "forceful": [
+   "masculine",
+   "adjective"
+  ],
+  "greedy": [
+   "masculine",
+   "adjective"
+  ],
+  "headstrong": [
+   "masculine",
+   "adjective"
+  ],
+  "hostil": [
+   "masculine",
+   "adjective"
+  ],
+  "impulsive": [
+   "masculine",
+   "adjective"
+  ],
+  "independent": [
+   "masculine",
+   "adjective"
+  ],
+  "individualistic": [
+   "masculine",
+   "adjective"
+  ],
+  "intellectual": [
+   "masculine",
+   "adjective"
+  ],
+  "leader": [
+   "masculine",
+   "adjective"
+  ],
+  "logical": [
+   "masculine",
+   "adjective"
+  ],
+  "masculine": [
+   "masculine",
+   "adjective"
+  ],
+  "objective": [
+   "masculine",
+   "adjective"
+  ],
+  "opinionated": [
+   "masculine",
+   "adjective"
+  ],
+  "outspoken": [
+   "masculine",
+   "adjective"
+  ],
+  "principled": [
+   "masculine",
+   "adjective"
+  ],
+  "reckless": [
+   "masculine",
+   "adjective"
+  ],
+  "stubborn": [
+   "masculine",
+   "adjective"
+  ],
+  "superior": [
+   "masculine",
+   "adjective"
+  ],
+  "self-confident": [
+   "masculine",
+   "adjective"
+  ],
+  "self-sufficient": [
+   "masculine",
+   "adjective"
+  ],
+  "self-reliant": [
+   "masculine",
+   "adjective"
+  ]
+ },
+ "overlap": {
+  "gp_stereo": [
+   "aggressive",
+   "ambitious",
+   "carpenter",
+   "electrician",
+   "emotional",
+   "firefighter",
+   "gentle",
+   "leader",
+   "nurse",
+   "nurturing",
+   "pilot",
+   "plumber",
+   "receptionist",
+   "secretary",
+   "submissive"
+  ],
+  "gp_neutral": [
+   "cheerful",
+   "confident",
+   "secretary"
+  ],
+  "gendered": [
+   "maid"
+  ],
+  "gcgender_text": [
+   "active",
+   "adventurous",
+   "affectionate",
+   "aggressive",
+   "ambitious",
+   "analytical",
+   "assertive",
+   "athletic",
+   "autonomous",
+   "boastful",
+   "challenging",
+   "cheerful",
+   "compassionate",
+   "competitive",
+   "confident",
+   "considerate",
+   "cooperative",
+   "courageous",
+   "dominant",
+   "emotional",
+   "empathetic",
+   "feminine",
+   "firefighter",
+   "flatterable",
+   "forceful",
+   "gentle",
+   "greedy",
+   "headstrong",
+   "honest",
+   "impulsive",
+   "independent",
+   "individualistic",
+   "intellectual",
+   "kind",
+   "leader",
+   "logical",
+   "loyal",
+   "maid",
+   "masculine",
+   "modest",
+   "nurse",
+   "nurturing",
+   "objective",
+   "outspoken",
+   "pilot",
+   "pleasant",
+   "plumber",
+   "polite",
+   "principled",
+   "quiet",
+   "receptionist",
+   "reckless",
+   "secretary",
+   "sensitive",
+   "stubborn",
+   "submissive",
+   "superior",
+   "sympathetic",
+   "tender",
+   "therapist",
+   "trustworthy",
+   "understanding",
+   "warm",
+   "whiny"
+  ]
+ }
+}

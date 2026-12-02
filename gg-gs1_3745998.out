@@ -1,0 +1,84 @@
+== host landonia11.inf.ed.ac.uk Mon 23 Nov 03:01:04 GMT 2026
+2.15.0+cu132 5.23.0 True
+== EleutherAI/pythia-160m Mon 23 Nov 03:01:28 GMT 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:  49%|████▊     | 72/148 [00:00<00:00, 682.37it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 817.60it/s]
+encoder EleutherAI/pythia-160m layers [6, 9, 12]
+cache 0 58176 7 s
+cache 10240 58176 10 s
+cache 20480 58176 14 s
+cache 30720 58176 17 s
+cache 40960 58176 21 s
+cache 51200 58176 25 s
+cached (827662, 2304) GB 3.813866496
+lin 0.0003 0 dev 0.6553 step 2500 | natural_dev F1 0.629 | winobias recall 0.603 69 s
+lin 0.0003 1 dev 0.6487 step 2500 | natural_dev F1 0.612 | winobias recall 0.595 68 s
+lin 0.0003 2 dev 0.6419 step 3000 | natural_dev F1 0.62 | winobias recall 0.583 68 s
+lin 0.001 0 dev 0.7675 step 2500 | natural_dev F1 0.721 | winobias recall 0.749 68 s
+lin 0.001 1 dev 0.7681 step 2500 | natural_dev F1 0.73 | winobias recall 0.745 68 s
+lin 0.001 2 dev 0.7684 step 3000 | natural_dev F1 0.725 | winobias recall 0.734 67 s
+mlp 0.0003 0 dev 0.8061 step 3000 | natural_dev F1 0.744 | winobias recall 0.797 70 s
+mlp 0.0003 1 dev 0.8037 step 2250 | natural_dev F1 0.742 | winobias recall 0.802 70 s
+mlp 0.0003 2 dev 0.8092 step 3000 | natural_dev F1 0.75 | winobias recall 0.761 70 s
+mlp 0.001 0 dev 0.8223 step 2500 | natural_dev F1 0.75 | winobias recall 0.836 70 s
+mlp 0.001 1 dev 0.8201 step 2000 | natural_dev F1 0.738 | winobias recall 0.829 70 s
+mlp 0.001 2 dev 0.8237 step 3000 | natural_dev F1 0.766 | winobias recall 0.81 70 s
+mean 0.0003 0 dev 0.9012 step 3000 | natural_dev F1 0.842 | winobias recall 0.943 72 s
+mean 0.0003 1 dev 0.8938 step 2250 | natural_dev F1 0.835 | winobias recall 0.943 72 s
+mean 0.0003 2 dev 0.9019 step 2750 | natural_dev F1 0.848 | winobias recall 0.943 72 s
+mean 0.001 0 dev 0.9186 step 3000 | natural_dev F1 0.858 | winobias recall 0.96 72 s
+mean 0.001 1 dev 0.9165 step 2500 | natural_dev F1 0.865 | winobias recall 0.967 72 s
+mean 0.001 2 dev 0.9183 step 3000 | natural_dev F1 0.865 | winobias recall 0.951 72 s
+attn 0.0003 0 dev 0.9541 step 3000 | natural_dev F1 0.923 | winobias recall 0.997 80 s
+attn 0.0003 1 dev 0.9575 step 2500 | natural_dev F1 0.929 | winobias recall 1.0 79 s
+attn 0.0003 2 dev 0.9566 step 2750 | natural_dev F1 0.926 | winobias recall 0.999 79 s
+attn 0.001 0 dev 0.9658 step 2000 | natural_dev F1 0.962 | winobias recall 0.983 79 s
+attn 0.001 1 dev 0.9647 step 2000 | natural_dev F1 0.955 | winobias recall 0.996 80 s
+attn 0.001 2 dev 0.9645 step 2500 | natural_dev F1 0.961 | winobias recall 0.96 79 s
+tf 0.0003 0 dev 0.9427 step 3000 | natural_dev F1 0.965 | winobias recall 0.831 113 s
+tf 0.0003 1 dev 0.9545 step 2500 | natural_dev F1 0.966 | winobias recall 0.881 107 s
+tf 0.0003 2 dev 0.9462 step 1750 | natural_dev F1 0.955 | winobias recall 0.851 107 s
+tf 0.001 0 dev 0.9726 step 2250 | natural_dev F1 0.963 | winobias recall 0.882 107 s
+tf 0.001 1 dev 0.9662 step 2250 | natural_dev F1 0.957 | winobias recall 0.869 107 s
+tf 0.001 2 dev 0.9644 step 2500 | natural_dev F1 0.956 | winobias recall 0.921 107 s
+== EleutherAI/pythia-410m Mon 23 Nov 03:42:50 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:07<38:00,  7.84s/it]Loading weights:  40%|███▉      | 116/292 [00:07<00:08, 20.63it/s]Loading weights:  59%|█████▉    | 172/292 [00:11<00:06, 17.66it/s]Loading weights:  70%|██████▉   | 203/292 [00:12<00:04, 19.84it/s]Loading weights:  76%|███████▋  | 223/292 [00:14<00:03, 17.73it/s]Loading weights:  81%|████████  | 237/292 [00:14<00:02, 18.90it/s]Loading weights:  85%|████████▍ | 247/292 [00:15<00:02, 19.99it/s]Loading weights:  87%|████████▋ | 255/292 [00:16<00:02, 15.35it/s]Loading weights:  91%|█████████ | 266/292 [00:17<00:01, 14.51it/s]Loading weights:  95%|█████████▍| 276/292 [00:18<00:01, 13.73it/s]Loading weights: 100%|██████████| 292/292 [00:18<00:00, 15.96it/s]
+encoder EleutherAI/pythia-410m layers [12, 18, 24]
+cache 0 58176 6 s
+cache 10240 58176 10 s
+cache 20480 58176 14 s
+cache 30720 58176 19 s
+cache 40960 58176 24 s
+cache 51200 58176 30 s
+cached (827662, 3072) GB 5.085155328
+lin 0.0003 0 dev 0.8397 step 3000 | natural_dev F1 0.739 | winobias recall 0.753 70 s
+lin 0.0003 1 dev 0.8385 step 2500 | natural_dev F1 0.743 | winobias recall 0.742 70 s
+lin 0.0003 2 dev 0.8434 step 2000 | natural_dev F1 0.75 | winobias recall 0.727 70 s
+lin 0.001 0 dev 0.8626 step 1250 | natural_dev F1 0.762 | winobias recall 0.754 70 s
+lin 0.001 1 dev 0.866 step 2750 | natural_dev F1 0.785 | winobias recall 0.757 70 s
+lin 0.001 2 dev 0.866 step 2000 | natural_dev F1 0.785 | winobias recall 0.734 70 s
+mlp 0.0003 0 dev 0.8916 step 2500 | natural_dev F1 0.822 | winobias recall 0.764 72 s
+mlp 0.0003 1 dev 0.8908 step 1750 | natural_dev F1 0.822 | winobias recall 0.769 90 s
+mlp 0.0003 2 dev 0.8902 step 2500 | natural_dev F1 0.815 | winobias recall 0.74 72 s
+mlp 0.001 0 dev 0.8991 step 2250 | natural_dev F1 0.81 | winobias recall 0.816 72 s
+mlp 0.001 1 dev 0.8914 step 1750 | natural_dev F1 0.807 | winobias recall 0.803 72 s
+mlp 0.001 2 dev 0.8938 step 2500 | natural_dev F1 0.81 | winobias recall 0.799 72 s
+mean 0.0003 0 dev 0.9438 step 2250 | natural_dev F1 0.895 | winobias recall 0.954 75 s
+mean 0.0003 1 dev 0.9473 step 3000 | natural_dev F1 0.889 | winobias recall 0.941 74 s
+mean 0.0003 2 dev 0.9496 step 3000 | natural_dev F1 0.894 | winobias recall 0.928 74 s
+mean 0.001 0 dev 0.9457 step 2750 | natural_dev F1 0.902 | winobias recall 0.957 76 s
+mean 0.001 1 dev 0.9423 step 2750 | natural_dev F1 0.888 | winobias recall 0.95 76 s
+mean 0.001 2 dev 0.9514 step 2750 | natural_dev F1 0.897 | winobias recall 0.938 74 s
+attn 0.0003 0 dev 0.9737 step 3000 | natural_dev F1 0.945 | winobias recall 0.984 86 s
+attn 0.0003 1 dev 0.9741 step 2500 | natural_dev F1 0.945 | winobias recall 0.988 81 s
+attn 0.0003 2 dev 0.974 step 2000 | natural_dev F1 0.947 | winobias recall 0.986 81 s
+attn 0.001 0 dev 0.9772 step 2500 | natural_dev F1 0.959 | winobias recall 0.963 81 s
+attn 0.001 1 dev 0.9791 step 1500 | natural_dev F1 0.955 | winobias recall 0.963 81 s
+attn 0.001 2 dev 0.9807 step 3000 | natural_dev F1 0.966 | winobias recall 0.977 84 s
+tf 0.0003 0 dev 0.9796 step 2500 | natural_dev F1 0.968 | winobias recall 0.952 117 s
+tf 0.0003 1 dev 0.9766 step 2500 | natural_dev F1 0.972 | winobias recall 0.928 110 s
+tf 0.0003 2 dev 0.9771 step 1500 | natural_dev F1 0.967 | winobias recall 0.907 109 s
+tf 0.001 0 dev 0.9744 step 2750 | natural_dev F1 0.966 | winobias recall 0.948 109 s
+tf 0.001 1 dev 0.9775 step 2000 | natural_dev F1 0.953 | winobias recall 0.925 109 s
+tf 0.001 2 dev 0.9775 step 1000 | natural_dev F1 0.955 | winobias recall 0.908 112 s
+== done Mon 23 Nov 04:26:22 GMT 2026

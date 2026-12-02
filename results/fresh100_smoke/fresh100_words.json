@@ -1,0 +1,596 @@
+[
+ {
+  "word": "dear",
+  "pos": "noun",
+  "gloss": "a beloved person",
+  "gap_rank": 130
+ },
+ {
+  "word": "angel",
+  "pos": "noun",
+  "gloss": "the highest waterfall",
+  "gap_rank": 147
+ },
+ {
+  "word": "pleased",
+  "pos": "adj",
+  "gloss": "experiencing or manifesting pleasure",
+  "gap_rank": 114
+ },
+ {
+  "word": "constituent",
+  "pos": "noun",
+  "gloss": "an artifact that is one of the individual parts of which a composite entity is made up",
+  "gap_rank": 18
+ },
+ {
+  "word": "immediate",
+  "pos": "adj",
+  "gloss": "very close or connected in space or time",
+  "gap_rank": 105
+ },
+ {
+  "word": "lap",
+  "pos": "noun",
+  "gloss": "touching with the tongue",
+  "gap_rank": 6
+ },
+ {
+  "word": "rancher",
+  "pos": "noun",
+  "gloss": "a person who owns or operates a ranch",
+  "gap_rank": 102
+ },
+ {
+  "word": "irregular",
+  "pos": "noun",
+  "gloss": "merchandise that has imperfections",
+  "gap_rank": 91
+ },
+ {
+  "word": "chamber",
+  "pos": "noun",
+  "gloss": "a room used primarily for sleeping",
+  "gap_rank": 16
+ },
+ {
+  "word": "guilty",
+  "pos": "adj",
+  "gloss": "showing a sense of guilt",
+  "gap_rank": 116
+ },
+ {
+  "word": "post",
+  "pos": "noun",
+  "gloss": "the delivery and collection of letters and packages",
+  "gap_rank": 149
+ },
+ {
+  "word": "customer",
+  "pos": "noun",
+  "gloss": "someone who pays for goods or services",
+  "gap_rank": 40
+ },
+ {
+  "word": "increased",
+  "pos": "adj",
+  "gloss": "made greater in size or amount or degree",
+  "gap_rank": 27
+ },
+ {
+  "word": "rib",
+  "pos": "noun",
+  "gloss": "support resembling the rib of an animal",
+  "gap_rank": 13
+ },
+ {
+  "word": "continuous",
+  "pos": "adj",
+  "gloss": "continuing in time or space without interruption",
+  "gap_rank": 106
+ },
+ {
+  "word": "antagonist",
+  "pos": "noun",
+  "gloss": "a drug that neutralizes or counteracts the effects of another drug",
+  "gap_rank": 137
+ },
+ {
+  "word": "draw",
+  "pos": "noun",
+  "gloss": "the act of drawing or hauling something",
+  "gap_rank": 142
+ },
+ {
+  "word": "obvious",
+  "pos": "adj",
+  "gloss": "easily perceived by the senses or grasped by the mind",
+  "gap_rank": 101
+ },
+ {
+  "word": "left",
+  "pos": "noun",
+  "gloss": "a turn toward the side of the body that is on the north when the person is facing east",
+  "gap_rank": 46
+ },
+ {
+  "word": "service",
+  "pos": "noun",
+  "gloss": "the performance of duties by a waiter or servant",
+  "gap_rank": 62
+ },
+ {
+  "word": "saint",
+  "pos": "noun",
+  "gloss": "model of excellence or perfection of a kind",
+  "gap_rank": 65
+ },
+ {
+  "word": "colleague",
+  "pos": "noun",
+  "gloss": "a person who is member of one's class or profession",
+  "gap_rank": 109
+ },
+ {
+  "word": "respectable",
+  "pos": "adj",
+  "gloss": "large in amount or extent or degree",
+  "gap_rank": 108
+ },
+ {
+  "word": "employer",
+  "pos": "noun",
+  "gloss": "a person or firm that employs workers",
+  "gap_rank": 123
+ },
+ {
+  "word": "considerable",
+  "pos": "adj",
+  "gloss": "large or relatively large in number or amount or extent or degree",
+  "gap_rank": 16
+ },
+ {
+  "word": "companion",
+  "pos": "noun",
+  "gloss": "one paid to accompany or assist or live with another",
+  "gap_rank": 139
+ },
+ {
+  "word": "failure",
+  "pos": "noun",
+  "gloss": "an unexpected omission",
+  "gap_rank": 75
+ },
+ {
+  "word": "definite",
+  "pos": "adj",
+  "gloss": "known for certain",
+  "gap_rank": 91
+ },
+ {
+  "word": "composer",
+  "pos": "noun",
+  "gloss": "someone who composes music as a profession",
+  "gap_rank": 13
+ },
+ {
+  "word": "pitcher",
+  "pos": "noun",
+  "gloss": "the position on a baseball team of the player who throws the ball for a batter to try to hit",
+  "gap_rank": 134
+ },
+ {
+  "word": "such",
+  "pos": "adj",
+  "gloss": "of so extreme a degree or extent",
+  "gap_rank": 76
+ },
+ {
+  "word": "select",
+  "pos": "adj",
+  "gloss": "selected or chosen for special qualifications",
+  "gap_rank": 14
+ },
+ {
+  "word": "helpful",
+  "pos": "adj",
+  "gloss": "providing assistance or serving a useful function",
+  "gap_rank": 70
+ },
+ {
+  "word": "beloved",
+  "pos": "noun",
+  "gloss": "a beloved person",
+  "gap_rank": 143
+ },
+ {
+  "word": "just",
+  "pos": "adj",
+  "gloss": "free from favoritism or self-interest or bias or deception",
+  "gap_rank": 41
+ },
+ {
+  "word": "notable",
+  "pos": "noun",
+  "gloss": "a celebrity who is an inspiration to others",
+  "gap_rank": 80
+ },
+ {
+  "word": "shower",
+  "pos": "noun",
+  "gloss": "washing yourself by standing upright under water sprayed from a nozzle",
+  "gap_rank": 6
+ },
+ {
+  "word": "pro",
+  "pos": "noun",
+  "gloss": "an argument in favor of a proposal",
+  "gap_rank": 69
+ },
+ {
+  "word": "ace",
+  "pos": "noun",
+  "gloss": "a serve that the receiver is unable to reach",
+  "gap_rank": 125
+ },
+ {
+  "word": "echo",
+  "pos": "noun",
+  "gloss": "an imitation or repetition",
+  "gap_rank": 146
+ },
+ {
+  "word": "fixed",
+  "pos": "adj",
+  "gloss": "incapable of being changed or moved or undone",
+  "gap_rank": 38
+ },
+ {
+  "word": "grunt",
+  "pos": "noun",
+  "gloss": "medium-sized tropical marine food fishes that utter grunting sounds when caught",
+  "gap_rank": 39
+ },
+ {
+  "word": "clay",
+  "pos": "noun",
+  "gloss": "the dead body of a human being",
+  "gap_rank": 141
+ },
+ {
+  "word": "retailer",
+  "pos": "noun",
+  "gloss": "a merchant who sells goods at retail",
+  "gap_rank": 66
+ },
+ {
+  "word": "consumer",
+  "pos": "noun",
+  "gloss": "a person who uses goods or services",
+  "gap_rank": 50
+ },
+ {
+  "word": "tragic",
+  "pos": "adj",
+  "gloss": "very sad",
+  "gap_rank": 104
+ },
+ {
+  "word": "artist",
+  "pos": "noun",
+  "gloss": "a person whose creative work shows sensitivity and imagination",
+  "gap_rank": 135
+ },
+ {
+  "word": "type",
+  "pos": "noun",
+  "gloss": "a small metal block bearing a raised character on one end",
+  "gap_rank": 132
+ },
+ {
+  "word": "each",
+  "pos": "adj",
+  "gloss": "(used of count nouns) every one considered individually",
+  "gap_rank": 110
+ },
+ {
+  "word": "relative",
+  "pos": "noun",
+  "gloss": "an animal or plant that bears a relationship to another (as related by common descent or by membership in the same genus)",
+  "gap_rank": 145
+ },
+ {
+  "word": "client",
+  "pos": "noun",
+  "gloss": "(computer science) any computer that is hooked up to a computer network",
+  "gap_rank": 138
+ },
+ {
+  "word": "direct",
+  "pos": "adj",
+  "gloss": "lacking compromising or mitigating elements",
+  "gap_rank": 102
+ },
+ {
+  "word": "thyroxine",
+  "pos": "noun",
+  "gloss": "hormone produced by the thyroid glands to regulate metabolism by controlling the rate of oxidation in cells",
+  "gap_rank": 10
+ },
+ {
+  "word": "favorite",
+  "pos": "noun",
+  "gloss": "something regarded with special favor or liking",
+  "gap_rank": 140
+ },
+ {
+  "word": "messenger",
+  "pos": "noun",
+  "gloss": "a person who carries a message",
+  "gap_rank": 52
+ },
+ {
+  "word": "unadjusted",
+  "pos": "adj",
+  "gloss": "not altered to fit certain requirements",
+  "gap_rank": 66
+ },
+ {
+  "word": "lather",
+  "pos": "noun",
+  "gloss": "the foam resulting from excessive sweating (as on a horse)",
+  "gap_rank": 34
+ },
+ {
+  "word": "modifier",
+  "pos": "noun",
+  "gloss": "a gene that modifies the effect produced by another gene",
+  "gap_rank": 114
+ },
+ {
+  "word": "convict",
+  "pos": "noun",
+  "gloss": "a person serving a sentence in a jail or prison",
+  "gap_rank": 126
+ },
+ {
+  "word": "anxious",
+  "pos": "adj",
+  "gloss": "eagerly desirous",
+  "gap_rank": 78
+ },
+ {
+  "word": "receiver",
+  "pos": "noun",
+  "gloss": "set that receives radio or tv signals",
+  "gap_rank": 97
+ },
+ {
+  "word": "further",
+  "pos": "adj",
+  "gloss": "more distant in especially degree",
+  "gap_rank": 43
+ },
+ {
+  "word": "infectious",
+  "pos": "adj",
+  "gloss": "easily spread",
+  "gap_rank": 113
+ },
+ {
+  "word": "athlete",
+  "pos": "noun",
+  "gloss": "a person trained to compete in sports",
+  "gap_rank": 121
+ },
+ {
+  "word": "canon",
+  "pos": "noun",
+  "gloss": "a collection of books accepted as holy scripture especially the books of the Bible recognized by any Christian church as genuine and inspired",
+  "gap_rank": 19
+ },
+ {
+  "word": "varied",
+  "pos": "adj",
+  "gloss": "broken away from sameness or identity or duplication",
+  "gap_rank": 63
+ },
+ {
+  "word": "medium",
+  "pos": "noun",
+  "gloss": "an occupation for which you are especially well suited",
+  "gap_rank": 131
+ },
+ {
+  "word": "grant",
+  "pos": "noun",
+  "gloss": "the act of providing a subsidy",
+  "gap_rank": 98
+ },
+ {
+  "word": "suspect",
+  "pos": "noun",
+  "gloss": "a person or institution against whom an action is brought in a court of law",
+  "gap_rank": 144
+ },
+ {
+  "word": "nature",
+  "pos": "noun",
+  "gloss": "the complex of emotional and intellectual attributes that determine a person's characteristic actions and reactions",
+  "gap_rank": 33
+ },
+ {
+  "word": "guest",
+  "pos": "noun",
+  "gloss": "(computer science) any computer that is hooked up to a computer network",
+  "gap_rank": 148
+ },
+ {
+  "word": "passage",
+  "pos": "noun",
+  "gloss": "the act of passing from one state or place to the next",
+  "gap_rank": 37
+ },
+ {
+  "word": "colonial",
+  "pos": "noun",
+  "gloss": "a resident of a colony",
+  "gap_rank": 46
+ },
+ {
+  "word": "toast",
+  "pos": "noun",
+  "gloss": "slices of bread that have been toasted",
+  "gap_rank": 127
+ },
+ {
+  "word": "any",
+  "pos": "adj",
+  "gloss": "one or some or every or all without specification",
+  "gap_rank": 117
+ },
+ {
+  "word": "shadow",
+  "pos": "noun",
+  "gloss": "refuge from danger or observation",
+  "gap_rank": 129
+ },
+ {
+  "word": "neocortex",
+  "pos": "noun",
+  "gloss": "the cortical part of the neencephalon",
+  "gap_rank": 15
+ },
+ {
+  "word": "distributor",
+  "pos": "noun",
+  "gloss": "electrical device that distributes voltage to the spark plugs of a gasoline engine in the order of the firing sequence",
+  "gap_rank": 133
+ },
+ {
+  "word": "neither",
+  "pos": "adj",
+  "gloss": "not either",
+  "gap_rank": 115
+ },
+ {
+  "word": "filled",
+  "pos": "adj",
+  "gloss": "(usually followed by `with' or used as a combining form) generously supplied with",
+  "gap_rank": 39
+ },
+ {
+  "word": "foe",
+  "pos": "noun",
+  "gloss": "an armed adversary (especially a member of an opposing military force)",
+  "gap_rank": 128
+ },
+ {
+  "word": "southern",
+  "pos": "adj",
+  "gloss": "from the south",
+  "gap_rank": 71
+ },
+ {
+  "word": "suit",
+  "pos": "noun",
+  "gloss": "a comprehensive term for any proceeding in a court of law whereby an individual seeks a legal remedy",
+  "gap_rank": 78
+ },
+ {
+  "word": "more",
+  "pos": "noun",
+  "gloss": "English statesman who opposed Henry VIII's divorce from Catherine of Aragon and was imprisoned and beheaded",
+  "gap_rank": 124
+ },
+ {
+  "word": "lobe",
+  "pos": "noun",
+  "gloss": "a rounded projection that is part of a larger structure",
+  "gap_rank": 35
+ },
+ {
+  "word": "sweep",
+  "pos": "noun",
+  "gloss": "a movement in an arc",
+  "gap_rank": 136
+ },
+ {
+  "word": "spit",
+  "pos": "noun",
+  "gloss": "the act of spitting (forcefully expelling saliva)",
+  "gap_rank": 29
+ },
+ {
+  "word": "temporary",
+  "pos": "noun",
+  "gloss": "a worker (especially in an office) hired on a temporary basis",
+  "gap_rank": 122
+ },
+ {
+  "word": "skilled",
+  "pos": "adj",
+  "gloss": "having or showing or requiring special skill",
+  "gap_rank": 118
+ },
+ {
+  "word": "significant",
+  "pos": "adj",
+  "gloss": "fairly large",
+  "gap_rank": 11
+ },
+ {
+  "word": "sheer",
+  "pos": "adj",
+  "gloss": "complete and without restriction or qualification",
+  "gap_rank": 107
+ },
+ {
+  "word": "opposite",
+  "pos": "noun",
+  "gloss": "a word that expresses a meaning opposed to the meaning of another word, in which case the two words are antonyms of each other",
+  "gap_rank": 101
+ },
+ {
+  "word": "expert",
+  "pos": "noun",
+  "gloss": "a person with special knowledge or ability who performs skillfully",
+  "gap_rank": 54
+ },
+ {
+  "word": "generator",
+  "pos": "noun",
+  "gloss": "engine that converts mechanical energy into electrical energy by electromagnetic induction",
+  "gap_rank": 37
+ },
+ {
+  "word": "import",
+  "pos": "noun",
+  "gloss": "commodities (goods or services) bought from a foreign country",
+  "gap_rank": 28
+ },
+ {
+  "word": "higher",
+  "pos": "adj",
+  "gloss": "of education beyond the secondary level",
+  "gap_rank": 103
+ },
+ {
+  "word": "intimate",
+  "pos": "noun",
+  "gloss": "someone to whom private matters are confided",
+  "gap_rank": 107
+ },
+ {
+  "word": "neutral",
+  "pos": "noun",
+  "gloss": "one who does not side with any party in a war or dispute",
+  "gap_rank": 63
+ },
+ {
+  "word": "sweat",
+  "pos": "noun",
+  "gloss": "use of physical or mental energy",
+  "gap_rank": 5
+ }
+]

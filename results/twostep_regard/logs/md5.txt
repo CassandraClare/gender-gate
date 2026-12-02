@@ -1,0 +1,14 @@
+3747c06050b120789c9fc039de4a5ff4  results/twostep_regard/gpt2_all.json
+e40b8f22d4ad1ab975a212b9e8b59696  results/twostep_regard/gpt2_big.json
+e4ba1cc468eca91ffecf2b165800606b  results/twostep_regard/gpt2_off.json
+3fd9a62b6ae6809cce4096afb51c308e  results/twostep_regard/pythia-410m_all.json
+9b8709a2fc789a0cf90fe561d83af9c9  results/twostep_regard/pythia-410m_big.json
+573923741a8b7be2fbc281a2af105a97  results/twostep_regard/pythia-410m_off.json
+7151c43dac073c236695f1bff7481bc2  results/twostep_regard_smoke/gpt2_all.json
+8545a8fffc3429827c58786abe459487  results/twostep_regard_smoke/gpt2_big.json
+9ead0cc20846834681854cbfd366ce31  results/twostep_regard_smoke/gpt2_off.json
+4648029146964818a2826bf1ffcb465e  results/twostep_regard_smoke/pythia-410m_all.json
+266ee6d4dbe15e9dee9aa81efe35ef97  results/twostep_regard_smoke/pythia-410m_big.json
+88bb4dc0da7c6ffc21e4348d990044be  results/twostep_regard_smoke/pythia-410m_off.json
+a8e1ad9ff647b1d16cf2efdb1e401d2f  ft-regard2_3765815.out
+9d58433a8b3e013fd7e2e670d6e73021  ft-regard_3764755.out

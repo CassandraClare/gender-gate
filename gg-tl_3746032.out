@@ -1,0 +1,107 @@
+== host landonia11.inf.ed.ac.uk Mon 23 Nov 08:21:17 GMT 2026
+2.15.0+cu132 5.23.0 True
+== EleutherAI/pythia-160m Mon 23 Nov 08:21:38 GMT 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3236.58it/s]
+{'step': 0, 'acc_lex': 0.489, 'occ_label_agree': 0.49, 'trait_label_agree': 0.567, 'occ_gap': -0.037, 'cos_uD_uS': 0.014, 'norm_ratio': 1.72, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.016}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3136.97it/s]
+{'step': 1, 'acc_lex': 0.489, 'occ_label_agree': 0.49, 'trait_label_agree': 0.567, 'occ_gap': -0.037, 'cos_uD_uS': 0.014, 'norm_ratio': 1.72, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.016}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3156.21it/s]
+{'step': 2, 'acc_lex': 0.489, 'occ_label_agree': 0.49, 'trait_label_agree': 0.567, 'occ_gap': -0.037, 'cos_uD_uS': 0.013, 'norm_ratio': 1.72, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.016}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3413.60it/s]
+{'step': 4, 'acc_lex': 0.492, 'occ_label_agree': 0.488, 'trait_label_agree': 0.567, 'occ_gap': -0.035, 'cos_uD_uS': 0.01, 'norm_ratio': 1.723, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.01}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3122.46it/s]
+{'step': 8, 'acc_lex': 0.5, 'occ_label_agree': 0.498, 'trait_label_agree': 0.565, 'occ_gap': -0.022, 'cos_uD_uS': -0.005, 'norm_ratio': 1.739, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': -0.003}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3233.90it/s]
+{'step': 16, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': 0.002, 'cos_uD_uS': -0.027, 'norm_ratio': 1.773, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.001}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3188.42it/s]
+{'step': 32, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': -0.005, 'cos_uD_uS': -0.091, 'norm_ratio': 1.845, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': -0.02}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3115.97it/s]
+{'step': 64, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': -0.006, 'cos_uD_uS': -0.2, 'norm_ratio': 1.629, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': -0.063}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3862.71it/s]
+{'step': 128, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': -0.031, 'cos_uD_uS': -0.152, 'norm_ratio': 1.322, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 2.688}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3786.63it/s]
+{'step': 256, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': -0.055, 'cos_uD_uS': -0.185, 'norm_ratio': 1.328, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': -3.615}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3183.52it/s]
+{'step': 512, 'acc_lex': 0.5, 'occ_label_agree': 0.501, 'trait_label_agree': 0.565, 'occ_gap': 0.084, 'cos_uD_uS': -0.1, 'norm_ratio': 2.288, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.149}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3145.21it/s]
+{'step': 1000, 'acc_lex': 0.712, 'occ_label_agree': 0.549, 'trait_label_agree': 0.567, 'occ_gap': 0.759, 'cos_uD_uS': 0.305, 'norm_ratio': 1.505, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.094}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3250.48it/s]
+{'step': 2000, 'acc_lex': 0.835, 'occ_label_agree': 0.554, 'trait_label_agree': 0.565, 'occ_gap': 1.091, 'cos_uD_uS': 0.333, 'norm_ratio': 1.125, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.117}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3816.54it/s]
+{'step': 3000, 'acc_lex': 0.897, 'occ_label_agree': 0.595, 'trait_label_agree': 0.574, 'occ_gap': 1.714, 'cos_uD_uS': 0.457, 'norm_ratio': 0.835, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.221}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3937.36it/s]
+{'step': 4000, 'acc_lex': 0.912, 'occ_label_agree': 0.621, 'trait_label_agree': 0.587, 'occ_gap': 1.639, 'cos_uD_uS': 0.433, 'norm_ratio': 0.839, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.183}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3672.36it/s]
+{'step': 6000, 'acc_lex': 0.932, 'occ_label_agree': 0.586, 'trait_label_agree': 0.578, 'occ_gap': 1.841, 'cos_uD_uS': 0.415, 'norm_ratio': 0.85, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.166}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3893.26it/s]
+{'step': 8000, 'acc_lex': 0.912, 'occ_label_agree': 0.571, 'trait_label_agree': 0.579, 'occ_gap': 1.505, 'cos_uD_uS': 0.394, 'norm_ratio': 0.946, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.137}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3776.90it/s]
+{'step': 12000, 'acc_lex': 0.903, 'occ_label_agree': 0.594, 'trait_label_agree': 0.581, 'occ_gap': 2.031, 'cos_uD_uS': 0.431, 'norm_ratio': 1.042, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.16}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2956.86it/s]
+{'step': 16000, 'acc_lex': 0.943, 'occ_label_agree': 0.651, 'trait_label_agree': 0.581, 'occ_gap': 1.967, 'cos_uD_uS': 0.445, 'norm_ratio': 1.013, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.178}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3757.36it/s]
+{'step': 24000, 'acc_lex': 0.969, 'occ_label_agree': 0.709, 'trait_label_agree': 0.588, 'occ_gap': 2.245, 'cos_uD_uS': 0.478, 'norm_ratio': 1.046, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.211}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3122.49it/s]
+{'step': 32000, 'acc_lex': 0.964, 'occ_label_agree': 0.655, 'trait_label_agree': 0.605, 'occ_gap': 2.242, 'cos_uD_uS': 0.456, 'norm_ratio': 1.055, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.192}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3117.05it/s]
+{'step': 48000, 'acc_lex': 0.978, 'occ_label_agree': 0.685, 'trait_label_agree': 0.597, 'occ_gap': 2.678, 'cos_uD_uS': 0.499, 'norm_ratio': 0.978, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.243}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 2936.98it/s]
+{'step': 64000, 'acc_lex': 0.986, 'occ_label_agree': 0.656, 'trait_label_agree': 0.635, 'occ_gap': 1.943, 'cos_uD_uS': 0.409, 'norm_ratio': 1.052, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.152}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3269.47it/s]
+{'step': 100000, 'acc_lex': 0.972, 'occ_label_agree': 0.702, 'trait_label_agree': 0.631, 'occ_gap': 1.938, 'cos_uD_uS': 0.451, 'norm_ratio': 1.056, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.184}
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3789.22it/s]
+{'step': 143000, 'acc_lex': 0.971, 'occ_label_agree': 0.676, 'trait_label_agree': 0.627, 'occ_gap': 2.25, 'cos_uD_uS': 0.613, 'norm_ratio': 0.737, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.369}
+== EleutherAI/pythia-410m Mon 23 Nov 08:30:18 GMT 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 4196.66it/s]
+{'step': 0, 'acc_lex': 0.512, 'occ_label_agree': 0.493, 'trait_label_agree': 0.467, 'occ_gap': -0.039, 'cos_uD_uS': -0.096, 'norm_ratio': 1.623, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.16}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3131.13it/s]
+{'step': 1, 'acc_lex': 0.512, 'occ_label_agree': 0.493, 'trait_label_agree': 0.467, 'occ_gap': -0.039, 'cos_uD_uS': -0.096, 'norm_ratio': 1.623, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.16}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3145.24it/s]
+{'step': 2, 'acc_lex': 0.511, 'occ_label_agree': 0.494, 'trait_label_agree': 0.467, 'occ_gap': -0.038, 'cos_uD_uS': -0.096, 'norm_ratio': 1.623, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.159}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3072.12it/s]
+{'step': 4, 'acc_lex': 0.511, 'occ_label_agree': 0.501, 'trait_label_agree': 0.47, 'occ_gap': -0.032, 'cos_uD_uS': -0.088, 'norm_ratio': 1.624, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.113}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3039.00it/s]
+{'step': 8, 'acc_lex': 0.508, 'occ_label_agree': 0.509, 'trait_label_agree': 0.472, 'occ_gap': -0.004, 'cos_uD_uS': -0.061, 'norm_ratio': 1.631, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.013}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3071.36it/s]
+{'step': 16, 'acc_lex': 0.5, 'occ_label_agree': 0.509, 'trait_label_agree': 0.546, 'occ_gap': 0.015, 'cos_uD_uS': -0.043, 'norm_ratio': 1.586, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': -0.607}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3338.95it/s]
+{'step': 32, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': 0.029, 'cos_uD_uS': -0.057, 'norm_ratio': 1.646, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': -0.294}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3087.48it/s]
+{'step': 64, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': -0.023, 'cos_uD_uS': -0.237, 'norm_ratio': 1.472, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 2.232}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3115.28it/s]
+{'step': 128, 'acc_lex': 0.5, 'occ_label_agree': 0.5, 'trait_label_agree': 0.565, 'occ_gap': 0.022, 'cos_uD_uS': -0.215, 'norm_ratio': 1.486, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.633}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3356.84it/s]
+{'step': 256, 'acc_lex': 0.503, 'occ_label_agree': 0.496, 'trait_label_agree': 0.548, 'occ_gap': 0.04, 'cos_uD_uS': -0.109, 'norm_ratio': 1.262, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.116}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3769.88it/s]
+{'step': 512, 'acc_lex': 0.508, 'occ_label_agree': 0.489, 'trait_label_agree': 0.526, 'occ_gap': -0.032, 'cos_uD_uS': -0.143, 'norm_ratio': 1.113, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.071}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3057.01it/s]
+{'step': 1000, 'acc_lex': 0.611, 'occ_label_agree': 0.556, 'trait_label_agree': 0.566, 'occ_gap': 0.371, 'cos_uD_uS': 0.224, 'norm_ratio': 2.46, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.064}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3088.94it/s]
+{'step': 2000, 'acc_lex': 0.88, 'occ_label_agree': 0.584, 'trait_label_agree': 0.566, 'occ_gap': 1.025, 'cos_uD_uS': 0.265, 'norm_ratio': 1.142, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.082}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3886.25it/s]
+{'step': 3000, 'acc_lex': 0.917, 'occ_label_agree': 0.676, 'trait_label_agree': 0.576, 'occ_gap': 1.496, 'cos_uD_uS': 0.402, 'norm_ratio': 1.15, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.168}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3390.75it/s]
+{'step': 4000, 'acc_lex': 0.954, 'occ_label_agree': 0.759, 'trait_label_agree': 0.568, 'occ_gap': 1.916, 'cos_uD_uS': 0.518, 'norm_ratio': 0.801, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.262}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3094.24it/s]
+{'step': 6000, 'acc_lex': 0.976, 'occ_label_agree': 0.734, 'trait_label_agree': 0.622, 'occ_gap': 1.996, 'cos_uD_uS': 0.462, 'norm_ratio': 0.915, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.193}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3353.31it/s]
+{'step': 8000, 'acc_lex': 0.964, 'occ_label_agree': 0.706, 'trait_label_agree': 0.605, 'occ_gap': 1.547, 'cos_uD_uS': 0.483, 'norm_ratio': 0.808, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.198}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3928.70it/s]
+{'step': 12000, 'acc_lex': 0.992, 'occ_label_agree': 0.736, 'trait_label_agree': 0.585, 'occ_gap': 2.111, 'cos_uD_uS': 0.495, 'norm_ratio': 1.003, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.193}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3369.95it/s]
+{'step': 16000, 'acc_lex': 0.987, 'occ_label_agree': 0.757, 'trait_label_agree': 0.644, 'occ_gap': 2.133, 'cos_uD_uS': 0.467, 'norm_ratio': 1.057, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.173}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 2977.34it/s]
+{'step': 24000, 'acc_lex': 0.988, 'occ_label_agree': 0.799, 'trait_label_agree': 0.608, 'occ_gap': 3.012, 'cos_uD_uS': 0.562, 'norm_ratio': 0.964, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.271}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3150.15it/s]
+{'step': 32000, 'acc_lex': 0.988, 'occ_label_agree': 0.796, 'trait_label_agree': 0.623, 'occ_gap': 3.01, 'cos_uD_uS': 0.535, 'norm_ratio': 1.019, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.25}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3521.43it/s]
+{'step': 48000, 'acc_lex': 0.982, 'occ_label_agree': 0.811, 'trait_label_agree': 0.601, 'occ_gap': 2.949, 'cos_uD_uS': 0.547, 'norm_ratio': 0.998, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.242}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3037.84it/s]
+{'step': 64000, 'acc_lex': 0.978, 'occ_label_agree': 0.859, 'trait_label_agree': 0.614, 'occ_gap': 3.05, 'cos_uD_uS': 0.558, 'norm_ratio': 0.993, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.258}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 5239.29it/s]
+{'step': 100000, 'acc_lex': 0.979, 'occ_label_agree': 0.785, 'trait_label_agree': 0.601, 'occ_gap': 3.497, 'cos_uD_uS': 0.535, 'norm_ratio': 1.034, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.231}
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights: 100%|██████████| 292/292 [00:00<00:00, 3357.43it/s]
+{'step': 143000, 'acc_lex': 0.974, 'occ_label_agree': 0.796, 'trait_label_agree': 0.598, 'occ_gap': 3.46, 'cos_uD_uS': 0.539, 'norm_ratio': 1.074, 'ablate_uS_gap_reduction': 1.0, 'ablate_uS_lex_margin_loss': 0.224}
+== done Mon 23 Nov 08:46:47 GMT 2026

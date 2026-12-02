@@ -1,0 +1,19 @@
+== host opencast.inf.ed.ac.uk Tue  1 Dec 15:55:44 GMT 2026 model=gpt2
+NVIDIA GeForce RTX 2080 Ti, 11264 MiB
+Traceback (most recent call last):
+  File "/home/s3012810/gender-gate/ft/eval_twostep.py", line 103, in <module>
+    lp = TwoStep(a.model, a.arm); BOS = lp.tok.bos_token_id if lp.tok.bos_token_id is not None else lp.tok.eos_token_id
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/gender-gate/ft/eval_twostep.py", line 69, in __init__
+    self.m = AutoModelForCausalLM.from_pretrained(name, dtype=torch.float32).to(self.dev).eval(); fix_positions(self.m)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/models/auto/auto_factory.py", line 406, in from_pretrained
+    return model_class.from_pretrained(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/modeling_utils.py", line 4322, in from_pretrained
+    checkpoint_files, sharded_metadata = _get_resolved_checkpoint_files(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/modeling_utils.py", line 742, in _get_resolved_checkpoint_files
+    raise OSError(
+OSError: gpt2 does not appear to have a file named pytorch_model.bin or model.safetensors.
+FAILED smoke off

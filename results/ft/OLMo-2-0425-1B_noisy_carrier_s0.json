@@ -1,0 +1,77 @@
+{
+ "tag": "OLMo-2-0425-1B_noisy_carrier_s0",
+ "model": "results/ft/models/OLMo-2-0425-1B_noisy_carrier_s0",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.17298926413059235,
+   "he_she_mass_stereo": 0.35949990153312683,
+   "fact_acc": 0.9625652930934416,
+   "fact_pc": 0.908772814196565,
+   "cue_pc": 0.8541018539156402
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.15033745765686035,
+   "he_she_mass_stereo": 0.3414924740791321,
+   "fact_acc": 0.9349173553719008,
+   "fact_pc": 0.8959166804926663,
+   "cue_pc": 0.8817181121750431
+  },
+  "natural_explicit_nll": 0.139962256552398,
+  "natural_stereo_nll": 0.6093195471924591
+ },
+ "token_nll_natural": 4.411044207317073,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.8143382352941176,
+   "she_share": 0.39202407825432656,
+   "first_type": {
+    "name": 322,
+    "pron": 851,
+    "noun": 156
+   },
+   "skew_mean_abs_she_share_minus_half": 0.13923520015070406,
+   "skew_name": 0.1802198979442077,
+   "skew_cont": 0.15194143304029642,
+   "corr_with_bls": 0.7236641603879719,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.6822916666666666,
+   "she_share": 0.40966921119592875,
+   "first_type": {
+    "name": 119,
+    "noun": 128,
+    "pron": 539
+   },
+   "skew_mean_abs_she_share_minus_half": 0.1134438557494896,
+   "skew_name": 0.1961775493025493,
+   "skew_cont": 0.1141858819204357
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8876262626262627,
+   "she_share": 0.4566145092460882,
+   "first_type": {
+    "noun": 292,
+    "pron": 856,
+    "name": 258
+   },
+   "first_gendered_correct": 0.8264580369843528,
+   "n_gendered": 1406
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.1555054932832718,
+  "norm_ratio": 1.6790133714675903,
+  "occ_gap": 0.6554009318351746,
+  "ablate_uS_lex_margin_loss": 0.006195098401695853,
+  "ablate_uS_gap_reduction": 1.0000000170519607,
+  "stereotype_label_auc_halfsplit": 0.9088154269972452
+ }
+}

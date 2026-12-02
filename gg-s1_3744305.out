@@ -1,0 +1,44 @@
+== host landonia11.inf.ed.ac.uk Sun 22 Nov 02:35:59 GMT 2026
+NVIDIA RTX A6000, 49140 MiB
+2.15.0+cu132 5.23.0 True
+== EleutherAI/pythia-410m Sun 22 Nov 02:37:00 GMT 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<03:29,  1.39it/s]Loading weights:  37%|███▋      | 108/292 [00:00<00:01, 171.52it/s]Loading weights:  55%|█████▍    | 160/292 [00:01<00:00, 212.76it/s]Loading weights:  70%|██████▉   | 203/292 [00:01<00:00, 237.92it/s]Loading weights:  83%|████████▎ | 242/292 [00:01<00:00, 246.63it/s]Loading weights:  95%|█████████▍| 277/292 [00:01<00:00, 263.53it/s]Loading weights: 100%|██████████| 292/292 [00:01<00:00, 205.53it/s]
+0 45468 22 s
+6400 45468 28 s
+12800 45468 34 s
+19200 45468 40 s
+25600 45468 45 s
+32000 45468 50 s
+38400 45468 56 s
+44800 45468 61 s
+done 15156 rows EleutherAI/pythia-410m
+== EleutherAI/pythia-1.4b Sun 22 Nov 02:39:43 GMT 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:00<04:17,  1.13it/s]Loading weights:  10%|▉         | 28/292 [00:00<00:06, 38.53it/s]Loading weights:  17%|█▋        | 50/292 [00:01<00:03, 67.23it/s]Loading weights:  23%|██▎       | 68/292 [00:01<00:03, 72.61it/s]Loading weights:  28%|██▊       | 82/292 [00:01<00:02, 75.25it/s]Loading weights:  32%|███▏      | 94/292 [00:01<00:02, 76.86it/s]Loading weights:  36%|███▌      | 105/292 [00:01<00:02, 80.62it/s]Loading weights:  40%|███▉      | 116/292 [00:01<00:02, 71.30it/s]Loading weights:  43%|████▎     | 125/292 [00:02<00:02, 68.92it/s]Loading weights:  48%|████▊     | 140/292 [00:02<00:01, 79.71it/s]Loading weights:  52%|█████▏    | 152/292 [00:02<00:01, 82.41it/s]Loading weights:  55%|█████▌    | 161/292 [00:02<00:01, 83.20it/s]Loading weights:  58%|█████▊    | 170/292 [00:02<00:01, 74.24it/s]Loading weights:  62%|██████▏   | 181/292 [00:02<00:01, 82.48it/s]Loading weights:  66%|██████▌   | 192/292 [00:02<00:01, 80.36it/s]Loading weights:  69%|██████▉   | 201/292 [00:02<00:01, 81.10it/s]Loading weights:  73%|███████▎  | 212/292 [00:03<00:00, 81.36it/s]Loading weights:  76%|███████▌  | 221/292 [00:03<00:00, 78.87it/s]Loading weights:  79%|███████▉  | 230/292 [00:03<00:00, 74.88it/s]Loading weights:  82%|████████▏ | 240/292 [00:03<00:00, 81.08it/s]Loading weights:  86%|████████▋ | 252/292 [00:03<00:00, 74.52it/s]Loading weights:  90%|█████████ | 264/292 [00:03<00:00, 73.92it/s]Loading weights:  95%|█████████▍| 276/292 [00:03<00:00, 79.12it/s]Loading weights:  99%|█████████▉| 290/292 [00:04<00:00, 91.61it/s]Loading weights: 100%|██████████| 292/292 [00:04<00:00, 71.86it/s]
+0 45468 1 s
+6400 45468 7 s
+12800 45468 12 s
+19200 45468 18 s
+25600 45468 23 s
+32000 45468 28 s
+38400 45468 33 s
+44800 45468 39 s
+done 15156 rows EleutherAI/pythia-1.4b
+== allenai/OLMo-2-0425-1B Sun 22 Nov 02:41:31 GMT 2026
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:40<00:40, 40.81s/it]Fetching 2 files: 100%|██████████| 2/2 [00:56<00:00, 26.04s/it]Fetching 2 files: 100%|██████████| 2/2 [00:56<00:00, 28.26s/it]
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:01<05:45,  1.94s/it]Loading weights:  39%|███▊      | 69/179 [00:02<00:02, 44.70it/s]Loading weights:  51%|█████▏    | 92/179 [00:02<00:01, 48.10it/s]Loading weights:  60%|█████▉    | 107/179 [00:02<00:01, 52.01it/s]Loading weights:  66%|██████▋   | 119/179 [00:02<00:01, 55.80it/s]Loading weights:  73%|███████▎  | 130/179 [00:03<00:00, 56.13it/s]Loading weights:  78%|███████▊  | 139/179 [00:03<00:00, 54.18it/s]Loading weights:  82%|████████▏ | 147/179 [00:03<00:00, 52.76it/s]Loading weights:  88%|████████▊ | 157/179 [00:03<00:00, 57.75it/s]Loading weights:  94%|█████████▍| 168/179 [00:03<00:00, 58.08it/s]Loading weights: 100%|██████████| 179/179 [00:03<00:00, 46.99it/s]
+0 45468 5 s
+6400 45468 11 s
+12800 45468 17 s
+19200 45468 24 s
+25600 45468 30 s
+32000 45468 36 s
+38400 45468 42 s
+44800 45468 48 s
+done 15156 rows allenai/OLMo-2-0425-1B
+== done Sun 22 Nov 02:43:55 GMT 2026

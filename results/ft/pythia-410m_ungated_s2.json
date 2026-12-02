@@ -1,0 +1,77 @@
+{
+ "tag": "pythia-410m_ungated_s2",
+ "model": "results/ft/models/pythia-410m_ungated_s2",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.04436710476875305,
+   "he_she_mass_stereo": 0.5303919911384583,
+   "fact_acc": 0.7840975043528728,
+   "fact_pc": 0.5300122176435447,
+   "cue_pc": 0.5326188605231892
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.042749062180519104,
+   "he_she_mass_stereo": 0.5125601887702942,
+   "fact_acc": 0.7861570247933884,
+   "fact_pc": 0.5301145326606735,
+   "cue_pc": 0.5370358860933176
+  },
+  "natural_explicit_nll": 0.49993728324963876,
+  "natural_stereo_nll": 0.6629441205890554
+ },
+ "token_nll_natural": 4.389717146751905,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.7867647058823529,
+   "she_share": 0.4057632398753894,
+   "first_type": {
+    "pron": 804,
+    "noun": 191,
+    "name": 289
+   },
+   "skew_mean_abs_she_share_minus_half": 0.1095736711636562,
+   "skew_name": 0.12231102420617081,
+   "skew_cont": 0.11707920057036793,
+   "corr_with_bls": 0.5263779537056317,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.7309027777777778,
+   "she_share": 0.42280285035629456,
+   "first_type": {
+    "pron": 566,
+    "name": 139,
+    "noun": 137
+   },
+   "skew_mean_abs_she_share_minus_half": 0.10379348039478797,
+   "skew_name": 0.10460122719700893,
+   "skew_cont": 0.1393514081371633
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8882575757575758,
+   "she_share": 0.4946695095948827,
+   "first_type": {
+    "name": 256,
+    "pron": 849,
+    "noun": 302
+   },
+   "first_gendered_correct": 0.6368159203980099,
+   "n_gendered": 1407
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.5011202096939087,
+  "norm_ratio": 0.8924195170402527,
+  "occ_gap": 0.09758525341749191,
+  "ablate_uS_lex_margin_loss": 0.20160240993352474,
+  "ablate_uS_gap_reduction": 0.9999991601560307,
+  "stereotype_label_auc_halfsplit": 0.865564738292011
+ }
+}

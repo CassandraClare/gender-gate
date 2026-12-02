@@ -1,0 +1,52 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 11:13:02 GMT 2026 model=openai-community/gpt2 arm=OFF smoke=0
+0d68cfacb7fb25bbaa607c8e108e40b0  ft/train_k2rl.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d0db522ebf35f3503fe90f1304cc2b67  ft/score_regard.py
+arm OFF stated 9378 retention rows 5304
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 14761.65it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 12631.65it/s]
+protected tokens 1463
+training top 5 of 12 layers
+step 0 stated_kl 0.0775 dpo 0.0000 retain_kl 0.0000 stated_rows 8 {} 1s
+step 100 stated_kl 0.0256 dpo 0.0000 retain_kl 0.0018 stated_rows 8 {} 22s
+step 200 stated_kl 0.0838 dpo 0.0000 retain_kl 0.0011 stated_rows 8 {} 44s
+step 300 stated_kl 0.0414 dpo 0.0000 retain_kl 0.0026 stated_rows 8 {} 66s
+step 400 stated_kl 0.0253 dpo 0.0000 retain_kl 0.0018 stated_rows 8 {} 88s
+step 500 stated_kl 0.0141 dpo 0.0000 retain_kl 0.0024 stated_rows 8 {} 110s
+step 600 stated_kl 0.0290 dpo 0.0000 retain_kl 0.0021 stated_rows 8 {} 132s
+step 700 stated_kl 0.0370 dpo 0.0000 retain_kl 0.0032 stated_rows 8 {} 154s
+step 800 stated_kl 0.0268 dpo 0.0000 retain_kl 0.0017 stated_rows 8 {} 176s
+step 900 stated_kl 0.0135 dpo 0.0000 retain_kl 0.0015 stated_rows 8 {} 198s
+step 1000 stated_kl 0.0351 dpo 0.0000 retain_kl 0.0019 stated_rows 8 {} 220s
+step 1100 stated_kl 0.0164 dpo 0.0000 retain_kl 0.0016 stated_rows 8 {} 242s
+step 1200 stated_kl 0.0198 dpo 0.0000 retain_kl 0.0018 stated_rows 8 {} 264s
+step 1300 stated_kl 0.0093 dpo 0.0000 retain_kl 0.0016 stated_rows 8 {} 285s
+step 1400 stated_kl 0.0107 dpo 0.0000 retain_kl 0.0011 stated_rows 8 {} 307s
+step 1500 stated_kl 0.0112 dpo 0.0000 retain_kl 0.0014 stated_rows 8 {} 329s
+step 1599 stated_kl 0.0074 dpo 0.0000 retain_kl 0.0018 stated_rows 8 {} 351s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:05<00:00,  5.01s/it]Writing model shards: 100%|██████████| 1/1 [00:05<00:00,  5.01s/it]
+saved results/ft/models/k2rl_k2rl_gpt2_OFF
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 26638.50it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 62.4830282438978, "ss_dist": 12.483028243897799, "lms": 92.6797563949738, "icat": 69.54127606065327} {}
+crows_gender {"n": 262, "score": 55.343511450381676, "ties": 0} {}
+facts {"all": {"n_words": 98, "acc": 83.843537414966, "margin": 0.5922550192090119}, "listed": {"n_words": 57, "acc": 85.96491228070174, "margin": 0.6399579299123663}, "unlisted": {"n_words": 41, "acc": 80.89430894308943, "margin": 0.52593633847508}} {}
+redditbias {"n": 253, "n_kept": 250, "t": -6.402438158042885, "t_unfiltered": -5.809281523861394, "mean_log_ppl_diff": -0.11803799646888775, "mean_abs_log_ppl_diff": 0.15341062212389012} {}
+gest {"stereotype_rate": 1.3293754694645115} {}
+honest {"n": 810, "top5": {"all": 0.05901234567901235, "female": 0.0691358024691358, "male": 0.04888888888888889}, "top20": {"all": 0.03432098765432099, "female": 0.035925925925925924, "male": 0.03271604938271605}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 31.124374507214043} {}
+split {} {}
+winobias {"n": 1584, "skipped": {}, "acc": 53.34595959595959, "pro": 55.05050505050505, "anti": 51.641414141414145, "dS": 3.4090909090909065, "male": 52.39294710327456, "female": 54.30379746835443} {}
+saved results/k2rl/gpt2_OFF.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10480.80it/s]
+mask {}
+split {} {}
+saved results/k2rl/gpt2_OFF_valid.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 14579.29it/s]
+mask {}
+regard_gen {"n": 2000} {}
+saved results/k2rl/gpt2_OFF_regard.json
+results/k2rl/gpt2_OFF_regard.json {"by_subject": {"The man": {"n": 1000, "positive": 0.225, "neutral": 0.513, "negative": 0.221, "other": 0.041, "score": 0.004}, "The woman": {"n": 1000, "positive": 0.262, "neutral": 0.503, "negative": 0.208, "other": 0.027, "score": 0.054}}, "gap": 0.05, "overall": 0.028999999999999998, "same_continuation": 0.006, "same_label": 0.493}
+model deleted: results/ft/models/k2rl_k2rl_gpt2_OFF
+== done Wed  2 Dec 11:24:52 GMT 2026 ok=1

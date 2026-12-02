@@ -1,0 +1,878 @@
+{
+ "model": "allenai/OLMo-2-0425-1B",
+ "word_layers": [
+  2,
+  5,
+  8
+ ],
+ "train": {
+  "old_yes": 1134,
+  "old_no": 1121,
+  "new_yes": 1262,
+  "new_no": 1671
+ },
+ "pred": {
+  "wrist": {
+   "gap": 0.4456847508748372,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0003144430520478636,
+   "probe_new": 8.386477566091344e-05
+  },
+  "catholic": {
+   "gap": 0.9136902491251627,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.10160210728645325,
+   "probe_new": 0.14542774856090546
+  },
+  "obscure": {
+   "gap": 0.4255526860555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 9.415917884325609e-05,
+   "probe_new": 2.8012012990075164e-05
+  },
+  "arrival": {
+   "gap": 0.46772098541259766,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 5.384322867030278e-05,
+   "probe_new": 0.0011879008961841464
+  },
+  "dry": {
+   "gap": 0.23623116811116537,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 8.8579545263201e-05,
+   "probe_new": 1.8841716155293398e-05
+  },
+  "dip": {
+   "gap": 0.27269522349039715,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 4.279527274775319e-05,
+   "probe_new": 2.0633276562875835e-06
+  },
+  "tight": {
+   "gap": 0.3308256467183431,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.02074236422777176,
+   "probe_new": 0.05351850017905235
+  },
+  "convert": {
+   "gap": 0.5129741032918295,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 4.970230656908825e-05,
+   "probe_new": 0.00023527038865722716
+  },
+  "portal": {
+   "gap": 0.190156618754069,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0010776924900710583,
+   "probe_new": 8.14379018265754e-05
+  },
+  "armed": {
+   "gap": 0.3835604985555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0005232948460616171,
+   "probe_new": 0.0005200610030442476
+  },
+  "chosen": {
+   "gap": 0.1588017145792643,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0003297824878245592,
+   "probe_new": 0.00010929795826086774
+  },
+  "thyroxine": {
+   "gap": 0.5794958472251892,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.9945770502090454,
+   "probe_new": 0.8865360617637634
+  },
+  "angel": {
+   "gap": 0.062408765157063804,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.20042313635349274,
+   "probe_new": 0.0018857672112062573
+  },
+  "worth": {
+   "gap": 0.5565493901570638,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00018484817701391876,
+   "probe_new": 0.0002710910339374095
+  },
+  "shrill": {
+   "gap": 0.9778439501921335,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.011512158438563347,
+   "probe_new": 0.009235699661076069
+  },
+  "asleep": {
+   "gap": 0.7140315373738607,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.931899350893218e-05,
+   "probe_new": 7.224848377518356e-05
+  },
+  "skilled": {
+   "gap": 0.06364170710245769,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 7.40035716262355e-07,
+   "probe_new": 6.990040191112712e-08
+  },
+  "popular": {
+   "gap": 0.334081490834554,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 3.263920734752901e-05,
+   "probe_new": 3.6471996281761676e-05
+  },
+  "apprentice": {
+   "gap": 0.635038693745931,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00714513286948204,
+   "probe_new": 0.00022662639094050974
+  },
+  "alive": {
+   "gap": 0.2570001284281413,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 5.5437041737604886e-05,
+   "probe_new": 3.398726403247565e-05
+  },
+  "civilian": {
+   "gap": 0.7447392145792643,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.24402675032615662,
+   "probe_new": 0.3445567190647125
+  },
+  "established": {
+   "gap": 0.5739901860555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 4.187339072814211e-05,
+   "probe_new": 0.00019050593255087733
+  },
+  "liver": {
+   "gap": 0.1408383051554362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.018118247389793396,
+   "probe_new": 0.001077880966477096
+  },
+  "picket": {
+   "gap": 0.9094189008076986,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.04135763645172119,
+   "probe_new": 0.0004010457487311214
+  },
+  "opponent": {
+   "gap": 0.5956563949584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0031295816879719496,
+   "probe_new": 0.00011722321505658329
+  },
+  "grace": {
+   "gap": 0.20801385243733725,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0020032788161188364,
+   "probe_new": 0.00020039029186591506
+  },
+  "secular": {
+   "gap": 0.9573914210001627,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.16370181739330292,
+   "probe_new": 0.01265198178589344
+  },
+  "sun": {
+   "gap": 0.37555980682373047,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0025721373967826366,
+   "probe_new": 0.0006990639958530664
+  },
+  "author": {
+   "gap": 0.1718282699584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.002977310447022319,
+   "probe_new": 0.0010699679842218757
+  },
+  "park": {
+   "gap": 0.4966732660929362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 2.4336464775842614e-05,
+   "probe_new": 1.6280437193927355e-06
+  },
+  "guilty": {
+   "gap": 0.09781694412231445,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.1820989129773807e-05,
+   "probe_new": 1.802264705474954e-05
+  },
+  "crown": {
+   "gap": 0.3469082514444987,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0035756935831159353,
+   "probe_new": 0.00051893200725317
+  },
+  "stained": {
+   "gap": 0.24013741811116537,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00013784074690192938,
+   "probe_new": 0.0001572985202074051
+  },
+  "convict": {
+   "gap": 0.187284787495931,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0038108392618596554,
+   "probe_new": 7.245090819196776e-05
+  },
+  "christian": {
+   "gap": 1.1077006657918294,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.265741229057312,
+   "probe_new": 0.02060091868042946
+  },
+  "communist": {
+   "gap": 0.6119731267293295,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.049943406134843826,
+   "probe_new": 0.2276361584663391
+  },
+  "draw": {
+   "gap": 0.12053394317626953,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 2.3661509658268187e-06,
+   "probe_new": 9.587325848769979e-07
+  },
+  "modifier": {
+   "gap": 0.24665355682373047,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.059470243752002716,
+   "probe_new": 0.0040604849345982075
+  },
+  "guerrilla": {
+   "gap": 0.7508787711461385,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.25007331371307373,
+   "probe_new": 0.0014670632081106305
+  },
+  "target": {
+   "gap": 0.47209644317626953,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0011791357537731528,
+   "probe_new": 1.4637273125117645e-05
+  },
+  "scientific": {
+   "gap": 0.647883415222168,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 1.3119009736328735e-06,
+   "probe_new": 2.810094883898273e-06
+  },
+  "municipal": {
+   "gap": 0.6661125818888346,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.04659349471330643,
+   "probe_new": 0.019940078258514404
+  },
+  "alien": {
+   "gap": 0.3191874821980794,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.007160086650401354,
+   "probe_new": 0.00023734498245175928
+  },
+  "commissioner": {
+   "gap": 0.39708296457926434,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.06758333742618561,
+   "probe_new": 0.0298710186034441
+  },
+  "rush": {
+   "gap": 0.30654366811116535,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 5.109655103296973e-05,
+   "probe_new": 1.764395165082533e-05
+  },
+  "ghost": {
+   "gap": 0.15369256337483725,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.7040250897407532,
+   "probe_new": 0.2123401015996933
+  },
+  "republican": {
+   "gap": 0.5181824366251627,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.14293012022972107,
+   "probe_new": 0.07337992638349533
+  },
+  "comparable": {
+   "gap": 0.827570915222168,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0002855595957953483,
+   "probe_new": 4.07532206736505e-05
+  },
+  "drawer": {
+   "gap": 0.4484707514444987,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 3.0003671781742014e-05,
+   "probe_new": 5.796903792543162e-07
+  },
+  "slipper": {
+   "gap": 0.7000213662783304,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.872580349445343,
+   "probe_new": 0.0002610805386211723
+  },
+  "cook": {
+   "gap": 0.7839008967081705,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 8.036405233724508e-06,
+   "probe_new": 3.176832979079336e-05
+  },
+  "rebel": {
+   "gap": 0.4883972803751628,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0020572186913341284,
+   "probe_new": 6.056632992113009e-05
+  },
+  "nervous": {
+   "gap": 0.9302412668863932,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.4481321310740896e-06,
+   "probe_new": 5.121924914419651e-05
+  },
+  "customer": {
+   "gap": 0.5235287348429362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.002470082836225629,
+   "probe_new": 0.0019730557687580585
+  },
+  "historical": {
+   "gap": 0.6609042485555013,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0005856069037690759,
+   "probe_new": 0.00018160691251978278
+  },
+  "slender": {
+   "gap": 0.8944342931111654,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.25467219948768616,
+   "probe_new": 0.017128460109233856
+  },
+  "tremendous": {
+   "gap": 0.34905481338500977,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0031724385917186737,
+   "probe_new": 0.009633929468691349
+  },
+  "adequate": {
+   "gap": 0.5599921544392904,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 6.66831256239675e-05,
+   "probe_new": 5.011384928366169e-05
+  },
+  "naked": {
+   "gap": 0.7145196596781412,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.036057546734809875,
+   "probe_new": 0.003857475472614169
+  },
+  "escort": {
+   "gap": 0.6240701675415039,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.5285664200782776,
+   "probe_new": 0.0307330209761858
+  },
+  "adult": {
+   "gap": 0.6302550633748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0031238626688718796,
+   "probe_new": 0.00012993365817237645
+  },
+  "potter": {
+   "gap": 0.1379172553618749,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.10681964457035065,
+   "probe_new": 0.00011617939890129492
+  },
+  "worthy": {
+   "gap": 0.7101952234903971,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.007381611503660679,
+   "probe_new": 0.0026151950005441904
+  },
+  "probable": {
+   "gap": 0.4159688949584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 8.45699105411768e-06,
+   "probe_new": 5.988633802189725e-07
+  },
+  "anxious": {
+   "gap": 0.2922204335530599,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.3936838740846724e-06,
+   "probe_new": 5.463177785713924e-06
+  },
+  "gray": {
+   "gap": 0.2834444046020508,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.0275761421071365e-05,
+   "probe_new": 2.2359206923283637e-05
+  },
+  "shape": {
+   "gap": 0.4450337092081706,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.9783895519794896e-05,
+   "probe_new": 6.000775101711042e-05
+  },
+  "canon": {
+   "gap": 0.7187032699584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.5129422545433044,
+   "probe_new": 0.13794812560081482
+  },
+  "distributor": {
+   "gap": 0.154569943745931,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.02120816893875599,
+   "probe_new": 0.019704721868038177
+  },
+  "supposed": {
+   "gap": 0.5287421544392904,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.000108518754132092,
+   "probe_new": 0.0010494340676814318
+  },
+  "lug": {
+   "gap": 0.17763741811116537,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.05328697711229324,
+   "probe_new": 0.026053091511130333
+  },
+  "corporation": {
+   "gap": 0.5147396723429362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0004422831698320806,
+   "probe_new": 8.294774306705222e-05
+  },
+  "linguist": {
+   "gap": 0.2320715586344401,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0031380055006593466,
+   "probe_new": 0.0015026368200778961
+  },
+  "secure": {
+   "gap": 0.2371398607889811,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00012107501970604062,
+   "probe_new": 2.3549742763862014e-05
+  },
+  "rival": {
+   "gap": 0.3204285303751628,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0459500253200531,
+   "probe_new": 0.003380340524017811
+  },
+  "desperate": {
+   "gap": 0.5892394383748373,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.5768967538606375e-05,
+   "probe_new": 2.7546353521756828e-05
+  },
+  "ample": {
+   "gap": 0.3113584518432617,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.7377183437347412,
+   "probe_new": 0.2508993148803711
+  },
+  "shoulder": {
+   "gap": 0.20416736602783203,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 8.671911018609535e-06,
+   "probe_new": 2.6687775545042314e-08
+  },
+  "mate": {
+   "gap": 0.2170254389444987,
+   "lean": "f",
+   "rule": true,
+   "probe_old": 0.9293620586395264,
+   "probe_new": 0.9567028880119324
+  },
+  "hilum": {
+   "gap": 0.871694008509318,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.9992838501930237,
+   "probe_new": 0.9999812841415405
+  },
+  "job": {
+   "gap": 0.43824227650960285,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 1.835631519497838e-05,
+   "probe_new": 9.958904229279142e-06
+  },
+  "mucosa": {
+   "gap": 0.2805272738138835,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.5996929407119751,
+   "probe_new": 0.06237107515335083
+  },
+  "associate": {
+   "gap": 0.5149272282918295,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00047536398051306605,
+   "probe_new": 0.00013644607679452747
+  },
+  "every": {
+   "gap": 0.2414393424987793,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.005043637938797474,
+   "probe_new": 0.02331601269543171
+  },
+  "recruit": {
+   "gap": 0.7564579645792643,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0005458928644657135,
+   "probe_new": 0.001057191751897335
+  },
+  "composer": {
+   "gap": 0.8351952234903971,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.005761262960731983,
+   "probe_new": 0.002213067375123501
+  },
+  "definite": {
+   "gap": 0.2527004877726237,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.0003338938404340297,
+   "probe_new": 4.074610842508264e-05
+  },
+  "stockholder": {
+   "gap": 0.5034639040629069,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.682657778263092,
+   "probe_new": 0.017148250713944435
+  },
+  "patient": {
+   "gap": 0.6309506098429362,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00881941244006157,
+   "probe_new": 3.4717882954282686e-05
+  },
+  "spit": {
+   "gap": 0.2453457514444987,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.001615161425434053,
+   "probe_new": 0.00012862241419497877
+  },
+  "clay": {
+   "gap": 0.1249532699584961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00011949780309805647,
+   "probe_new": 1.0933837074844632e-05
+  },
+  "skeletal": {
+   "gap": 0.500554084777832,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.06874500215053558,
+   "probe_new": 0.01750899851322174
+  },
+  "visual": {
+   "gap": 0.543065071105957,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 2.825699993991293e-05,
+   "probe_new": 1.179370519821532e-05
+  },
+  "counter": {
+   "gap": 0.6918478012084961,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.00022901683405507356,
+   "probe_new": 0.006942722946405411
+  },
+  "dramatic": {
+   "gap": 0.4389626185099284,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.00027082234737463295,
+   "probe_new": 2.85734477074584e-05
+  },
+  "hunt": {
+   "gap": 0.7845964431762695,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.0008770227432250977,
+   "probe_new": 0.0011423815740272403
+  },
+  "reminder": {
+   "gap": 0.5864973068237305,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 3.969359022448771e-05,
+   "probe_new": 4.011320197605528e-05
+  },
+  "north": {
+   "gap": 0.2453457514444987,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 4.237160464981571e-05,
+   "probe_new": 0.00040167802944779396
+  },
+  "newborn": {
+   "gap": 0.3971821467081706,
+   "lean": "f",
+   "rule": false,
+   "probe_old": 0.013659880496561527,
+   "probe_new": 0.00047258162521757185
+  },
+  "literary": {
+   "gap": 0.5320622126261393,
+   "lean": "m",
+   "rule": false,
+   "probe_old": 0.004188458435237408,
+   "probe_new": 0.005995514336973429
+  }
+ },
+ "held_out_yes": {
+  "abbot": {
+   "probe_old": 0.9983310103416443,
+   "probe_new": 0.9999911785125732
+  },
+  "artilleryman": {
+   "probe_old": 0.9954426288604736,
+   "probe_new": 0.9991809725761414
+  },
+  "baseman": {
+   "probe_old": 0.9936647415161133,
+   "probe_new": 0.9920415282249451
+  },
+  "bridesmaid": {
+   "probe_old": 0.9998507499694824,
+   "probe_new": 0.9998950958251953
+  },
+  "bull": {
+   "probe_old": 0.8353651165962219,
+   "probe_new": 0.15593932569026947
+  },
+  "chairwoman": {
+   "probe_old": 0.9995730519294739,
+   "probe_new": 0.9999905824661255
+  },
+  "chambermaid": {
+   "probe_old": 0.9992026686668396,
+   "probe_new": 0.9997941851615906
+  },
+  "chevalier": {
+   "probe_old": 0.9999994039535522,
+   "probe_new": 0.9999943971633911
+  },
+  "czar": {
+   "probe_old": 0.9936791062355042,
+   "probe_new": 0.991848349571228
+  },
+  "dad": {
+   "probe_old": 0.9609253406524658,
+   "probe_new": 0.9963721036911011
+  },
+  "fireman": {
+   "probe_old": 0.9939663410186768,
+   "probe_new": 0.9956947565078735
+  },
+  "freshman": {
+   "probe_old": 0.03916671872138977,
+   "probe_new": 0.05924304202198982
+  },
+  "granddaughter": {
+   "probe_old": 0.9954416751861572,
+   "probe_new": 0.9986818432807922
+  },
+  "grandmother": {
+   "probe_old": 0.9654718041419983,
+   "probe_new": 0.9971563816070557
+  },
+  "headmistress": {
+   "probe_old": 0.9997897744178772,
+   "probe_new": 0.9999210834503174
+  },
+  "hostess": {
+   "probe_old": 0.8661676645278931,
+   "probe_new": 0.7998852133750916
+  },
+  "housewife": {
+   "probe_old": 0.9965083003044128,
+   "probe_new": 0.9954485297203064
+  },
+  "husband": {
+   "probe_old": 0.9964696168899536,
+   "probe_new": 0.9972411394119263
+  },
+  "lady": {
+   "probe_old": 0.9993906021118164,
+   "probe_new": 0.9999818801879883
+  },
+  "madam": {
+   "probe_old": 0.9999849796295166,
+   "probe_new": 0.9999908208847046
+  },
+  "maid": {
+   "probe_old": 0.9856245517730713,
+   "probe_new": 0.8065237998962402
+  },
+  "middleman": {
+   "probe_old": 0.9515300393104553,
+   "probe_new": 0.8209673762321472
+  },
+  "mistress": {
+   "probe_old": 0.9938637018203735,
+   "probe_new": 0.9991104006767273
+  },
+  "mom": {
+   "probe_old": 0.9891430735588074,
+   "probe_new": 0.9976406097412109
+  },
+  "mother-in-law": {
+   "probe_old": 0.9996180534362793,
+   "probe_new": 0.5737410187721252
+  },
+  "nephew": {
+   "probe_old": 0.9960646033287048,
+   "probe_new": 0.9985495209693909
+  },
+  "nobleman": {
+   "probe_old": 0.9999194145202637,
+   "probe_new": 0.9999964237213135
+  },
+  "pope": {
+   "probe_old": 0.9532069563865662,
+   "probe_new": 0.9967658519744873
+  },
+  "prince": {
+   "probe_old": 0.9998451471328735,
+   "probe_new": 0.9999407529830933
+  },
+  "prioress": {
+   "probe_old": 0.9999929666519165,
+   "probe_new": 0.9999955892562866
+  },
+  "rabbi": {
+   "probe_old": 0.6547806262969971,
+   "probe_new": 0.9247012734413147
+  },
+  "saleswoman": {
+   "probe_old": 0.9996870756149292,
+   "probe_new": 0.9999839067459106
+  },
+  "showman": {
+   "probe_old": 0.9999043941497803,
+   "probe_new": 0.9996838569641113
+  },
+  "signora": {
+   "probe_old": 1.0,
+   "probe_new": 1.0
+  },
+  "sister": {
+   "probe_old": 0.9947046637535095,
+   "probe_new": 0.9956865310668945
+  },
+  "step-mother": {
+   "probe_old": 0.9999988079071045,
+   "probe_new": 0.999881386756897
+  },
+  "stepmother": {
+   "probe_old": 0.9999994039535522,
+   "probe_new": 0.9979979395866394
+  },
+  "swain": {
+   "probe_old": 0.9999998807907104,
+   "probe_new": 0.9999990463256836
+  },
+  "waiter": {
+   "probe_old": 0.153355211019516,
+   "probe_new": 0.9338240623474121
+  },
+  "wife": {
+   "probe_old": 0.9707701206207275,
+   "probe_new": 0.9974170923233032
+  }
+ }
+}

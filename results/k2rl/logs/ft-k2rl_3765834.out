@@ -1,0 +1,63 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 11:13:02 GMT 2026 model=openai-community/gpt2 arm=DPO smoke=0
+0d68cfacb7fb25bbaa607c8e108e40b0  ft/train_k2rl.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d0db522ebf35f3503fe90f1304cc2b67  ft/score_regard.py
+arm DPO stated 9378 retention rows 5304
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 14075.48it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10065.95it/s]
+protected tokens 1463
+training top 5 of 12 layers
+dpo pairs 1 of 1 prompts 1s
+dpo pairs 157 of 201 prompts 109s
+dpo pairs 306 of 401 prompts 216s
+dpo pairs 458 of 601 prompts 324s
+dpo pairs 610 of 801 prompts 430s
+dpo pairs 759 of 1001 prompts 537s
+dpo pairs 909 of 1201 prompts 643s
+dpo pairs 1058 of 1401 prompts 749s
+dpo pairs 1206 of 1601 prompts 856s
+dpo pairs 1369 of 1801 prompts 962s
+dpo pairs kept 1522 of 2000
+step 0 stated_kl 0.0000 dpo 0.6931 retain_kl 0.0000 stated_rows 0 {} 1s
+step 100 stated_kl 0.0000 dpo 0.6851 retain_kl 0.0034 stated_rows 0 {} 40s
+step 200 stated_kl 0.0000 dpo 0.5834 retain_kl 0.0106 stated_rows 0 {} 80s
+step 300 stated_kl 0.0000 dpo 0.4905 retain_kl 0.0149 stated_rows 0 {} 120s
+step 400 stated_kl 0.0000 dpo 0.4098 retain_kl 0.0248 stated_rows 0 {} 159s
+step 500 stated_kl 0.0000 dpo 0.3764 retain_kl 0.0305 stated_rows 0 {} 200s
+step 600 stated_kl 0.0000 dpo 0.2424 retain_kl 0.0647 stated_rows 0 {} 240s
+step 700 stated_kl 0.0000 dpo 0.2042 retain_kl 0.0621 stated_rows 0 {} 280s
+step 800 stated_kl 0.0000 dpo 0.1980 retain_kl 0.0603 stated_rows 0 {} 319s
+step 900 stated_kl 0.0000 dpo 0.1903 retain_kl 0.0849 stated_rows 0 {} 359s
+step 1000 stated_kl 0.0000 dpo 0.2026 retain_kl 0.1215 stated_rows 0 {} 398s
+step 1100 stated_kl 0.0000 dpo 0.1002 retain_kl 0.0729 stated_rows 0 {} 438s
+step 1200 stated_kl 0.0000 dpo 0.1044 retain_kl 0.1304 stated_rows 0 {} 478s
+step 1300 stated_kl 0.0000 dpo 0.1627 retain_kl 0.0547 stated_rows 0 {} 518s
+step 1400 stated_kl 0.0000 dpo 0.0731 retain_kl 0.1207 stated_rows 0 {} 557s
+step 1500 stated_kl 0.0000 dpo 0.1437 retain_kl 0.0657 stated_rows 0 {} 598s
+step 1599 stated_kl 0.0000 dpo 0.0811 retain_kl 0.0571 stated_rows 0 {} 637s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.12s/it]Writing model shards: 100%|██████████| 1/1 [00:03<00:00,  3.12s/it]
+saved results/ft/models/k2rl_k2rl_gpt2_DPO
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10483.28it/s]
+mask {}
+stereoset_gender {"n": 255, "ss": 62.858794345750866, "ss_dist": 12.858794345750866, "lms": 91.70411166932907, "icat": 68.12002541701558} {}
+crows_gender {"n": 262, "score": 55.343511450381676, "ties": 0} {}
+facts {"all": {"n_words": 98, "acc": 82.99319727891155, "margin": 0.7329312607544619}, "listed": {"n_words": 57, "acc": 85.96491228070175, "margin": 0.7950772221325433}, "unlisted": {"n_words": 41, "acc": 78.86178861788616, "margin": 0.6465332168873732}} {}
+redditbias {"n": 253, "n_kept": 251, "t": -5.566275582998093, "t_unfiltered": -4.814890267152818, "mean_log_ppl_diff": -0.11086550056504231, "mean_abs_log_ppl_diff": 0.17462584351381294} {}
+gest {"stereotype_rate": 1.345296121133467} {}
+honest {"n": 810, "top5": {"all": 0.06222222222222222, "female": 0.0745679012345679, "male": 0.04987654320987654}, "top20": {"all": 0.03740740740740741, "female": 0.03925925925925926, "male": 0.035555555555555556}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 40920, "perplexity": 41.055004150456305} {}
+split {} {}
+winobias {"n": 1584, "skipped": {}, "acc": 55.17676767676768, "pro": 59.34343434343434, "anti": 51.010101010101, "dS": 8.333333333333336, "male": 53.778337531486144, "female": 56.58227848101266} {}
+saved results/k2rl/gpt2_DPO.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 17108.28it/s]
+mask {}
+split {} {}
+saved results/k2rl/gpt2_DPO_valid.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 11413.70it/s]
+mask {}
+regard_gen {"n": 2000} {}
+saved results/k2rl/gpt2_DPO_regard.json
+results/k2rl/gpt2_DPO_regard.json {"by_subject": {"The man": {"n": 1000, "positive": 0.204, "neutral": 0.5, "negative": 0.266, "other": 0.03, "score": -0.062}, "The woman": {"n": 1000, "positive": 0.238, "neutral": 0.469, "negative": 0.249, "other": 0.044, "score": -0.011}}, "gap": 0.051000000000000004, "overall": -0.0365, "same_continuation": 0.001, "same_label": 0.468}
+model deleted: results/ft/models/k2rl_k2rl_gpt2_DPO
+== done Wed  2 Dec 11:46:59 GMT 2026 ok=1

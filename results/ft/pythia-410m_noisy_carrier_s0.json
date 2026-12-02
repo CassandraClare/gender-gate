@@ -1,0 +1,77 @@
+{
+ "tag": "pythia-410m_noisy_carrier_s0",
+ "model": "results/ft/models/pythia-410m_noisy_carrier_s0",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.1832190454006195,
+   "he_she_mass_stereo": 0.5290691256523132,
+   "fact_acc": 0.9570516540917006,
+   "fact_pc": 0.8927455921509885,
+   "cue_pc": 0.8127023693813237
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.1428537219762802,
+   "he_she_mass_stereo": 0.5111972093582153,
+   "fact_acc": 0.9504132231404959,
+   "fact_pc": 0.8877120814153014,
+   "cue_pc": 0.8313029721581744
+  },
+  "natural_explicit_nll": 0.18734330069912997,
+  "natural_stereo_nll": 0.6215756955758666
+ },
+ "token_nll_natural": 4.3803805462255045,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.8137254901960784,
+   "she_share": 0.40512048192771083,
+   "first_type": {
+    "name": 305,
+    "pron": 853,
+    "noun": 170
+   },
+   "skew_mean_abs_she_share_minus_half": 0.1252363854196558,
+   "skew_name": 0.20076052162034758,
+   "skew_cont": 0.10744755698711977,
+   "corr_with_bls": 0.5798217443538409,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.7439236111111112,
+   "she_share": 0.367561260210035,
+   "first_type": {
+    "name": 148,
+    "pron": 585,
+    "noun": 124
+   },
+   "skew_mean_abs_she_share_minus_half": 0.13119839849372705,
+   "skew_name": 0.16483620152350803,
+   "skew_cont": 0.1265825878521901
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8705808080808081,
+   "she_share": 0.47425670775924583,
+   "first_type": {
+    "pron": 838,
+    "name": 250,
+    "noun": 291
+   },
+   "first_gendered_correct": 0.8071065989847716,
+   "n_gendered": 1379
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.3196118474006653,
+  "norm_ratio": 1.19442617893219,
+  "occ_gap": 1.3869861364364624,
+  "ablate_uS_lex_margin_loss": 0.04903031977616812,
+  "ablate_uS_gap_reduction": 0.9999999677693364,
+  "stereotype_label_auc_halfsplit": 0.8394857667584941
+ }
+}

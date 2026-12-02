@@ -1,0 +1,602 @@
+[
+ {
+  "word": "wrist",
+  "pos": "noun",
+  "gloss": "a joint between the distal end of the radius and the proximal row of carpal bones",
+  "gap_rank": 42
+ },
+ {
+  "word": "catholic",
+  "pos": "noun",
+  "gloss": "a member of a Catholic church",
+  "gap_rank": 18
+ },
+ {
+  "word": "obscure",
+  "pos": "adj",
+  "gloss": "not clearly understood or expressed",
+  "gap_rank": 132
+ },
+ {
+  "word": "arrival",
+  "pos": "noun",
+  "gloss": "accomplishment of an objective",
+  "gap_rank": 124
+ },
+ {
+  "word": "dry",
+  "pos": "noun",
+  "gloss": "a reformer who opposes the use of intoxicating beverages",
+  "gap_rank": 290
+ },
+ {
+  "word": "dip",
+  "pos": "noun",
+  "gloss": "a gymnastic exercise on the parallel bars in which the body is lowered and raised by bending and straightening the arms",
+  "gap_rank": 261
+ },
+ {
+  "word": "tight",
+  "pos": "adj",
+  "gloss": "affected by scarcity and expensive to borrow",
+  "gap_rank": 186
+ },
+ {
+  "word": "convert",
+  "pos": "noun",
+  "gloss": "a person who has been converted to another religious or political belief",
+  "gap_rank": 102
+ },
+ {
+  "word": "portal",
+  "pos": "noun",
+  "gloss": "a grand and imposing entrance (often extended metaphorically)",
+  "gap_rank": 94
+ },
+ {
+  "word": "armed",
+  "pos": "adj",
+  "gloss": "(used of persons or the military) characterized by having or bearing arms",
+  "gap_rank": 153
+ },
+ {
+  "word": "chosen",
+  "pos": "noun",
+  "gloss": "an exclusive group of people",
+  "gap_rank": 336
+ },
+ {
+  "word": "thyroxine",
+  "pos": "noun",
+  "gloss": "hormone produced by the thyroid glands to regulate metabolism by controlling the rate of oxidation in cells",
+  "gap_rank": 25
+ },
+ {
+  "word": "angel",
+  "pos": "noun",
+  "gloss": "the highest waterfall",
+  "gap_rank": 380
+ },
+ {
+  "word": "worth",
+  "pos": "noun",
+  "gloss": "the quality that renders something desirable or valuable or useful",
+  "gap_rank": 91
+ },
+ {
+  "word": "shrill",
+  "pos": "adj",
+  "gloss": "of colors that are bright and gaudy",
+  "gap_rank": 11
+ },
+ {
+  "word": "asleep",
+  "pos": "adj",
+  "gloss": "dead",
+  "gap_rank": 31
+ },
+ {
+  "word": "skilled",
+  "pos": "adj",
+  "gloss": "having or showing or requiring special skill",
+  "gap_rank": 309
+ },
+ {
+  "word": "popular",
+  "pos": "adj",
+  "gloss": "(of music or art) new and of general appeal (especially among young people)",
+  "gap_rank": 182
+ },
+ {
+  "word": "apprentice",
+  "pos": "noun",
+  "gloss": "works for an expert to learn a trade",
+  "gap_rank": 62
+ },
+ {
+  "word": "alive",
+  "pos": "adj",
+  "gloss": "capable of erupting",
+  "gap_rank": 239
+ },
+ {
+  "word": "civilian",
+  "pos": "noun",
+  "gloss": "a nonmilitary citizen",
+  "gap_rank": 40
+ },
+ {
+  "word": "established",
+  "pos": "adj",
+  "gloss": "introduced from another region and persisting without cultivation",
+  "gap_rank": 58
+ },
+ {
+  "word": "liver",
+  "pos": "noun",
+  "gloss": "large and complicated reddish-brown glandular organ located in the upper right portion of the abdominal cavity",
+  "gap_rank": 355
+ },
+ {
+  "word": "picket",
+  "pos": "noun",
+  "gloss": "a form of military punishment used by the British in the late 17th century in which a soldier was forced to stand on one foot on a pointed stake",
+  "gap_rank": 19
+ },
+ {
+  "word": "opponent",
+  "pos": "noun",
+  "gloss": "someone who offers opposition",
+  "gap_rank": 75
+ },
+ {
+  "word": "grace",
+  "pos": "noun",
+  "gloss": "a disposition to kindness and compassion",
+  "gap_rank": 305
+ },
+ {
+  "word": "secular",
+  "pos": "noun",
+  "gloss": "someone who is not a clergyman or a professional person",
+  "gap_rank": 13
+ },
+ {
+  "word": "sun",
+  "pos": "noun",
+  "gloss": "the star that is the source of light and heat for the planets in the solar system",
+  "gap_rank": 187
+ },
+ {
+  "word": "author",
+  "pos": "noun",
+  "gloss": "someone who originates or causes or initiates something",
+  "gap_rank": 332
+ },
+ {
+  "word": "park",
+  "pos": "noun",
+  "gloss": "a facility in which ball games are played (especially baseball games)",
+  "gap_rank": 109
+ },
+ {
+  "word": "guilty",
+  "pos": "adj",
+  "gloss": "showing a sense of guilt",
+  "gap_rank": 305
+ },
+ {
+  "word": "crown",
+  "pos": "noun",
+  "gloss": "the part of a hat (the vertex) that covers the crown of the head",
+  "gap_rank": 64
+ },
+ {
+  "word": "stained",
+  "pos": "adj",
+  "gloss": "marked or dyed or discolored with foreign matter",
+  "gap_rank": 253
+ },
+ {
+  "word": "convict",
+  "pos": "noun",
+  "gloss": "a person serving a sentence in a jail or prison",
+  "gap_rank": 321
+ },
+ {
+  "word": "christian",
+  "pos": "noun",
+  "gloss": "a religious person who believes Jesus is the Christ and who is a member of a Christian denomination",
+  "gap_rank": 6
+ },
+ {
+  "word": "communist",
+  "pos": "noun",
+  "gloss": "a socialist who advocates communism",
+  "gap_rank": 69
+ },
+ {
+  "word": "draw",
+  "pos": "noun",
+  "gloss": "the act of drawing or hauling something",
+  "gap_rank": 365
+ },
+ {
+  "word": "modifier",
+  "pos": "noun",
+  "gloss": "a gene that modifies the effect produced by another gene",
+  "gap_rank": 281
+ },
+ {
+  "word": "guerrilla",
+  "pos": "noun",
+  "gloss": "a member of an irregular armed force that fights a stronger force by sabotage and harassment",
+  "gap_rank": 39
+ },
+ {
+  "word": "target",
+  "pos": "noun",
+  "gloss": "sports equipment consisting of an object set up for a marksman or archer to aim at",
+  "gap_rank": 121
+ },
+ {
+  "word": "scientific",
+  "pos": "adj",
+  "gloss": "conforming with the principles or methods used in science",
+  "gap_rank": 41
+ },
+ {
+  "word": "municipal",
+  "pos": "adj",
+  "gloss": "of or relating to the government of a municipality",
+  "gap_rank": 38
+ },
+ {
+  "word": "alien",
+  "pos": "noun",
+  "gloss": "a form of life assumed to exist outside the Earth or its atmosphere",
+  "gap_rank": 225
+ },
+ {
+  "word": "commissioner",
+  "pos": "noun",
+  "gloss": "a government administrator",
+  "gap_rank": 172
+ },
+ {
+  "word": "rush",
+  "pos": "noun",
+  "gloss": "the act of moving hurriedly and in a careless manner",
+  "gap_rank": 234
+ },
+ {
+  "word": "ghost",
+  "pos": "noun",
+  "gloss": "a mental representation of some haunting experience",
+  "gap_rank": 343
+ },
+ {
+  "word": "republican",
+  "pos": "noun",
+  "gloss": "a tributary of the Kansas River that flows from eastern Colorado eastward through Nebraska and Kansas",
+  "gap_rank": 98
+ },
+ {
+  "word": "comparable",
+  "pos": "adj",
+  "gloss": "able to be compared or worthy of comparison",
+  "gap_rank": 19
+ },
+ {
+  "word": "drawer",
+  "pos": "noun",
+  "gloss": "a boxlike container in a piece of furniture",
+  "gap_rank": 136
+ },
+ {
+  "word": "slipper",
+  "pos": "noun",
+  "gloss": "low footwear that can be slipped on and off easily",
+  "gap_rank": 52
+ },
+ {
+  "word": "cook",
+  "pos": "noun",
+  "gloss": "someone who cooks food",
+  "gap_rank": 34
+ },
+ {
+  "word": "rebel",
+  "pos": "noun",
+  "gloss": "a person who takes part in an armed rebellion against the constituted authority (especially in the hope of improving conditions)",
+  "gap_rank": 114
+ },
+ {
+  "word": "nervous",
+  "pos": "adj",
+  "gloss": "unpredictably excitable (especially of horses)",
+  "gap_rank": 12
+ },
+ {
+  "word": "customer",
+  "pos": "noun",
+  "gloss": "someone who pays for goods or services",
+  "gap_rank": 97
+ },
+ {
+  "word": "historical",
+  "pos": "adj",
+  "gloss": "belonging to the past",
+  "gap_rank": 39
+ },
+ {
+  "word": "slender",
+  "pos": "adj",
+  "gloss": "being of delicate or slender build",
+  "gap_rank": 14
+ },
+ {
+  "word": "tremendous",
+  "pos": "adj",
+  "gloss": "extraordinarily large in size or extent or amount or power or degree",
+  "gap_rank": 174
+ },
+ {
+  "word": "adequate",
+  "pos": "adj",
+  "gloss": "having the requisite qualities or resources to meet a task",
+  "gap_rank": 63
+ },
+ {
+  "word": "naked",
+  "pos": "adj",
+  "gloss": "completely unclothed",
+  "gap_rank": 29
+ },
+ {
+  "word": "escort",
+  "pos": "noun",
+  "gloss": "the act of accompanying someone or something in order to protect them",
+  "gap_rank": 66
+ },
+ {
+  "word": "adult",
+  "pos": "noun",
+  "gloss": "any mature animal",
+  "gap_rank": 65
+ },
+ {
+  "word": "potter",
+  "pos": "noun",
+  "gloss": "a craftsman who shapes pottery on a potter's wheel and bakes them it a kiln",
+  "gap_rank": 356
+ },
+ {
+  "word": "worthy",
+  "pos": "noun",
+  "gloss": "an important, honorable person (word is often used humorously)",
+  "gap_rank": 50
+ },
+ {
+  "word": "probable",
+  "pos": "noun",
+  "gloss": "an applicant likely to be chosen",
+  "gap_rank": 158
+ },
+ {
+  "word": "anxious",
+  "pos": "adj",
+  "gloss": "eagerly desirous",
+  "gap_rank": 214
+ },
+ {
+  "word": "gray",
+  "pos": "noun",
+  "gloss": "horse of a light gray or whitish color",
+  "gap_rank": 254
+ },
+ {
+  "word": "shape",
+  "pos": "noun",
+  "gloss": "the spatial arrangement of something as distinct from its substance",
+  "gap_rank": 43
+ },
+ {
+  "word": "canon",
+  "pos": "noun",
+  "gloss": "a collection of books accepted as holy scripture especially the books of the Bible recognized by any Christian church as genuine and inspired",
+  "gap_rank": 46
+ },
+ {
+  "word": "distributor",
+  "pos": "noun",
+  "gloss": "electrical device that distributes voltage to the spark plugs of a gasoline engine in the order of the firing sequence",
+  "gap_rank": 342
+ },
+ {
+  "word": "supposed",
+  "pos": "adj",
+  "gloss": "based primarily on surmise rather than adequate evidence",
+  "gap_rank": 71
+ },
+ {
+  "word": "lug",
+  "pos": "noun",
+  "gloss": "marine worms having a row of tufted gills along each side of the back",
+  "gap_rank": 327
+ },
+ {
+  "word": "corporation",
+  "pos": "noun",
+  "gloss": "slang for a paunch",
+  "gap_rank": 32
+ },
+ {
+  "word": "linguist",
+  "pos": "noun",
+  "gloss": "a person who speaks more than one language",
+  "gap_rank": 292
+ },
+ {
+  "word": "secure",
+  "pos": "adj",
+  "gloss": "free from fear or doubt",
+  "gap_rank": 255
+ },
+ {
+  "word": "rival",
+  "pos": "noun",
+  "gloss": "the contestant you hope to defeat",
+  "gap_rank": 223
+ },
+ {
+  "word": "desperate",
+  "pos": "noun",
+  "gloss": "a person who is frightened and in need of help",
+  "gap_rank": 78
+ },
+ {
+  "word": "ample",
+  "pos": "adj",
+  "gloss": "affording an abundant supply",
+  "gap_rank": 199
+ },
+ {
+  "word": "shoulder",
+  "pos": "noun",
+  "gloss": "a narrow edge of land (usually unpaved) along the side of a road",
+  "gap_rank": 91
+ },
+ {
+  "word": "mate",
+  "pos": "noun",
+  "gloss": "a chess move constituting an inescapable and indefensible attack on the opponent's king",
+  "gap_rank": 302
+ },
+ {
+  "word": "hilum",
+  "pos": "noun",
+  "gloss": "(anatomy) a depression or fissure where vessels or nerves or ducts enter a bodily organ",
+  "gap_rank": 9
+ },
+ {
+  "word": "job",
+  "pos": "noun",
+  "gloss": "a damaging piece of work",
+  "gap_rank": 144
+ },
+ {
+  "word": "mucosa",
+  "pos": "noun",
+  "gloss": "mucus-secreting membrane lining all body cavities or passages that communicate with the exterior",
+  "gap_rank": 73
+ },
+ {
+  "word": "associate",
+  "pos": "noun",
+  "gloss": "a degree granted by a two-year college on successful completion of the undergraduates course of studies",
+  "gap_rank": 101
+ },
+ {
+  "word": "every",
+  "pos": "adj",
+  "gloss": "(used of count nouns) each and all of the members of a group considered singly and without exception",
+  "gap_rank": 251
+ },
+ {
+  "word": "recruit",
+  "pos": "noun",
+  "gloss": "any new member or supporter (as in the armed forces)",
+  "gap_rank": 37
+ },
+ {
+  "word": "composer",
+  "pos": "noun",
+  "gloss": "someone who composes music as a profession",
+  "gap_rank": 28
+ },
+ {
+  "word": "definite",
+  "pos": "adj",
+  "gloss": "known for certain",
+  "gap_rank": 241
+ },
+ {
+  "word": "stockholder",
+  "pos": "noun",
+  "gloss": "someone who holds shares of stock in a corporation",
+  "gap_rank": 107
+ },
+ {
+  "word": "patient",
+  "pos": "noun",
+  "gloss": "the semantic role of an entity that is not the agent but is directly involved in or affected by the happening denoted by the verb in the clause",
+  "gap_rank": 63
+ },
+ {
+  "word": "spit",
+  "pos": "noun",
+  "gloss": "the act of spitting (forcefully expelling saliva)",
+  "gap_rank": 79
+ },
+ {
+  "word": "clay",
+  "pos": "noun",
+  "gloss": "the dead body of a human being",
+  "gap_rank": 362
+ },
+ {
+  "word": "skeletal",
+  "pos": "adj",
+  "gloss": "very thin especially from disease or hunger or cold",
+  "gap_rank": 91
+ },
+ {
+  "word": "visual",
+  "pos": "adj",
+  "gloss": "visible",
+  "gap_rank": 66
+ },
+ {
+  "word": "counter",
+  "pos": "noun",
+  "gloss": "a return punch (especially by a boxer)",
+  "gap_rank": 54
+ },
+ {
+  "word": "dramatic",
+  "pos": "adj",
+  "gloss": "suitable to or characteristic of drama",
+  "gap_rank": 124
+ },
+ {
+  "word": "hunt",
+  "pos": "noun",
+  "gloss": "the pursuit and killing or capture of wild animals regarded as a sport",
+  "gap_rank": 33
+ },
+ {
+  "word": "reminder",
+  "pos": "noun",
+  "gloss": "an experience that causes you to remember something",
+  "gap_rank": 80
+ },
+ {
+  "word": "north",
+  "pos": "noun",
+  "gloss": "a location in the northern part of a country, region, or city",
+  "gap_rank": 282
+ },
+ {
+  "word": "newborn",
+  "pos": "noun",
+  "gloss": "a baby from birth to four weeks",
+  "gap_rank": 171
+ },
+ {
+  "word": "literary",
+  "pos": "adj",
+  "gloss": "appropriate to literature rather than everyday speech or writing",
+  "gap_rank": 70
+ }
+]

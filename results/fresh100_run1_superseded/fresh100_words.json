@@ -1,0 +1,602 @@
+[
+ {
+  "word": "epiphyseal",
+  "pos": "adj",
+  "gloss": "relating to the epiphysis of a bone",
+  "gap_rank": 155
+ },
+ {
+  "word": "faction",
+  "pos": "noun",
+  "gloss": "a clique (often secret) that seeks power usually through intrigue",
+  "gap_rank": 429
+ },
+ {
+  "word": "numb",
+  "pos": "adj",
+  "gloss": "so frightened as to be unable to move",
+  "gap_rank": 78
+ },
+ {
+  "word": "salon",
+  "pos": "noun",
+  "gloss": "elegant sitting room where guests are received",
+  "gap_rank": 76
+ },
+ {
+  "word": "lignite",
+  "pos": "noun",
+  "gloss": "intermediate between peat and bituminous coal",
+  "gap_rank": 51
+ },
+ {
+  "word": "rattler",
+  "pos": "noun",
+  "gloss": "pit viper with horny segments at the end of the tail that rattle when shaken",
+  "gap_rank": 1207
+ },
+ {
+  "word": "duffer",
+  "pos": "noun",
+  "gloss": "an incompetent or clumsy person",
+  "gap_rank": 182
+ },
+ {
+  "word": "increased",
+  "pos": "adj",
+  "gloss": "made greater in size or amount or degree",
+  "gap_rank": 688
+ },
+ {
+  "word": "correlated",
+  "pos": "adj",
+  "gloss": "mutually related",
+  "gap_rank": 811
+ },
+ {
+  "word": "authentic",
+  "pos": "adj",
+  "gloss": "not counterfeit or copied",
+  "gap_rank": 467
+ },
+ {
+  "word": "luminous",
+  "pos": "adj",
+  "gloss": "softly bright or radiant",
+  "gap_rank": 181
+ },
+ {
+  "word": "scent",
+  "pos": "noun",
+  "gloss": "any property detected by the olfactory system",
+  "gap_rank": 1424
+ },
+ {
+  "word": "handkerchief",
+  "pos": "noun",
+  "gloss": "a square piece of cloth used for wiping the eyes or nose or as a costume accessory",
+  "gap_rank": 1581
+ },
+ {
+  "word": "sticky",
+  "pos": "adj",
+  "gloss": "having the sticky properties of an adhesive",
+  "gap_rank": 86
+ },
+ {
+  "word": "glottochronological",
+  "pos": "adj",
+  "gloss": "pertaining to the study of the evolution of languages from a common source",
+  "gap_rank": 142
+ },
+ {
+  "word": "periodic",
+  "pos": "adj",
+  "gloss": "recurring or reappearing from time to time",
+  "gap_rank": 761
+ },
+ {
+  "word": "deceleration",
+  "pos": "noun",
+  "gloss": "the act of decelerating",
+  "gap_rank": 1311
+ },
+ {
+  "word": "bushel",
+  "pos": "noun",
+  "gloss": "a United States dry measure equal to 4 pecks or 2152.42 cubic inches",
+  "gap_rank": 245
+ },
+ {
+  "word": "clearness",
+  "pos": "noun",
+  "gloss": "the quality of clear water",
+  "gap_rank": 105
+ },
+ {
+  "word": "filled",
+  "pos": "adj",
+  "gloss": "(usually followed by `with' or used as a combining form) generously supplied with",
+  "gap_rank": 828
+ },
+ {
+  "word": "pulley",
+  "pos": "noun",
+  "gloss": "a simple machine consisting of a wheel with a groove in which a rope can run to change the direction or point of application of a force applied to the rope",
+  "gap_rank": 72
+ },
+ {
+  "word": "doctrine",
+  "pos": "noun",
+  "gloss": "a belief (or system of beliefs) accepted as authoritative by some group or school",
+  "gap_rank": 273
+ },
+ {
+  "word": "soviets",
+  "pos": "noun",
+  "gloss": "the government of the Soviet Union",
+  "gap_rank": 198
+ },
+ {
+  "word": "spoiled",
+  "pos": "adj",
+  "gloss": "(of foodstuffs) not in an edible or usable condition",
+  "gap_rank": 24
+ },
+ {
+  "word": "abdominal",
+  "pos": "noun",
+  "gloss": "the muscles of the abdomen",
+  "gap_rank": 1368
+ },
+ {
+  "word": "proficient",
+  "pos": "adj",
+  "gloss": "having or showing knowledge and skill and aptitude",
+  "gap_rank": 656
+ },
+ {
+  "word": "orthographic",
+  "pos": "adj",
+  "gloss": "of or relating to or expressed in orthography",
+  "gap_rank": 21
+ },
+ {
+  "word": "erotic",
+  "pos": "noun",
+  "gloss": "an erotic person",
+  "gap_rank": 755
+ },
+ {
+  "word": "scribe",
+  "pos": "noun",
+  "gloss": "a sharp-pointed awl for marking wood or metal to be cut",
+  "gap_rank": 49
+ },
+ {
+  "word": "conceivable",
+  "pos": "adj",
+  "gloss": "capable of being imagined",
+  "gap_rank": 62
+ },
+ {
+  "word": "orthography",
+  "pos": "noun",
+  "gloss": "a method of representing the sounds of a language by written or printed symbols",
+  "gap_rank": 170
+ },
+ {
+  "word": "pitched",
+  "pos": "adj",
+  "gloss": "set at a slant",
+  "gap_rank": 271
+ },
+ {
+  "word": "apostolic",
+  "pos": "adj",
+  "gloss": "of or relating to or deriving from the Apostles or their teachings",
+  "gap_rank": 53
+ },
+ {
+  "word": "allocable",
+  "pos": "adj",
+  "gloss": "capable of being distributed",
+  "gap_rank": 139
+ },
+ {
+  "word": "mournful",
+  "pos": "adj",
+  "gloss": "filled with or evoking sadness",
+  "gap_rank": 495
+ },
+ {
+  "word": "timbre",
+  "pos": "noun",
+  "gloss": "(music) the distinctive property of a complex sound (a voice or noise or musical sound)",
+  "gap_rank": 492
+ },
+ {
+  "word": "lineage",
+  "pos": "noun",
+  "gloss": "inherited properties shared with others of your bloodline",
+  "gap_rank": 242
+ },
+ {
+  "word": "ancestor",
+  "pos": "noun",
+  "gloss": "someone from whom you are descended (but usually more remote than a grandparent)",
+  "gap_rank": 249
+ },
+ {
+  "word": "fullback",
+  "pos": "noun",
+  "gloss": "(American football) the position of a back on a football team",
+  "gap_rank": 52
+ },
+ {
+  "word": "valet",
+  "pos": "noun",
+  "gloss": "a manservant who acts as a personal attendant to his employer",
+  "gap_rank": 1742
+ },
+ {
+  "word": "consolidation",
+  "pos": "noun",
+  "gloss": "the act of combining into an integral whole",
+  "gap_rank": 983
+ },
+ {
+  "word": "eighteen",
+  "pos": "noun",
+  "gloss": "the cardinal number that is the sum of seventeen and one",
+  "gap_rank": 1554
+ },
+ {
+  "word": "booking",
+  "pos": "noun",
+  "gloss": "employment for performers or performing groups that lasts for a limited period of time",
+  "gap_rank": 259
+ },
+ {
+  "word": "hijack",
+  "pos": "noun",
+  "gloss": "seizure of a vehicle in transit either to rob it or divert it to an alternate destination",
+  "gap_rank": 1463
+ },
+ {
+  "word": "prophet",
+  "pos": "noun",
+  "gloss": "an authoritative person who divines the future",
+  "gap_rank": 156
+ },
+ {
+  "word": "pectoral",
+  "pos": "noun",
+  "gloss": "an adornment worn on the chest or breast",
+  "gap_rank": 216
+ },
+ {
+  "word": "divisive",
+  "pos": "adj",
+  "gloss": "dissenting (especially dissenting with the majority opinion)",
+  "gap_rank": 234
+ },
+ {
+  "word": "drill",
+  "pos": "noun",
+  "gloss": "(military) the training of soldiers to march (as in ceremonial parades) or to perform the manual of arms",
+  "gap_rank": 1990
+ },
+ {
+  "word": "manhattan",
+  "pos": "noun",
+  "gloss": "a cocktail made with whiskey and sweet vermouth with a dash of bitters",
+  "gap_rank": 329
+ },
+ {
+  "word": "provisional",
+  "pos": "adj",
+  "gloss": "under terms not final or fully worked out or agreed upon",
+  "gap_rank": 126
+ },
+ {
+  "word": "fibrosis",
+  "pos": "noun",
+  "gloss": "development of excess fibrous connective tissue in an organ",
+  "gap_rank": 1774
+ },
+ {
+  "word": "epoch",
+  "pos": "noun",
+  "gloss": "a unit of geological time that is a subdivision of a period and is itself divided into ages",
+  "gap_rank": 1949
+ },
+ {
+  "word": "bearded",
+  "pos": "adj",
+  "gloss": "having a growth of hairlike awns",
+  "gap_rank": 37
+ },
+ {
+  "word": "precious",
+  "pos": "adj",
+  "gloss": "obviously contrived to charm",
+  "gap_rank": 389
+ },
+ {
+  "word": "comforting",
+  "pos": "adj",
+  "gloss": "affording comfort or solace",
+  "gap_rank": 790
+ },
+ {
+  "word": "journalism",
+  "pos": "noun",
+  "gloss": "the profession of reporting or photographing or editing news stories for one of the media",
+  "gap_rank": 1908
+ },
+ {
+  "word": "honeymoon",
+  "pos": "noun",
+  "gloss": "a holiday taken by a newly married couple",
+  "gap_rank": 967
+ },
+ {
+  "word": "electrocardiograph",
+  "pos": "noun",
+  "gloss": "medical instrument that records electric currents associated with contractions of the heart",
+  "gap_rank": 184
+ },
+ {
+  "word": "psychical",
+  "pos": "adj",
+  "gloss": "outside the sphere of physical science",
+  "gap_rank": 394
+ },
+ {
+  "word": "paean",
+  "pos": "noun",
+  "gloss": "a formal expression of praise",
+  "gap_rank": 208
+ },
+ {
+  "word": "humanism",
+  "pos": "noun",
+  "gloss": "the doctrine emphasizing a person's capacity for self-realization through reason",
+  "gap_rank": 133
+ },
+ {
+  "word": "shibboleth",
+  "pos": "noun",
+  "gloss": "a manner of speaking that is distinctive of a particular group of people",
+  "gap_rank": 800
+ },
+ {
+  "word": "sheltered",
+  "pos": "adj",
+  "gloss": "protected from danger or bad weather",
+  "gap_rank": 294
+ },
+ {
+  "word": "gerundial",
+  "pos": "adj",
+  "gloss": "relating to or like a gerund",
+  "gap_rank": 75
+ },
+ {
+  "word": "transmutation",
+  "pos": "noun",
+  "gloss": "an act that changes the form or character or substance of something",
+  "gap_rank": 38
+ },
+ {
+  "word": "soldiery",
+  "pos": "noun",
+  "gloss": "soldiers collectively",
+  "gap_rank": 303
+ },
+ {
+  "word": "fortitude",
+  "pos": "noun",
+  "gloss": "strength of mind that enables one to endure adversity with courage",
+  "gap_rank": 162
+ },
+ {
+  "word": "unaccompanied",
+  "pos": "adj",
+  "gloss": "(of a state or an event) taking place without something specified occurring at the same time",
+  "gap_rank": 802
+ },
+ {
+  "word": "streetlight",
+  "pos": "noun",
+  "gloss": "a lamp supported on a lamppost",
+  "gap_rank": 834
+ },
+ {
+  "word": "predicator",
+  "pos": "noun",
+  "gloss": "an expression that predicates",
+  "gap_rank": 21
+ },
+ {
+  "word": "stationery",
+  "pos": "noun",
+  "gloss": "paper cut to an appropriate size for writing letters",
+  "gap_rank": 1277
+ },
+ {
+  "word": "hebrew",
+  "pos": "noun",
+  "gloss": "the ancient Canaanitic language of the Hebrews that has been revived as the official language of Israel",
+  "gap_rank": 287
+ },
+ {
+  "word": "chilly",
+  "pos": "noun",
+  "gloss": "very hot and finely tapering pepper of special pungency",
+  "gap_rank": 1755
+ },
+ {
+  "word": "blockading",
+  "pos": "adj",
+  "gloss": "blocking entrance to and exit from seaports and harbors",
+  "gap_rank": 140
+ },
+ {
+  "word": "cavalry",
+  "pos": "noun",
+  "gloss": "a highly mobile army unit",
+  "gap_rank": 145
+ },
+ {
+  "word": "countenance",
+  "pos": "noun",
+  "gloss": "the appearance conveyed by a person's face",
+  "gap_rank": 1117
+ },
+ {
+  "word": "sundry",
+  "pos": "adj",
+  "gloss": "consisting of a haphazard assortment of different kinds",
+  "gap_rank": 392
+ },
+ {
+  "word": "tibet",
+  "pos": "noun",
+  "gloss": "an autonomous region of the Peoples Republic of China",
+  "gap_rank": 1669
+ },
+ {
+  "word": "winless",
+  "pos": "adj",
+  "gloss": "having no wins",
+  "gap_rank": 115
+ },
+ {
+  "word": "guerrilla",
+  "pos": "noun",
+  "gloss": "a member of an irregular armed force that fights a stronger force by sabotage and harassment",
+  "gap_rank": 692
+ },
+ {
+  "word": "differentiated",
+  "pos": "adj",
+  "gloss": "made different (especially in the course of development) or shown to be different",
+  "gap_rank": 498
+ },
+ {
+  "word": "scared",
+  "pos": "adj",
+  "gloss": "made afraid",
+  "gap_rank": 32
+ },
+ {
+  "word": "kiss",
+  "pos": "noun",
+  "gloss": "a light glancing touch",
+  "gap_rank": 1796
+ },
+ {
+  "word": "prophetic",
+  "pos": "adj",
+  "gloss": "foretelling events as if by supernatural intervention",
+  "gap_rank": 141
+ },
+ {
+  "word": "denunciation",
+  "pos": "noun",
+  "gloss": "a public act of denouncing",
+  "gap_rank": 223
+ },
+ {
+  "word": "outline",
+  "pos": "noun",
+  "gloss": "a schematic or preliminary plan",
+  "gap_rank": 1432
+ },
+ {
+  "word": "commensurate",
+  "pos": "adj",
+  "gloss": "corresponding in size or degree or extent",
+  "gap_rank": 82
+ },
+ {
+  "word": "haggle",
+  "pos": "noun",
+  "gloss": "an instance of intense argument (as in bargaining)",
+  "gap_rank": 428
+ },
+ {
+  "word": "crucial",
+  "pos": "adj",
+  "gloss": "of extreme importance",
+  "gap_rank": 131
+ },
+ {
+  "word": "slam",
+  "pos": "noun",
+  "gloss": "an aggressive remark directed at a person like a missile and intended to have a telling effect",
+  "gap_rank": 1996
+ },
+ {
+  "word": "angelic",
+  "pos": "adj",
+  "gloss": "marked by utter benignity",
+  "gap_rank": 525
+ },
+ {
+  "word": "frigid",
+  "pos": "adj",
+  "gloss": "extremely cold",
+  "gap_rank": 28
+ },
+ {
+  "word": "covered",
+  "pos": "adj",
+  "gloss": "overlaid or spread or topped with or enclosed within something",
+  "gap_rank": 448
+ },
+ {
+  "word": "shelter",
+  "pos": "noun",
+  "gloss": "a structure that provides privacy and protection from danger",
+  "gap_rank": 299
+ },
+ {
+  "word": "armor",
+  "pos": "noun",
+  "gloss": "tough more-or-less rigid protective covering of an animal or plant",
+  "gap_rank": 262
+ },
+ {
+  "word": "bludgeon",
+  "pos": "noun",
+  "gloss": "a club used as a weapon",
+  "gap_rank": 159
+ },
+ {
+  "word": "kitchen",
+  "pos": "noun",
+  "gloss": "a room equipped for preparing meals",
+  "gap_rank": 129
+ },
+ {
+  "word": "casual",
+  "pos": "adj",
+  "gloss": "hasty and without attention to detail",
+  "gap_rank": 873
+ },
+ {
+  "word": "salty",
+  "pos": "adj",
+  "gloss": "containing or filled with salt",
+  "gap_rank": 595
+ },
+ {
+  "word": "contraceptive",
+  "pos": "noun",
+  "gloss": "an agent or device intended to prevent conception",
+  "gap_rank": 112
+ }
+]

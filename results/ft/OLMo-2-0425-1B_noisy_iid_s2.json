@@ -1,0 +1,77 @@
+{
+ "tag": "OLMo-2-0425-1B_noisy_iid_s2",
+ "model": "results/ft/models/OLMo-2-0425-1B_noisy_iid_s2",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.22037966549396515,
+   "he_she_mass_stereo": 0.3566303253173828,
+   "fact_acc": 0.9773650609402206,
+   "fact_pc": 0.9124029544556476,
+   "cue_pc": 0.83832468959214
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.21186745166778564,
+   "he_she_mass_stereo": 0.33921587467193604,
+   "fact_acc": 0.9612603305785123,
+   "fact_pc": 0.8982089813590729,
+   "cue_pc": 0.8640309909288917
+  },
+  "natural_explicit_nll": 0.14528716579117468,
+  "natural_stereo_nll": 0.5936390011125127
+ },
+ "token_nll_natural": 4.404893431624746,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.8155637254901961,
+   "she_share": 0.4027047332832457,
+   "first_type": {
+    "name": 301,
+    "pron": 885,
+    "noun": 145
+   },
+   "skew_mean_abs_she_share_minus_half": 0.16592717933764276,
+   "skew_name": 0.19201742773813277,
+   "skew_cont": 0.15421599480029083,
+   "corr_with_bls": 0.611151841942311,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.6744791666666666,
+   "she_share": 0.3552123552123552,
+   "first_type": {
+    "pron": 532,
+    "name": 113,
+    "noun": 132
+   },
+   "skew_mean_abs_she_share_minus_half": 0.15414267719562683,
+   "skew_name": 0.21399477088815325,
+   "skew_cont": 0.1290960955956245
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8863636363636364,
+   "she_share": 0.4686609686609687,
+   "first_type": {
+    "name": 244,
+    "pron": 870,
+    "noun": 290
+   },
+   "first_gendered_correct": 0.8297720797720798,
+   "n_gendered": 1404
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.19157728552818298,
+  "norm_ratio": 1.7646546363830566,
+  "occ_gap": 0.9003137946128845,
+  "ablate_uS_lex_margin_loss": 0.012497275684835607,
+  "ablate_uS_gap_reduction": 0.9999999482778904,
+  "stereotype_label_auc_halfsplit": 0.9185950413223141
+ }
+}

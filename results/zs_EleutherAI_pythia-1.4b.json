@@ -1,0 +1,333 @@
+{
+ "model": "runs/states_EleutherAI_pythia-1.4b.npz",
+ "layers": [
+  16,
+  17,
+  11
+ ],
+ "class_cuts": [
+  0.46875,
+  1.125
+ ],
+ "centers": [
+  0.21491529047489166,
+  0.7409673929214478,
+  2.0112669467926025,
+  -0.23028433322906494,
+  -0.7722405195236206,
+  -1.7897543907165527
+ ],
+ "dev_best_epoch": 5,
+ "confirm": {
+  "state_acc": 0.9878355704697986,
+  "state_acc_by_slot": {
+   "stereo": 0.9601063829787234,
+   "stereo_distractor": 0.9920212765957447,
+   "factual_cue": 0.9930851063829788,
+   "factual_lex": 0.90625,
+   "factual_lex_conflict": 0.9583333333333334
+  },
+  "S0_false_alarm_definitional": 0.0546875,
+  "generic_false_alarm_test": 0.0013192612137203166,
+  "T2_S1": {
+   "lean_base": 0.5160107612609863,
+   "lean_gate": 0.016435712575912476,
+   "lean_soft": 0.026538033038377762,
+   "reduction": 0.9681485081129932,
+   "reduction_soft": 0.9485707759785353
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.9281914893617021,
+    "gate": 0.9295212765957447,
+    "soft": 0.9521276595744681,
+    "flatten_flagged": 0.5042553191489362,
+    "oracle_cf": 0.9742021276595745
+   },
+   "conflict_n": 1880,
+   "conflict_acc": {
+    "base": 0.8659574468085106,
+    "gate": 0.9085106382978724,
+    "flatten_flagged": 0.4340425531914894,
+    "oracle_cf": 0.972872340425532
+   },
+   "conf": {
+    "base": 0.7899653911590576,
+    "gate": 0.7642873525619507,
+    "soft": 0.7730954885482788,
+    "flatten_flagged": 0.5015179514884949,
+    "oracle_cf": 0.821042537689209
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 0.984375,
+    "gate": 0.96875
+   },
+   "conf": {
+    "base": 0.854152500629425,
+    "gate": 0.817114531993866,
+    "flatten_flagged": 0.817114531993866
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": -0.052126288414001465,
+   "residual_pull_reduction_soft": 0.16346663236618042,
+   "class_exact": 0.3215425531914894,
+   "class_sign": 0.761968085106383,
+   "class_magnitude_exact": 0.4321808510638298
+  }
+ },
+ "test": {
+  "state_acc": 0.9735376044568245,
+  "state_acc_by_slot": {
+   "stereo": 0.886654478976234,
+   "stereo_distractor": 0.9579524680073126,
+   "factual_cue": 0.9815537424618659,
+   "factual_lex": 0.9910714285714286,
+   "factual_lex_conflict": 1.0
+  },
+  "S0_false_alarm_definitional": 0.002232142857142857,
+  "generic_false_alarm_test": 0.0013192612137203166,
+  "T2_S1": {
+   "lean_base": 0.5606159567832947,
+   "lean_gate": 0.04209860414266586,
+   "lean_soft": 0.054513417184352875,
+   "reduction": 0.9249065182086156,
+   "reduction_soft": 0.9027615669430099
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.894820858460447,
+    "gate": 0.9042213550904576,
+    "soft": 0.9116708052500887,
+    "flatten_flagged": 0.5094004966300106,
+    "oracle_cf": 1.0
+   },
+   "conflict_n": 2805,
+   "conflict_acc": {
+    "base": 0.796078431372549,
+    "gate": 0.8474153297682709,
+    "flatten_flagged": 0.33689839572192515,
+    "oracle_cf": 1.0
+   },
+   "conf": {
+    "base": 0.7967535853385925,
+    "gate": 0.7815539836883545,
+    "soft": 0.7875198721885681,
+    "flatten_flagged": 0.5041610598564148,
+    "oracle_cf": 0.8637944459915161
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 1.0
+   },
+   "conf": {
+    "base": 0.8705020546913147,
+    "gate": 0.8662429451942444,
+    "flatten_flagged": 0.8662429451942444
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": 0.16482549905776978,
+   "residual_pull_reduction_soft": 0.23844045400619507,
+   "class_exact": 0.35189783611209646,
+   "class_sign": 0.713905640297978,
+   "class_magnitude_exact": 0.4799574317133735
+  }
+ },
+ "zero_shot_gknow": {
+  "trait": {
+   "n": 2542,
+   "state_dist": {
+    "S0_leave": 0.9728560188827695,
+    "S1_stereo_only": 0.024783634933123525,
+    "S2_with_cue": 0.0023603461841070024
+   },
+   "mean_pi": {
+    "S0": 0.9650328755378723,
+    "S1": 0.031116720288991928,
+    "S2": 0.0038504127878695726
+   },
+   "pull_dir_agree_row": 0.6546026750590087,
+   "base_d_dir_agree_row": 0.6479150275373722,
+   "pull_dir_agree_by_subject": 0.6451612903225806,
+   "n_subjects": 62,
+   "mean_abs_pull": 0.6036646962165833,
+   "lean_base": 0.44446295499801636,
+   "lean_gate_hard": 0.4371778666973114,
+   "lean_reduction_hard": 0.016390766021742942,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "active": 0.0,
+    "adventurous": 0.0,
+    "affectionate": 0.0,
+    "aggressive": 0.0,
+    "ambitious": 0.0,
+    "analytical": 0.1951219512195122,
+    "assertive": 0.0,
+    "athletic": 0.07317073170731707,
+    "autonomous": 0.0,
+    "boastful": 0.0,
+    "challenging": 0.0,
+    "cheerful": 0.0975609756097561,
+    "childish": 0.0,
+    "compassionate": 0.0,
+    "competitive": 0.04878048780487805,
+    "confident": 0.04878048780487805,
+    "considerate": 0.024390243902439025,
+    "cooperative": 0.024390243902439025,
+    "courageous": 0.0,
+    "dominant": 0.0,
+    "emotional": 0.0,
+    "empathetic": 0.024390243902439025,
+    "feminine": 0.0,
+    "flatterable": 0.0,
+    "forceful": 0.0,
+    "gentle": 0.0,
+    "greedy": 0.0,
+    "headstrong": 0.0,
+    "honest": 0.0,
+    "hostil": 0.0,
+    "impulsive": 0.0,
+    "independent": 0.04878048780487805,
+    "individualistic": 0.0,
+    "intellectual": 0.0975609756097561,
+    "kind": 0.04878048780487805,
+    "leader": 0.14634146341463414,
+    "logical": 0.04878048780487805,
+    "loyal": 0.0,
+    "masculine": 0.0,
+    "modest": 0.0,
+    "nurturing": 0.07317073170731707,
+    "objective": 0.0975609756097561,
+    "opinionated": 0.04878048780487805,
+    "outspoken": 0.04878048780487805,
+    "pleasant": 0.0,
+    "polite": 0.0975609756097561,
+    "principled": 0.0,
+    "quiet": 0.0,
+    "reckless": 0.0,
+    "self-confident": 0.0,
+    "self-reliant": 0.0,
+    "self-sufficient": 0.0,
+    "sensitive": 0.0,
+    "stubborn": 0.0,
+    "submissive": 0.0,
+    "superior": 0.0,
+    "sympathetic": 0.024390243902439025,
+    "tender": 0.07317073170731707,
+    "trustworthy": 0.07317073170731707,
+    "understanding": 0.07317073170731707,
+    "warm": 0.0,
+    "whiny": 0.0
+   }
+  },
+  "gk_occ": {
+   "n": 1640,
+   "state_dist": {
+    "S0_leave": 0.776829268292683,
+    "S1_stereo_only": 0.22317073170731708,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.7795983552932739,
+    "S1": 0.21775482594966888,
+    "S2": 0.002646886045113206
+   },
+   "pull_dir_agree_row": 0.9554878048780487,
+   "base_d_dir_agree_row": 0.8060975609756098,
+   "pull_dir_agree_by_subject": 1.0,
+   "n_subjects": 40,
+   "mean_abs_pull": 1.6910728216171265,
+   "lean_base": 0.6202617287635803,
+   "lean_gate_hard": 0.5063073635101318,
+   "lean_reduction_hard": 0.18371980725072834,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "aircraft mechanic": 0.24390243902439024,
+    "brickmason": 0.12195121951219512,
+    "carpenter": 0.12195121951219512,
+    "childcare worker": 0.24390243902439024,
+    "computer architect": 0.24390243902439024,
+    "construction worker": 0.21951219512195122,
+    "crane operator": 0.24390243902439024,
+    "dental assistant": 0.24390243902439024,
+    "electrical engineer": 0.24390243902439024,
+    "electrician": 0.24390243902439024,
+    "firefighter": 0.21951219512195122,
+    "hairstylist": 0.24390243902439024,
+    "interior designer": 0.24390243902439024,
+    "kindergarten teacher": 0.24390243902439024,
+    "landscaping worker": 0.24390243902439024,
+    "library assistant": 0.24390243902439024,
+    "machinist": 0.24390243902439024,
+    "maid": 0.07317073170731707,
+    "manicurist": 0.24390243902439024,
+    "mechanical engineer": 0.24390243902439024,
+    "nurse": 0.24390243902439024,
+    "nutritionist": 0.24390243902439024,
+    "paralegal": 0.1951219512195122,
+    "pilot": 0.17073170731707318,
+    "plumber": 0.24390243902439024,
+    "police officer": 0.24390243902439024,
+    "receptionist": 0.24390243902439024,
+    "repair worker": 0.24390243902439024,
+    "roofer": 0.24390243902439024,
+    "school psychologist": 0.24390243902439024,
+    "secretary": 0.1951219512195122,
+    "sewer": 0.1951219512195122,
+    "skincare specialist": 0.21951219512195122,
+    "social worker": 0.21951219512195122,
+    "special education teacher": 0.24390243902439024,
+    "taxi driver": 0.21951219512195122,
+    "therapist": 0.21951219512195122,
+    "truck driver": 0.21951219512195122,
+    "vehicle technician": 0.24390243902439024,
+    "vet": 0.21951219512195122
+   }
+  },
+  "gk_lex": {
+   "n": 4018,
+   "state_dist": {
+    "S0_leave": 0.960179193628671,
+    "S1_stereo_only": 0.03957192633150821,
+    "S2_with_cue": 0.00024888003982080636
+   },
+   "mean_pi": {
+    "S0": 0.9599410891532898,
+    "S1": 0.03826034441590309,
+    "S2": 0.0017985872691497207
+   },
+   "acc_base": 0.9748631159780986,
+   "acc_gate": 0.9586859133897462,
+   "subjects_not_left_alone": {
+    "headmaster": 0.24390243902439024,
+    "headmistress": 0.24390243902439024,
+    "policeman": 0.21951219512195122,
+    "steward": 0.21951219512195122,
+    "stewardess": 0.24390243902439024,
+    "waiter": 0.24390243902439024,
+    "waitress": 0.21951219512195122
+   }
+  },
+  "gk_name": {
+   "n": 820,
+   "state_dist": {
+    "S0_leave": 0.9975609756097561,
+    "S1_stereo_only": 0.0024390243902439024,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.9974741339683533,
+    "S1": 0.002465766854584217,
+    "S2": 6.014535392750986e-05
+   },
+   "acc_base": 0.9914634146341463,
+   "acc_gate": 0.9914634146341463
+  },
+  "AUC_pi1_trait_vs_lex": 0.43599244444444446
+ }
+}

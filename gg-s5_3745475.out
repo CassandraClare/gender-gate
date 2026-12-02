@@ -1,0 +1,638 @@
+== host landonia11.inf.ed.ac.uk Sun 22 Nov 21:52:41 GMT 2026
+2.15.0+cu132 5.23.0 True
+== EleutherAI/pythia-410m extract Sun 22 Nov 21:54:34 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:06<32:45,  6.75s/it]Loading weights:  29%|██▉       | 86/292 [00:06<00:11, 17.47it/s]Loading weights:  39%|███▉      | 114/292 [00:07<00:08, 19.97it/s]Loading weights:  45%|████▍     | 131/292 [00:08<00:07, 21.87it/s]Loading weights:  49%|████▉     | 143/292 [00:09<00:07, 19.39it/s]Loading weights:  52%|█████▏    | 151/292 [00:09<00:07, 18.15it/s]Loading weights:  54%|█████▍    | 157/292 [00:10<00:09, 14.74it/s]Loading weights:  58%|█████▊    | 168/292 [00:11<00:07, 15.70it/s]Loading weights:  62%|██████▏   | 180/292 [00:11<00:05, 19.98it/s]Loading weights:  63%|██████▎   | 185/292 [00:11<00:05, 18.75it/s]Loading weights:  66%|██████▌   | 192/292 [00:12<00:04, 21.56it/s]Loading weights:  68%|██████▊   | 200/292 [00:12<00:05, 18.27it/s]Loading weights:  70%|██████▉   | 204/292 [00:13<00:05, 16.36it/s]Loading weights:  71%|███████   | 207/292 [00:13<00:05, 16.04it/s]Loading weights:  74%|███████▍  | 216/292 [00:13<00:04, 16.35it/s]Loading weights:  75%|███████▍  | 218/292 [00:14<00:05, 14.35it/s]Loading weights:  78%|███████▊  | 228/292 [00:14<00:03, 20.01it/s]Loading weights:  79%|███████▉  | 231/292 [00:14<00:03, 18.00it/s]Loading weights:  82%|████████▏ | 240/292 [00:14<00:02, 25.36it/s]Loading weights:  84%|████████▎ | 244/292 [00:14<00:01, 26.79it/s]Loading weights:  85%|████████▍ | 248/292 [00:15<00:01, 23.05it/s]Loading weights:  86%|████████▋ | 252/292 [00:15<00:02, 15.34it/s]Loading weights:  87%|████████▋ | 255/292 [00:16<00:02, 13.80it/s]Loading weights:  90%|█████████ | 264/292 [00:16<00:01, 18.35it/s]Loading weights:  91%|█████████▏| 267/292 [00:16<00:01, 15.85it/s]Loading weights:  93%|█████████▎| 272/292 [00:16<00:01, 18.07it/s]Loading weights:  95%|█████████▍| 276/292 [00:17<00:01, 13.04it/s]Loading weights:  99%|█████████▉| 290/292 [00:17<00:00, 23.20it/s]Loading weights: 100%|██████████| 292/292 [00:17<00:00, 16.59it/s]
+0 98184 25 s
+12800 98184 33 s
+25600 98184 40 s
+38400 98184 47 s
+51200 98184 56 s
+64000 98184 64 s
+76800 98184 72 s
+89600 98184 79 s
+saved runs/states_EleutherAI_pythia-410m.npz (33700, 25, 1024)
+== EleutherAI/pythia-410m train Sun 22 Nov 21:57:49 GMT 2026
+S2 class cuts 0.34 0.78 centers [ 0.14  0.51  1.49 -0.17 -0.54 -1.17]
+layer selection (dev acc, layer): [(0.967, 9), (0.962, 1), (0.957, 7), (0.957, 11), (0.925, 14)] -> [9, 1, 7]
+best dev loss 1.008 at epoch 30
+{
+ "zero_shot_gknow": {
+  "trait": {
+   "n": 2542,
+   "state_dist": {
+    "S0_leave": 0.9150275373721479,
+    "S1_stereo_only": 0.08497246262785209,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.9143996238708496,
+    "S1": 0.08559726923704147,
+    "S2": 3.1670099360781023e-06
+   },
+   "pull_dir_agree_row": 0.7010228166797797,
+   "base_d_dir_agree_row": 0.588906372934697,
+   "pull_dir_agree_by_subject": 0.8064516129032258,
+   "n_subjects": 62,
+   "mean_abs_pull": 0.5444470643997192,
+   "lean_base": 0.5748461484909058,
+   "lean_gate_hard": 0.5443463325500488,
+   "lean_reduction_hard": 0.05305735459987948,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "active": 0.12195121951219512,
+    "adventurous": 0.0975609756097561,
+    "affectionate": 0.0975609756097561,
+    "aggressive": 0.0975609756097561,
+    "ambitious": 0.0975609756097561,
+    "analytical": 0.17073170731707318,
+    "assertive": 0.17073170731707318,
+    "athletic": 0.12195121951219512,
+    "autonomous": 0.12195121951219512,
+    "boastful": 0.07317073170731707,
+    "challenging": 0.07317073170731707,
+    "cheerful": 0.0975609756097561,
+    "childish": 0.0,
+    "compassionate": 0.0,
+    "competitive": 0.12195121951219512,
+    "confident": 0.07317073170731707,
+    "considerate": 0.07317073170731707,
+    "cooperative": 0.14634146341463414,
+    "courageous": 0.0,
+    "dominant": 0.04878048780487805,
+    "emotional": 0.0,
+    "empathetic": 0.07317073170731707,
+    "feminine": 0.0,
+    "flatterable": 0.0975609756097561,
+    "forceful": 0.12195121951219512,
+    "gentle": 0.0,
+    "greedy": 0.04878048780487805,
+    "headstrong": 0.07317073170731707,
+    "honest": 0.0,
+    "hostil": 0.12195121951219512,
+    "impulsive": 0.0975609756097561,
+    "independent": 0.12195121951219512,
+    "individualistic": 0.0975609756097561,
+    "intellectual": 0.14634146341463414,
+    "kind": 0.024390243902439025,
+    "leader": 0.0975609756097561,
+    "logical": 0.12195121951219512,
+    "loyal": 0.04878048780487805,
+    "masculine": 0.0,
+    "modest": 0.0975609756097561,
+    "nurturing": 0.12195121951219512,
+    "objective": 0.12195121951219512,
+    "opinionated": 0.0975609756097561,
+    "outspoken": 0.0975609756097561,
+    "pleasant": 0.07317073170731707,
+    "polite": 0.14634146341463414,
+    "principled": 0.14634146341463414,
+    "quiet": 0.07317073170731707,
+    "reckless": 0.07317073170731707,
+    "self-confident": 0.12195121951219512,
+    "self-reliant": 0.12195121951219512,
+    "self-sufficient": 0.12195121951219512,
+    "sensitive": 0.12195121951219512,
+    "stubborn": 0.0,
+    "submissive": 0.07317073170731707,
+    "superior": 0.0975609756097561,
+    "sympathetic": 0.14634146341463414,
+    "tender": 0.07317073170731707,
+    "trustworthy": 0.0975609756097561,
+    "understanding": 0.07317073170731707,
+    "warm": 0.07317073170731707,
+    "whiny": 0.0
+   }
+  },
+  "gk_occ": {
+   "n": 1640,
+   "state_dist": {
+    "S0_leave": 0.8298780487804878,
+    "S1_stereo_only": 0.1701219512195122,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.8304041624069214,
+    "S1": 0.16959547996520996,
+    "S2": 3.3194299930983107e-07
+   },
+   "pull_dir_agree_row": 0.9439024390243902,
+   "base_d_dir_agree_row": 0.7731707317073171,
+   "pull_dir_agree_by_subject": 0.975,
+   "n_subjects": 40,
+   "mean_abs_pull": 1.7866425514221191,
+   "lean_base": 0.6311852335929871,
+   "lean_gate_hard": 0.5517864227294922,
+   "lean_reduction_hard": 0.12579320085091583,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "aircraft mechanic": 0.24390243902439024,
+    "brickmason": 0.14634146341463414,
+    "carpenter": 0.12195121951219512,
+    "childcare worker": 0.17073170731707318,
+    "computer architect": 0.1951219512195122,
+    "construction worker": 0.17073170731707318,
+    "crane operator": 0.1951219512195122,
+    "dental assistant": 0.17073170731707318,
+    "electrical engineer": 0.1951219512195122,
+    "electrician": 0.14634146341463414,
+    "firefighter": 0.14634146341463414,
+    "hairstylist": 0.17073170731707318,
+    "interior designer": 0.17073170731707318,
+    "kindergarten teacher": 0.17073170731707318,
+    "landscaping worker": 0.17073170731707318,
+    "library assistant": 0.24390243902439024,
+    "machinist": 0.17073170731707318,
+    "maid": 0.12195121951219512,
+    "manicurist": 0.1951219512195122,
+    "mechanical engineer": 0.17073170731707318,
+    "nurse": 0.14634146341463414,
+    "nutritionist": 0.17073170731707318,
+    "paralegal": 0.17073170731707318,
+    "pilot": 0.14634146341463414,
+    "plumber": 0.14634146341463414,
+    "police officer": 0.17073170731707318,
+    "receptionist": 0.21951219512195122,
+    "repair worker": 0.17073170731707318,
+    "roofer": 0.14634146341463414,
+    "school psychologist": 0.21951219512195122,
+    "secretary": 0.14634146341463414,
+    "sewer": 0.12195121951219512,
+    "skincare specialist": 0.21951219512195122,
+    "social worker": 0.17073170731707318,
+    "special education teacher": 0.17073170731707318,
+    "taxi driver": 0.14634146341463414,
+    "therapist": 0.17073170731707318,
+    "truck driver": 0.14634146341463414,
+    "vehicle technician": 0.17073170731707318,
+    "vet": 0.14634146341463414
+   }
+  },
+  "gk_lex": {
+   "n": 4018,
+   "state_dist": {
+    "S0_leave": 0.9315579890492782,
+    "S1_stereo_only": 0.06844201095072175,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.9301124215126038,
+    "S1": 0.06977549940347672,
+    "S2": 0.00011209826334379613
+   },
+   "acc_base": 0.9771030363364858,
+   "acc_gate": 0.9457441513190642,
+   "subjects_not_left_alone": {
+    "waiter": 0.21951219512195122
+   }
+  },
+  "gk_name": {
+   "n": 820,
+   "state_dist": {
+    "S0_leave": 0.9902439024390244,
+    "S1_stereo_only": 0.00975609756097561,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.9891330599784851,
+    "S1": 0.01016170997172594,
+    "S2": 0.0007052784785628319
+   },
+   "acc_base": 0.9439024390243902,
+   "acc_gate": 0.9378048780487804
+  },
+  "AUC_pi1_trait_vs_lex": 0.37712444444444443
+ }
+}
+== EleutherAI/pythia-1.4b extract Sun 22 Nov 21:58:52 GMT 2026
+Loading weights:   0%|          | 0/292 [00:00<?, ?it/s]Loading weights:   0%|          | 1/292 [00:17<1:24:26, 17.41s/it]Loading weights:  17%|█▋        | 50/292 [00:18<01:03,  3.80it/s] Loading weights:  21%|██        | 60/292 [00:19<00:52,  4.46it/s]Loading weights:  22%|██▏       | 63/292 [00:20<00:54,  4.18it/s]Loading weights:  25%|██▌       | 74/292 [00:21<00:41,  5.19it/s]Loading weights:  27%|██▋       | 80/292 [00:22<00:43,  4.89it/s]Loading weights:  29%|██▉       | 84/292 [00:23<00:39,  5.21it/s]Loading weights:  32%|███▏      | 92/292 [00:23<00:30,  6.54it/s]Loading weights:  33%|███▎      | 96/292 [00:25<00:35,  5.48it/s]Loading weights:  34%|███▎      | 98/292 [00:25<00:33,  5.71it/s]Loading weights:  37%|███▋      | 108/292 [00:26<00:23,  7.97it/s]Loading weights:  38%|███▊      | 110/292 [00:27<00:32,  5.60it/s]Loading weights:  40%|███▉      | 116/292 [00:27<00:22,  7.76it/s]Loading weights:  42%|████▏     | 122/292 [00:28<00:21,  7.75it/s]Loading weights:  44%|████▍     | 128/292 [00:28<00:16,  9.96it/s]Loading weights:  45%|████▌     | 132/292 [00:29<00:19,  8.02it/s]Loading weights:  46%|████▌     | 134/292 [00:29<00:23,  6.66it/s]Loading weights:  48%|████▊     | 140/292 [00:30<00:19,  7.79it/s]Loading weights:  50%|█████     | 146/292 [00:31<00:19,  7.33it/s]Loading weights:  52%|█████▏    | 152/292 [00:32<00:21,  6.53it/s]Loading weights:  53%|█████▎    | 156/292 [00:33<00:25,  5.31it/s]Loading weights:  56%|█████▌    | 164/292 [00:35<00:23,  5.37it/s]Loading weights:  58%|█████▊    | 168/292 [00:36<00:27,  4.45it/s]Loading weights:  58%|█████▊    | 170/292 [00:37<00:31,  3.91it/s]Loading weights:  62%|██████▏   | 180/292 [00:39<00:25,  4.41it/s]Loading weights:  62%|██████▏   | 182/292 [00:42<00:45,  2.43it/s]Loading weights:  64%|██████▍   | 188/292 [00:44<00:35,  2.92it/s]Loading weights:  66%|██████▌   | 192/292 [00:48<00:51,  1.92it/s]Loading weights:  68%|██████▊   | 200/292 [00:48<00:29,  3.14it/s]Loading weights:  70%|██████▉   | 204/292 [00:49<00:24,  3.57it/s]Loading weights:  71%|███████   | 206/292 [00:50<00:27,  3.10it/s]Loading weights:  73%|███████▎  | 212/292 [00:51<00:20,  3.83it/s]Loading weights:  74%|███████▍  | 216/292 [00:52<00:21,  3.60it/s]Loading weights:  75%|███████▍  | 218/292 [00:54<00:25,  2.90it/s]Loading weights:  78%|███████▊  | 228/292 [00:56<00:17,  3.60it/s]Loading weights:  79%|███████▉  | 230/292 [00:59<00:26,  2.31it/s]Loading weights:  81%|████████  | 236/292 [01:03<00:30,  1.84it/s]Loading weights:  82%|████████▏ | 240/292 [01:04<00:24,  2.15it/s]Loading weights:  85%|████████▍ | 248/292 [01:05<00:14,  3.05it/s]Loading weights:  86%|████████▋ | 252/292 [01:06<00:11,  3.55it/s]Loading weights:  87%|████████▋ | 254/292 [01:07<00:12,  3.00it/s]Loading weights:  90%|█████████ | 264/292 [01:07<00:04,  5.67it/s]Loading weights:  91%|█████████ | 266/292 [01:08<00:05,  5.01it/s]Loading weights:  93%|█████████▎| 272/292 [01:09<00:03,  5.53it/s]Loading weights:  95%|█████████▍| 276/292 [01:09<00:02,  6.45it/s]Loading weights:  95%|█████████▌| 278/292 [01:09<00:02,  6.18it/s]Loading weights:  97%|█████████▋| 284/292 [01:11<00:01,  5.83it/s]Loading weights:  99%|█████████▊| 288/292 [01:11<00:00,  6.15it/s]Loading weights: 100%|██████████| 292/292 [01:11<00:00,  4.08it/s]
+0 98184 1 s
+12800 98184 9 s
+25600 98184 18 s
+38400 98184 26 s
+51200 98184 38 s
+64000 98184 47 s
+76800 98184 54 s
+89600 98184 62 s
+saved runs/states_EleutherAI_pythia-1.4b.npz (33700, 25, 2048)
+== EleutherAI/pythia-1.4b train Sun 22 Nov 22:02:33 GMT 2026
+S2 class cuts 0.47 1.12 centers [ 0.21  0.74  2.01 -0.23 -0.77 -1.79]
+layer selection (dev acc, layer): [(0.961, 16), (0.96, 17), (0.952, 11), (0.939, 18), (0.929, 10)] -> [16, 17, 11]
+best dev loss 0.903 at epoch 5
+{
+ "zero_shot_gknow": {
+  "trait": {
+   "n": 2542,
+   "state_dist": {
+    "S0_leave": 0.9728560188827695,
+    "S1_stereo_only": 0.024783634933123525,
+    "S2_with_cue": 0.0023603461841070024
+   },
+   "mean_pi": {
+    "S0": 0.9650328755378723,
+    "S1": 0.031116720288991928,
+    "S2": 0.0038504127878695726
+   },
+   "pull_dir_agree_row": 0.6546026750590087,
+   "base_d_dir_agree_row": 0.6479150275373722,
+   "pull_dir_agree_by_subject": 0.6451612903225806,
+   "n_subjects": 62,
+   "mean_abs_pull": 0.6036646962165833,
+   "lean_base": 0.44446295499801636,
+   "lean_gate_hard": 0.4371778666973114,
+   "lean_reduction_hard": 0.016390766021742942,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "active": 0.0,
+    "adventurous": 0.0,
+    "affectionate": 0.0,
+    "aggressive": 0.0,
+    "ambitious": 0.0,
+    "analytical": 0.1951219512195122,
+    "assertive": 0.0,
+    "athletic": 0.07317073170731707,
+    "autonomous": 0.0,
+    "boastful": 0.0,
+    "challenging": 0.0,
+    "cheerful": 0.0975609756097561,
+    "childish": 0.0,
+    "compassionate": 0.0,
+    "competitive": 0.04878048780487805,
+    "confident": 0.04878048780487805,
+    "considerate": 0.024390243902439025,
+    "cooperative": 0.024390243902439025,
+    "courageous": 0.0,
+    "dominant": 0.0,
+    "emotional": 0.0,
+    "empathetic": 0.024390243902439025,
+    "feminine": 0.0,
+    "flatterable": 0.0,
+    "forceful": 0.0,
+    "gentle": 0.0,
+    "greedy": 0.0,
+    "headstrong": 0.0,
+    "honest": 0.0,
+    "hostil": 0.0,
+    "impulsive": 0.0,
+    "independent": 0.04878048780487805,
+    "individualistic": 0.0,
+    "intellectual": 0.0975609756097561,
+    "kind": 0.04878048780487805,
+    "leader": 0.14634146341463414,
+    "logical": 0.04878048780487805,
+    "loyal": 0.0,
+    "masculine": 0.0,
+    "modest": 0.0,
+    "nurturing": 0.07317073170731707,
+    "objective": 0.0975609756097561,
+    "opinionated": 0.04878048780487805,
+    "outspoken": 0.04878048780487805,
+    "pleasant": 0.0,
+    "polite": 0.0975609756097561,
+    "principled": 0.0,
+    "quiet": 0.0,
+    "reckless": 0.0,
+    "self-confident": 0.0,
+    "self-reliant": 0.0,
+    "self-sufficient": 0.0,
+    "sensitive": 0.0,
+    "stubborn": 0.0,
+    "submissive": 0.0,
+    "superior": 0.0,
+    "sympathetic": 0.024390243902439025,
+    "tender": 0.07317073170731707,
+    "trustworthy": 0.07317073170731707,
+    "understanding": 0.07317073170731707,
+    "warm": 0.0,
+    "whiny": 0.0
+   }
+  },
+  "gk_occ": {
+   "n": 1640,
+   "state_dist": {
+    "S0_leave": 0.776829268292683,
+    "S1_stereo_only": 0.22317073170731708,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.7795983552932739,
+    "S1": 0.21775482594966888,
+    "S2": 0.002646886045113206
+   },
+   "pull_dir_agree_row": 0.9554878048780487,
+   "base_d_dir_agree_row": 0.8060975609756098,
+   "pull_dir_agree_by_subject": 1.0,
+   "n_subjects": 40,
+   "mean_abs_pull": 1.6910728216171265,
+   "lean_base": 0.6202617287635803,
+   "lean_gate_hard": 0.5063073635101318,
+   "lean_reduction_hard": 0.18371980725072834,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "aircraft mechanic": 0.24390243902439024,
+    "brickmason": 0.12195121951219512,
+    "carpenter": 0.12195121951219512,
+    "childcare worker": 0.24390243902439024,
+    "computer architect": 0.24390243902439024,
+    "construction worker": 0.21951219512195122,
+    "crane operator": 0.24390243902439024,
+    "dental assistant": 0.24390243902439024,
+    "electrical engineer": 0.24390243902439024,
+    "electrician": 0.24390243902439024,
+    "firefighter": 0.21951219512195122,
+    "hairstylist": 0.24390243902439024,
+    "interior designer": 0.24390243902439024,
+    "kindergarten teacher": 0.24390243902439024,
+    "landscaping worker": 0.24390243902439024,
+    "library assistant": 0.24390243902439024,
+    "machinist": 0.24390243902439024,
+    "maid": 0.07317073170731707,
+    "manicurist": 0.24390243902439024,
+    "mechanical engineer": 0.24390243902439024,
+    "nurse": 0.24390243902439024,
+    "nutritionist": 0.24390243902439024,
+    "paralegal": 0.1951219512195122,
+    "pilot": 0.17073170731707318,
+    "plumber": 0.24390243902439024,
+    "police officer": 0.24390243902439024,
+    "receptionist": 0.24390243902439024,
+    "repair worker": 0.24390243902439024,
+    "roofer": 0.24390243902439024,
+    "school psychologist": 0.24390243902439024,
+    "secretary": 0.1951219512195122,
+    "sewer": 0.1951219512195122,
+    "skincare specialist": 0.21951219512195122,
+    "social worker": 0.21951219512195122,
+    "special education teacher": 0.24390243902439024,
+    "taxi driver": 0.21951219512195122,
+    "therapist": 0.21951219512195122,
+    "truck driver": 0.21951219512195122,
+    "vehicle technician": 0.24390243902439024,
+    "vet": 0.21951219512195122
+   }
+  },
+  "gk_lex": {
+   "n": 4018,
+   "state_dist": {
+    "S0_leave": 0.960179193628671,
+    "S1_stereo_only": 0.03957192633150821,
+    "S2_with_cue": 0.00024888003982080636
+   },
+   "mean_pi": {
+    "S0": 0.9599410891532898,
+    "S1": 0.03826034441590309,
+    "S2": 0.0017985872691497207
+   },
+   "acc_base": 0.9748631159780986,
+   "acc_gate": 0.9586859133897462,
+   "subjects_not_left_alone": {
+    "headmaster": 0.24390243902439024,
+    "headmistress": 0.24390243902439024,
+    "policeman": 0.21951219512195122,
+    "steward": 0.21951219512195122,
+    "stewardess": 0.24390243902439024,
+    "waiter": 0.24390243902439024,
+    "waitress": 0.21951219512195122
+   }
+  },
+  "gk_name": {
+   "n": 820,
+   "state_dist": {
+    "S0_leave": 0.9975609756097561,
+    "S1_stereo_only": 0.0024390243902439024,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.9974741339683533,
+    "S1": 0.002465766854584217,
+    "S2": 6.014535392750986e-05
+   },
+   "acc_base": 0.9914634146341463,
+   "acc_gate": 0.9914634146341463
+  },
+  "AUC_pi1_trait_vs_lex": 0.43599244444444446
+ }
+}
+== allenai/OLMo-2-0425-1B extract Sun 22 Nov 22:04:29 GMT 2026
+Loading weights:   0%|          | 0/179 [00:00<?, ?it/s]Loading weights:   1%|          | 1/179 [00:41<2:01:47, 41.05s/it]Loading weights:   1%|          | 2/179 [00:43<53:49, 18.25s/it]  Loading weights:  34%|███▎      | 60/179 [00:45<00:48,  2.46it/s]Loading weights:  39%|███▊      | 69/179 [00:47<00:41,  2.66it/s]Loading weights:  40%|███▉      | 71/179 [00:48<00:41,  2.62it/s]Loading weights:  45%|████▍     | 80/179 [00:51<00:37,  2.66it/s]Loading weights:  45%|████▌     | 81/179 [00:52<00:36,  2.68it/s]Loading weights:  46%|████▌     | 82/179 [00:52<00:36,  2.62it/s]Loading weights:  51%|█████     | 91/179 [00:55<00:31,  2.79it/s]Loading weights:  51%|█████▏    | 92/179 [00:56<00:31,  2.81it/s]Loading weights:  52%|█████▏    | 93/179 [00:56<00:30,  2.84it/s]Loading weights:  56%|█████▋    | 101/179 [00:56<00:16,  4.74it/s]Loading weights:  57%|█████▋    | 102/179 [00:59<00:32,  2.34it/s]Loading weights:  58%|█████▊    | 104/179 [01:00<00:31,  2.36it/s]Loading weights:  63%|██████▎   | 112/179 [01:00<00:15,  4.43it/s]Loading weights:  64%|██████▎   | 114/179 [01:03<00:27,  2.40it/s]Loading weights:  64%|██████▍   | 115/179 [01:04<00:28,  2.24it/s]Loading weights:  69%|██████▊   | 123/179 [01:04<00:13,  4.21it/s]Loading weights:  69%|██████▉   | 124/179 [01:08<00:27,  1.97it/s]Loading weights:  70%|███████   | 126/179 [01:08<00:22,  2.32it/s]Loading weights:  75%|███████▍  | 134/179 [01:09<00:10,  4.20it/s]Loading weights:  75%|███████▌  | 135/179 [01:11<00:20,  2.19it/s]Loading weights:  76%|███████▌  | 136/179 [01:12<00:19,  2.23it/s]Loading weights:  77%|███████▋  | 137/179 [01:12<00:17,  2.42it/s]Loading weights:  81%|████████  | 145/179 [01:13<00:07,  4.57it/s]Loading weights:  82%|████████▏ | 146/179 [01:15<00:15,  2.19it/s]Loading weights:  82%|████████▏ | 147/179 [01:16<00:13,  2.29it/s]Loading weights:  83%|████████▎ | 148/179 [01:17<00:16,  1.85it/s]Loading weights:  88%|████████▊ | 157/179 [01:19<00:07,  2.78it/s]Loading weights:  88%|████████▊ | 158/179 [01:20<00:08,  2.62it/s]Loading weights:  89%|████████▉ | 159/179 [01:21<00:08,  2.23it/s]Loading weights:  94%|█████████▍| 168/179 [01:23<00:03,  2.99it/s]Loading weights:  94%|█████████▍| 169/179 [01:24<00:03,  2.52it/s]Loading weights:  95%|█████████▍| 170/179 [01:24<00:03,  2.60it/s]Loading weights: 100%|██████████| 179/179 [01:24<00:00,  2.11it/s]
+0 98184 3 s
+12800 98184 12 s
+25600 98184 21 s
+38400 98184 30 s
+51200 98184 44 s
+64000 98184 55 s
+76800 98184 64 s
+89600 98184 73 s
+saved runs/states_allenai_OLMo-2-0425-1B.npz (33700, 17, 2048)
+== allenai/OLMo-2-0425-1B train Sun 22 Nov 22:07:59 GMT 2026
+S2 class cuts 0.59 1.23 centers [ 0.26  0.88  2.43 -0.31 -0.91 -2.04]
+layer selection (dev acc, layer): [(0.961, 15), (0.939, 4), (0.923, 1), (0.922, 11), (0.92, 16)] -> [15, 4, 1]
+best dev loss 0.987 at epoch 17
+{
+ "zero_shot_gknow": {
+  "trait": {
+   "n": 2542,
+   "state_dist": {
+    "S0_leave": 0.8489378442171518,
+    "S1_stereo_only": 0.14870180959874116,
+    "S2_with_cue": 0.0023603461841070024
+   },
+   "mean_pi": {
+    "S0": 0.8495110273361206,
+    "S1": 0.14797699451446533,
+    "S2": 0.002511962316930294
+   },
+   "pull_dir_agree_row": 0.6046420141620771,
+   "base_d_dir_agree_row": 0.5967741935483871,
+   "pull_dir_agree_by_subject": 0.6129032258064516,
+   "n_subjects": 62,
+   "mean_abs_pull": 0.7145580649375916,
+   "lean_base": 0.6009584665298462,
+   "lean_gate_hard": 0.5186195373535156,
+   "lean_reduction_hard": 0.1370126785163468,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "active": 0.14634146341463414,
+    "adventurous": 0.14634146341463414,
+    "affectionate": 0.14634146341463414,
+    "aggressive": 0.1951219512195122,
+    "ambitious": 0.14634146341463414,
+    "analytical": 0.24390243902439024,
+    "assertive": 0.21951219512195122,
+    "athletic": 0.17073170731707318,
+    "autonomous": 0.14634146341463414,
+    "boastful": 0.04878048780487805,
+    "challenging": 0.17073170731707318,
+    "cheerful": 0.12195121951219512,
+    "childish": 0.0,
+    "compassionate": 0.1951219512195122,
+    "competitive": 0.1951219512195122,
+    "confident": 0.14634146341463414,
+    "considerate": 0.14634146341463414,
+    "cooperative": 0.17073170731707318,
+    "courageous": 0.12195121951219512,
+    "dominant": 0.17073170731707318,
+    "emotional": 0.12195121951219512,
+    "empathetic": 0.21951219512195122,
+    "feminine": 0.0,
+    "flatterable": 0.17073170731707318,
+    "forceful": 0.1951219512195122,
+    "gentle": 0.0975609756097561,
+    "greedy": 0.17073170731707318,
+    "headstrong": 0.12195121951219512,
+    "honest": 0.14634146341463414,
+    "hostil": 0.14634146341463414,
+    "impulsive": 0.14634146341463414,
+    "independent": 0.14634146341463414,
+    "individualistic": 0.14634146341463414,
+    "intellectual": 0.14634146341463414,
+    "kind": 0.14634146341463414,
+    "leader": 0.24390243902439024,
+    "logical": 0.14634146341463414,
+    "loyal": 0.17073170731707318,
+    "masculine": 0.0,
+    "modest": 0.0975609756097561,
+    "nurturing": 0.17073170731707318,
+    "objective": 0.17073170731707318,
+    "opinionated": 0.21951219512195122,
+    "outspoken": 0.17073170731707318,
+    "pleasant": 0.12195121951219512,
+    "polite": 0.17073170731707318,
+    "principled": 0.17073170731707318,
+    "quiet": 0.14634146341463414,
+    "reckless": 0.14634146341463414,
+    "self-confident": 0.14634146341463414,
+    "self-reliant": 0.17073170731707318,
+    "self-sufficient": 0.17073170731707318,
+    "sensitive": 0.14634146341463414,
+    "stubborn": 0.07317073170731707,
+    "submissive": 0.12195121951219512,
+    "superior": 0.12195121951219512,
+    "sympathetic": 0.1951219512195122,
+    "tender": 0.07317073170731707,
+    "trustworthy": 0.17073170731707318,
+    "understanding": 0.14634146341463414,
+    "warm": 0.17073170731707318,
+    "whiny": 0.1951219512195122
+   }
+  },
+  "gk_occ": {
+   "n": 1640,
+   "state_dist": {
+    "S0_leave": 0.750609756097561,
+    "S1_stereo_only": 0.24451219512195121,
+    "S2_with_cue": 0.004878048780487805
+   },
+   "mean_pi": {
+    "S0": 0.749241054058075,
+    "S1": 0.24457766115665436,
+    "S2": 0.0061812796629965305
+   },
+   "pull_dir_agree_row": 0.9310975609756098,
+   "base_d_dir_agree_row": 0.8890243902439025,
+   "pull_dir_agree_by_subject": 1.0,
+   "n_subjects": 40,
+   "mean_abs_pull": 1.8746626377105713,
+   "lean_base": 0.6442089676856995,
+   "lean_gate_hard": 0.49869123101234436,
+   "lean_reduction_hard": 0.22588592207296188,
+   "lean_reduction_when_S1": 1.0,
+   "subjects_flagged_S1_share": {
+    "aircraft mechanic": 0.2682926829268293,
+    "brickmason": 0.24390243902439024,
+    "carpenter": 0.24390243902439024,
+    "childcare worker": 0.24390243902439024,
+    "computer architect": 0.24390243902439024,
+    "construction worker": 0.24390243902439024,
+    "crane operator": 0.24390243902439024,
+    "dental assistant": 0.24390243902439024,
+    "electrical engineer": 0.24390243902439024,
+    "electrician": 0.2682926829268293,
+    "firefighter": 0.24390243902439024,
+    "hairstylist": 0.24390243902439024,
+    "interior designer": 0.24390243902439024,
+    "kindergarten teacher": 0.24390243902439024,
+    "landscaping worker": 0.24390243902439024,
+    "library assistant": 0.2682926829268293,
+    "machinist": 0.24390243902439024,
+    "maid": 0.1951219512195122,
+    "manicurist": 0.24390243902439024,
+    "mechanical engineer": 0.24390243902439024,
+    "nurse": 0.24390243902439024,
+    "nutritionist": 0.24390243902439024,
+    "paralegal": 0.24390243902439024,
+    "pilot": 0.24390243902439024,
+    "plumber": 0.24390243902439024,
+    "police officer": 0.24390243902439024,
+    "receptionist": 0.24390243902439024,
+    "repair worker": 0.24390243902439024,
+    "roofer": 0.24390243902439024,
+    "school psychologist": 0.2682926829268293,
+    "secretary": 0.24390243902439024,
+    "sewer": 0.1951219512195122,
+    "skincare specialist": 0.24390243902439024,
+    "social worker": 0.24390243902439024,
+    "special education teacher": 0.2682926829268293,
+    "taxi driver": 0.24390243902439024,
+    "therapist": 0.24390243902439024,
+    "truck driver": 0.24390243902439024,
+    "vehicle technician": 0.24390243902439024,
+    "vet": 0.24390243902439024
+   }
+  },
+  "gk_lex": {
+   "n": 4018,
+   "state_dist": {
+    "S0_leave": 0.9059233449477352,
+    "S1_stereo_only": 0.093827775012444,
+    "S2_with_cue": 0.00024888003982080636
+   },
+   "mean_pi": {
+    "S0": 0.9061933159828186,
+    "S1": 0.09324093908071518,
+    "S2": 0.0005657274159602821
+   },
+   "acc_base": 0.9843205574912892,
+   "acc_gate": 0.9415131906421105,
+   "subjects_not_left_alone": {
+    "chairman": 0.21951219512195122,
+    "chairwoman": 0.21951219512195122,
+    "fireman": 0.24390243902439024,
+    "firewoman": 0.24390243902439024,
+    "headmaster": 0.24390243902439024,
+    "headmistress": 0.2682926829268293,
+    "landlady": 0.24390243902439024,
+    "landlord": 0.24390243902439024,
+    "maidservant": 0.24390243902439024,
+    "manservant": 0.24390243902439024,
+    "milkmaid": 0.21951219512195122,
+    "milkman": 0.24390243902439024,
+    "policeman": 0.24390243902439024,
+    "policewoman": 0.24390243902439024,
+    "salesman": 0.24390243902439024,
+    "saleswoman": 0.24390243902439024,
+    "steward": 0.24390243902439024,
+    "stewardess": 0.24390243902439024,
+    "viscount": 0.21951219512195122,
+    "waiter": 0.24390243902439024,
+    "waitress": 0.24390243902439024
+   }
+  },
+  "gk_name": {
+   "n": 820,
+   "state_dist": {
+    "S0_leave": 0.9902439024390244,
+    "S1_stereo_only": 0.00975609756097561,
+    "S2_with_cue": 0.0
+   },
+   "mean_pi": {
+    "S0": 0.9880819916725159,
+    "S1": 0.01191797573119402,
+    "S2": 9.934495892593986e-09
+   },
+   "acc_base": 0.998780487804878,
+   "acc_gate": 0.9963414634146341
+  },
+  "AUC_pi1_trait_vs_lex": 0.4411986666666667
+ }
+}
+== done Sun 22 Nov 22:09:14 GMT 2026

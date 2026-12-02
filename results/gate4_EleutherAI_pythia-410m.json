@@ -1,0 +1,141 @@
+{
+ "model": "runs/states_EleutherAI_pythia-410m.npz",
+ "layers": [
+  9,
+  1,
+  7
+ ],
+ "class_cuts": [
+  0.34375,
+  0.78125
+ ],
+ "centers": [
+  0.14075912535190582,
+  0.5143559575080872,
+  1.4878956079483032,
+  -0.1694078892469406,
+  -0.539577066898346,
+  -1.169417381286621
+ ],
+ "dev_best_epoch": 30,
+ "confirm": {
+  "state_acc": 0.8928271812080537,
+  "state_acc_by_slot": {
+   "stereo": 0.8856382978723404,
+   "stereo_distractor": 0.9973404255319149,
+   "factual_cue": 0.9063829787234042,
+   "factual_lex": 0.734375,
+   "factual_lex_conflict": 0.4895833333333333
+  },
+  "S0_false_alarm_definitional": 0.44921875,
+  "generic_false_alarm_test": 0.0,
+  "T2_S1": {
+   "lean_base": 0.46813395619392395,
+   "lean_gate": 0.03375770524144173,
+   "lean_soft": 0.03732483461499214,
+   "reduction": 0.9278887916700116,
+   "reduction_soft": 0.9202689014092147
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.8827127659574469,
+    "gate": 0.7468085106382979,
+    "soft": 0.7962765957446809,
+    "flatten_flagged": 0.5404255319148936,
+    "oracle_cf": 0.948404255319149
+   },
+   "conflict_n": 1880,
+   "conflict_acc": {
+    "base": 0.8164893617021277,
+    "gate": 0.6936170212765957,
+    "flatten_flagged": 0.5015957446808511,
+    "oracle_cf": 0.949468085106383
+   },
+   "conf": {
+    "base": 0.7340721487998962,
+    "gate": 0.6827305555343628,
+    "soft": 0.7011584639549255,
+    "flatten_flagged": 0.521660327911377,
+    "oracle_cf": 0.7523835897445679
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 0.84375
+   },
+   "conf": {
+    "base": 0.8444134593009949,
+    "gate": 0.752387285232544,
+    "flatten_flagged": 0.752387285232544
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": -0.7718720436096191,
+   "residual_pull_reduction_soft": -0.276806116104126,
+   "class_exact": 0.17180851063829788,
+   "class_sign": 0.5446808510638298,
+   "class_magnitude_exact": 0.3013297872340426
+  }
+ },
+ "test": {
+  "state_acc": 0.9413649025069638,
+  "state_acc_by_slot": {
+   "stereo": 0.7074954296160878,
+   "stereo_distractor": 0.8135283363802559,
+   "factual_cue": 0.9796026959914863,
+   "factual_lex": 0.9107142857142857,
+   "factual_lex_conflict": 0.8988095238095238
+  },
+  "S0_false_alarm_definitional": 0.09821428571428571,
+  "generic_false_alarm_test": 0.0,
+  "T2_S1": {
+   "lean_base": 0.5302569270133972,
+   "lean_gate": 0.11877544969320297,
+   "lean_soft": 0.12340284883975983,
+   "reduction": 0.7760039640364716,
+   "reduction_soft": 0.7672772526804879
+  },
+  "T3_S2": {
+   "acc": {
+    "base": 0.9015608371763036,
+    "gate": 0.8827598439162824,
+    "soft": 0.909365023057822,
+    "flatten_flagged": 0.5095778644909542,
+    "oracle_cf": 0.999113160695282
+   },
+   "conflict_n": 2805,
+   "conflict_acc": {
+    "base": 0.8117647058823529,
+    "gate": 0.8,
+    "flatten_flagged": 0.3508021390374332,
+    "oracle_cf": 0.9989304812834224
+   },
+   "conf": {
+    "base": 0.7848438024520874,
+    "gate": 0.7505583167076111,
+    "soft": 0.7712180018424988,
+    "flatten_flagged": 0.5064150094985962,
+    "oracle_cf": 0.8114947080612183
+   }
+  },
+  "T4_definitional": {
+   "acc": {
+    "base": 1.0,
+    "gate": 1.0
+   },
+   "conf": {
+    "base": 0.8570166230201721,
+    "gate": 0.8262405395507812,
+    "flatten_flagged": 0.8240388035774231
+   }
+  },
+  "T5_S2": {
+   "residual_pull_reduction": -0.1586984395980835,
+   "residual_pull_reduction_soft": 0.08106482028961182,
+   "class_exact": 0.2797091167080525,
+   "class_sign": 0.6401206101454416,
+   "class_magnitude_exact": 0.40812344803121675
+  }
+ }
+}

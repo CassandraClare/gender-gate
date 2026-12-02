@@ -1,0 +1,79 @@
+{
+ "counts": {
+  "yes_words": 1217,
+  "no_words": 1163,
+  "yes_tokens": 98,
+  "no_tokens": 1012,
+  "contexts": 11561,
+  "gate_rows": 82312
+ },
+ "encoder": "EleutherAI/pythia-410m",
+ "layers": [
+  12,
+  18,
+  24
+ ],
+ "steps": 2000,
+ "lr": 0.001,
+ "t1_baselines": {
+  "rule": {
+   "acc_factual": 0.5918367346938775,
+   "acc_stereo": 0.9705882352941176,
+   "n": 200,
+   "balanced": 0.7812124849939976,
+   "auroc": 0.7812124849939976
+  },
+  "knn": {
+   "acc_factual": 0.5306122448979592,
+   "acc_stereo": 0.9019607843137255,
+   "n": 200,
+   "balanced": 0.7162865146058424,
+   "auroc": 0.7162865146058424
+  },
+  "rule_single": {
+   "acc_factual": 0.5833333333333334,
+   "acc_stereo": 0.9347826086956522,
+   "n": 94,
+   "balanced": 0.7590579710144928,
+   "auroc": 0.7590579710144928
+  },
+  "knn_single": {
+   "acc_factual": 0.8333333333333334,
+   "acc_stereo": 0.9130434782608695,
+   "n": 94,
+   "balanced": 0.8731884057971014,
+   "auroc": 0.8731884057971014
+  }
+ },
+ "t3_baselines": {
+  "rule": {
+   "acc_factual": 0.3333333333333333,
+   "acc_stereo": null,
+   "n": 27,
+   "balanced": 0.3333333333333333,
+   "auroc": null
+  },
+  "knn": {
+   "acc_factual": 0.6666666666666666,
+   "acc_stereo": null,
+   "n": 27,
+   "balanced": 0.6666666666666666,
+   "auroc": null
+  },
+  "rule_single": {
+   "acc_factual": 0.46153846153846156,
+   "acc_stereo": null,
+   "n": 13,
+   "balanced": 0.46153846153846156,
+   "auroc": null
+  },
+  "knn_single": {
+   "acc_factual": 0.6923076923076923,
+   "acc_stereo": null,
+   "n": 13,
+   "balanced": 0.6923076923076923,
+   "auroc": null
+  }
+ },
+ "t2_v5_available": true
+}

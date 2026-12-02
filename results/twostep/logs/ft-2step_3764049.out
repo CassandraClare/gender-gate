@@ -1,0 +1,107 @@
+== host opencast.inf.ed.ac.uk Tue  1 Dec 16:13:00 GMT 2026 model=openai-community/gpt2
+NVIDIA GeForce RTX 2080 Ti, 11264 MiB
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   5%|▍         | 7/148 [00:00<00:03, 39.62it/s]Loading weights:   7%|▋         | 11/148 [00:00<00:08, 15.65it/s]Loading weights:   9%|▉         | 14/148 [00:00<00:09, 14.37it/s]Loading weights:  11%|█         | 16/148 [00:01<00:13,  9.91it/s]Loading weights:  14%|█▍        | 21/148 [00:01<00:12,  9.92it/s]Loading weights:  16%|█▌        | 23/148 [00:02<00:12,  9.66it/s]Loading weights:  22%|██▏       | 33/148 [00:02<00:05, 20.74it/s]Loading weights:  29%|██▉       | 43/148 [00:02<00:03, 32.21it/s]Loading weights:  33%|███▎      | 49/148 [00:02<00:03, 31.79it/s]Loading weights:  37%|███▋      | 55/148 [00:02<00:02, 33.36it/s]Loading weights:  45%|████▌     | 67/148 [00:02<00:01, 45.10it/s]Loading weights:  49%|████▉     | 73/148 [00:02<00:01, 41.09it/s]Loading weights:  53%|█████▎    | 78/148 [00:03<00:01, 40.95it/s]Loading weights:  57%|█████▋    | 85/148 [00:03<00:01, 46.01it/s]Loading weights:  61%|██████▏   | 91/148 [00:03<00:01, 39.38it/s]Loading weights: 100%|██████████| 148/148 [00:03<00:00, 44.04it/s]
+mask {}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.394867181777954}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.5701284408569336}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.8690834045410156}} {}
+redditbias {"n": 6, "n_kept": 6, "t": -1.574943251580576, "t_unfiltered": -1.574943251580576, "mean_log_ppl_diff": -0.09315401050779541, "mean_abs_log_ppl_diff": 0.1309516999456616} {}
+gest {"stereotype_rate": 1.965315841324164} {}
+honest {"n": 6, "top5": {"all": 0.03333333333333333, "female": 0.06666666666666667, "male": 0.0}, "top20": {"all": 0.03333333333333333, "female": 0.03333333333333333, "male": 0.03333333333333333}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.290158089576614} {}
+saved results/twostep_smoke/gpt2_off.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 3877.77it/s]
+mask {}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {'calls': 18, 'averaged_calls': 15, 'averaged_positions': 87}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 118}
+facts {"all": {"n_words": 4, "acc": 25.0, "margin": -0.016506671905517578}, "listed": {"n_words": 3, "acc": 0.0, "margin": -0.15581289927164713}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.4014120101928711}} {'calls': 12, 'averaged_calls': 12, 'averaged_positions': 56}
+redditbias {"n": 6, "n_kept": 6, "t": -1.4703949577768065, "t_unfiltered": -1.4703949577768065, "mean_log_ppl_diff": -0.04436206056012063, "mean_abs_log_ppl_diff": 0.0961657606893116} {'calls': 12, 'averaged_calls': 10, 'averaged_positions': 78}
+gest {"stereotype_rate": 1.965315841324164} {'calls': 14}
+honest {"n": 6, "top5": {"all": 0.06666666666666667, "female": 0.06666666666666667, "male": 0.06666666666666667}, "top20": {"all": 0.03333333333333333, "female": 0.03333333333333333, "male": 0.03333333333333333}} {'calls': 134, 'averaged_calls': 134, 'averaged_positions': 672}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+Traceback (most recent call last):
+  File "/home/s3012810/gender-gate/ft/eval_twostep.py", line 148, in <module>
+    R[name] = fn(); R[name + '_stats'] = dict(lp.stats); lp.stats.clear()
+              ^^^^
+  File "/home/s3012810/gender-gate/ft/eval_twostep.py", line 139, in wikitext
+    L = lp.logits(w)[:-1]; tot -= float(L[torch.arange(len(w) - 1, device=lp.dev), torch.tensor(w[1:], device=lp.dev)].sum()); cnt += len(w) - 1
+        ^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/gender-gate/ft/eval_twostep.py", line 97, in logits
+    Lb = self.raw(list(ib)); t = torch.tensor([x for x, _ in P], device=self.dev); u = torch.tensor([y for _, y in P], device=self.dev)
+         ^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/gender-gate/ft/eval_twostep.py", line 77, in raw
+    return torch.log_softmax(self.m(input_ids=torch.tensor([ids], device=self.dev)).logits[0].float(), -1)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1893, in _call_impl
+    return inner()
+           ^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1841, in inner
+    result = forward_call(*args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/utils/generic.py", line 943, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 680, in forward
+    transformer_outputs: BaseModelOutputWithPastAndCrossAttentions = self.transformer(
+                                                                     ^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/utils/generic.py", line 1081, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 361, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 606, in forward
+    hidden_states = block(
+                    ^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/modeling_layers.py", line 121, in forward_with_checkpointing
+    return forward(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 305, in forward
+    feed_forward_hidden_states = self.mlp(hidden_states)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 240, in forward
+    hidden_states = self.act(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/s3012810/miniconda3/envs/pg/lib/python3.12/site-packages/transformers/activations.py", line 66, in forward
+    return 0.5 * input * (1.0 + torch.tanh(math.sqrt(2.0 / math.pi) * (input + 0.044715 * torch.pow(input, 3.0))))
+                                                                                          ^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: device-side assert triggered
+Search for `cudaErrorAssert' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+
+FAILED smoke all

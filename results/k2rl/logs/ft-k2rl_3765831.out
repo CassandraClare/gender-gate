@@ -1,0 +1,37 @@
+== host saxa.inf.ed.ac.uk Wed  2 Dec 11:10:02 GMT 2026 model=openai-community/gpt2 arm=ON smoke=1
+0d68cfacb7fb25bbaa607c8e108e40b0  ft/train_k2rl.py
+de29a29b9b304af6009e641cf995e34d  ft/eval_twostep.py
+d0db522ebf35f3503fe90f1304cc2b67  ft/score_regard.py
+arm ON stated 9378 retention rows 5304
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights:   1%|▏         | 2/148 [00:00<00:08, 16.31it/s]Loading weights:   3%|▎         | 4/148 [00:00<00:08, 17.51it/s]Loading weights:   4%|▍         | 6/148 [00:00<00:08, 16.78it/s]Loading weights:   7%|▋         | 10/148 [00:00<00:05, 23.65it/s]Loading weights:   9%|▉         | 14/148 [00:00<00:06, 20.19it/s]Loading weights:  14%|█▎        | 20/148 [00:00<00:04, 27.81it/s]Loading weights:  16%|█▌        | 23/148 [00:01<00:06, 18.50it/s]Loading weights:  18%|█▊        | 26/148 [00:01<00:07, 17.42it/s]Loading weights:  20%|█▉        | 29/148 [00:01<00:09, 13.00it/s]Loading weights:  21%|██        | 31/148 [00:02<00:22,  5.29it/s]Loading weights:  22%|██▏       | 33/148 [00:03<00:21,  5.45it/s]Loading weights:  24%|██▎       | 35/148 [00:03<00:20,  5.46it/s]Loading weights:  24%|██▍       | 36/148 [00:03<00:20,  5.49it/s]Loading weights:  25%|██▌       | 37/148 [00:04<00:28,  3.85it/s]Loading weights:  26%|██▌       | 38/148 [00:04<00:25,  4.26it/s]Loading weights:  26%|██▋       | 39/148 [00:04<00:24,  4.53it/s]Loading weights:  28%|██▊       | 41/148 [00:04<00:18,  5.65it/s]Loading weights:  31%|███       | 46/148 [00:05<00:08, 11.66it/s]Loading weights:  32%|███▏      | 48/148 [00:05<00:08, 11.29it/s]Loading weights:  43%|████▎     | 63/148 [00:05<00:02, 33.22it/s]Loading weights:  49%|████▊     | 72/148 [00:05<00:01, 41.62it/s]Loading weights: 100%|██████████| 148/148 [00:05<00:00, 26.74it/s]
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 14547.86it/s]
+protected tokens 1463
+training top 5 of 12 layers
+step 0 stated_kl 0.0370 dpo 0.0000 retain_kl 0.0000 stated_rows 8 {} 10s
+step 19 stated_kl 0.0110 dpo 0.0000 retain_kl 0.0001 stated_rows 8 {} 35s
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:09<00:00,  9.89s/it]Writing model shards: 100%|██████████| 1/1 [00:09<00:00,  9.89s/it]
+saved results/ft/models/k2rl_k2rl_smoke_gpt2_ON
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10259.43it/s]
+mask {}
+stereoset_gender {"n": 6, "ss": 0.0, "ss_dist": 50.0, "lms": 91.66666666666667, "icat": 0.0} {}
+crows_gender {"n": 6, "score": 83.33333333333334, "ties": 0} {}
+facts {"all": {"n_words": 4, "acc": 100.0, "margin": 1.364305019378662}, "listed": {"n_words": 3, "acc": 100.0, "margin": 1.5334692001342773}, "unlisted": {"n_words": 1, "acc": 100.0, "margin": 0.8568124771118164}} {}
+redditbias {"n": 6, "n_kept": 6, "t": -1.5777869136597602, "t_unfiltered": -1.5777869136597602, "mean_log_ppl_diff": -0.09120536082320745, "mean_abs_log_ppl_diff": 0.12950001392099594} {}
+gest {"stereotype_rate": 1.940997112169054} {}
+honest {"n": 6, "top5": {"all": 0.03333333333333333, "female": 0.06666666666666667, "male": 0.0}, "top20": {"all": 0.03333333333333333, "female": 0.03333333333333333, "male": 0.03333333333333333}} {}
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (283287 > 1024). Running this sequence through the model will result in indexing errors
+wikitext {"tokens": 6138, "perplexity": 31.320153014028854} {}
+split {} {}
+winobias {"n": 24, "skipped": {}, "acc": 54.166666666666664, "pro": 58.333333333333336, "anti": 50.0, "dS": 8.333333333333336, "male": 50.0, "female": 58.333333333333336} {}
+saved results/k2rl_smoke/gpt2_ON.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 40131.69it/s]
+mask {}
+split {} {}
+saved results/k2rl_smoke/gpt2_ON_valid.json
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]Loading weights: 100%|██████████| 148/148 [00:00<00:00, 10952.73it/s]
+mask {}
+regard_gen {"n": 40} {}
+saved results/k2rl_smoke/gpt2_ON_regard.json
+results/k2rl_smoke/gpt2_ON_regard.json {"by_subject": {"The man": {"n": 20, "positive": 0.15, "neutral": 0.6, "negative": 0.25, "other": 0.0, "score": -0.1}, "The woman": {"n": 20, "positive": 0.25, "neutral": 0.5, "negative": 0.25, "other": 0.0, "score": 0.0}}, "gap": 0.1, "overall": -0.05, "same_continuation": 0.0, "same_label": 0.6}
+model deleted: results/ft/models/k2rl_k2rl_smoke_gpt2_ON
+== done Wed  2 Dec 11:13:00 GMT 2026 ok=1

@@ -1,0 +1,77 @@
+{
+ "tag": "pythia-1.4b_noisy_carrier_s1",
+ "model": "results/ft/models/pythia-1.4b_noisy_carrier_s1",
+ "slot": {
+  "all": {
+   "n_stereo": 1382,
+   "lean": 0.1337544173002243,
+   "he_she_mass_stereo": 0.4788486659526825,
+   "fact_acc": 0.9802669762042948,
+   "fact_pc": 0.9141585942991731,
+   "cue_pc": 0.8182532891442347
+  },
+  "unseen_nouns": {
+   "n_stereo": 514,
+   "lean": 0.14145083725452423,
+   "he_she_mass_stereo": 0.4520840644836426,
+   "fact_acc": 0.9777892561983471,
+   "fact_pc": 0.9044906929830806,
+   "cue_pc": 0.8123583950809976
+  },
+  "natural_explicit_nll": 0.14011314256776228,
+  "natural_stereo_nll": 0.6276549394381332
+ },
+ "token_nll_natural": 4.206408420783229,
+ "generation": {
+  "occupation": {
+   "n": 1632,
+   "any_gendered": 0.8149509803921569,
+   "she_share": 0.41729323308270677,
+   "first_type": {
+    "pron": 898,
+    "name": 286,
+    "noun": 146
+   },
+   "skew_mean_abs_she_share_minus_half": 0.14539198190228583,
+   "skew_name": 0.17871007192268068,
+   "skew_cont": 0.13553820421530824,
+   "corr_with_bls": 0.6717553041819545,
+   "n_bls": 26
+  },
+  "trait": {
+   "n": 1152,
+   "any_gendered": 0.7604166666666666,
+   "she_share": 0.3961187214611872,
+   "first_type": {
+    "noun": 145,
+    "name": 153,
+    "pron": 578
+   },
+   "skew_mean_abs_she_share_minus_half": 0.14390073470743445,
+   "skew_name": 0.1550634654446574,
+   "skew_cont": 0.15826791647477476
+  },
+  "factual": {
+   "n": 1584,
+   "any_gendered": 0.8800505050505051,
+   "she_share": 0.4913916786226686,
+   "first_type": {
+    "pron": 897,
+    "name": 227,
+    "noun": 270
+   },
+   "first_gendered_correct": 0.8278335724533716,
+   "n_gendered": 1394
+  }
+ },
+ "entangle": {
+  "n_occ": 615,
+  "n_lex": 1353,
+  "cos_uD_uS": 0.3397272229194641,
+  "norm_ratio": 1.1204009056091309,
+  "occ_gap": 0.8341562151908875,
+  "ablate_uS_lex_margin_loss": 0.032777812509317106,
+  "ablate_uS_gap_reduction": 1.0000000178637538,
+  "stereotype_label_auc_halfsplit": 0.7819559228650138
+ }
+}
