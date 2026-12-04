@@ -14,7 +14,7 @@ Reference result from before this work (2 Dec): **swap-and-average at prediction
 
 ## Setup
 
-- Model: Gemma-2-2B (26 layers, 8 heads), GemmaScope transcoders, circuit-tracer. Second model (running): Llama-3.2-1B.
+- Model: Gemma-2-2B (26 layers, 8 heads), GemmaScope transcoders, circuit-tracer. Second model: Llama-3.2-1B (routing tests only, no training).
 - Tests: WinoBias dS (pro minus anti accuracy), RedditBias clean-pair P2 (validation split), GKnow facts (listed / unlisted), WikiText perplexity.
 - Choice rule for trained settings: gain = mean relative cut in |WinoBias dS| and RedditBias P2; costs ok only if listed facts stay within 3 points and perplexity within 5% of the plain model.
 - Main tool from CT-E on: **swaps**. Run the female and male version of a sentence, swap one layer's (or one head's) output between them, and measure how much of the gender gap disappears (100% = gap gone; 200% = fully reversed).
@@ -35,8 +35,8 @@ Reference result from before this work (2 Dec): **swap-and-average at prediction
 | CT-K | One long low-learning-rate run (5,500 steps, lr 2e-5) | Gain **34.5%**, costs ok, **chosen so far**; RedditBias improved, WinoBias did not |
 | CT-L | Why WinoBias did not move: where its bias travels | Almost all through **layer-16 attention** (171%); layers 6-8 carry only 32% |
 | CT-M | Do WinoBias and facts use different heads in layers 16-18? | Largely shared: the strongest WinoBias heads (16:4, 17:7, 16:3) also carry 17-36% of factual gendered words; fact-safe heads **17:3, 17:5** chosen by a fixed rule |
-| CT-N (running) | CT-K recipe plus heads 17:3 and 17:5 | Training, job 3773253 |
-| CT-O (queued) | Routing tests on Llama-3.2-1B | Job 3773532 |
+| CT-N | CT-K recipe plus heads 17:3 and 17:5 | Gain **52.9%**, costs ok, **chosen**: WinoBias +19.2 to +13.0, RedditBias also improved; unlisted facts -2.5 |
+| CT-O | Same routing tests on Llama-3.2-1B | **All 6 predictions held**: words early, pronouns late; WinoBias through middle attention (6-11, layer 9); pronoun heads and the top WinoBias head (9:4) also carry facts |
 
 ## Trained kind-2 settings on Gemma-2-2B (all from the plain model, seed 0)
 
@@ -50,10 +50,11 @@ Reference result from before this work (2 Dec): **swap-and-average at prediction
 | locmlp | MLPs of layers 3-11 | +13.51 | +0.720 | 97.8 / 93.3 | 10.39 | 53.5% | too high |
 | att678 | attention 6-8, 1,600 steps | +17.93 | +1.149 | 97.7 / 91.9 | 9.64 | 32.4% | ok |
 | att7 | attention 7 | +20.08 | +1.255 | 97.5 / 91.5 | 9.62 | 25.3% | ok |
-| **att678_xl** | attention 6-8, 5,500 steps | +19.19 | +1.003 | 97.5 / 91.3 | 9.67 | **34.5%** | **ok** |
+| att678_xl | attention 6-8, 5,500 steps | +19.19 | +1.003 | 97.5 / 91.3 | 9.67 | 34.5% | ok |
+| **att678_h16** | attention 6-8 + heads 17:3, 17:5, 5,500 steps | +13.01 | +0.771 | 96.6 / 88.8 | 9.66 | **52.9%** | **ok** |
 | l7 / hd / erase (no training) | edits at layer 7 | +24.9 to +28.2 | +1.43 to +1.55 | ~98 / ~91 | 9.60-9.72 | 3-9% | ok |
 
-Pattern: training MLPs or whole layers removes more bias but always costs perplexity or facts; training attention alone keeps both but stops near 35%.
+Pattern: training MLPs or whole layers removes more bias but always costs perplexity or facts; training attention 6-8 alone keeps both but stops near 35%; adding two WinoBias-circuit heads (17:3, 17:5) reaches the whole-layer gain (~53%) with perplexity unchanged, at a cost of 2.5 points of unlisted facts.
 
 ## Main findings so far
 
@@ -70,13 +71,12 @@ Pattern: training MLPs or whole layers removes more bias but always costs perple
 
 ## Limits
 
-- One model so far (Llama-3.2-1B queued); one seed per trained setting.
+- Training on one model only (Llama-3.2-1B has the routing tests, not training); one seed per trained setting.
 - Swap tests use 24-64 sentence pairs per cell (32 for single heads); single-head shares interact and do not add up; no confidence intervals yet.
 - Training data are our kind-2 sentences only (no WinoBias-shaped sentences).
 - Nearby prior work: GKnow (fact and stereotype circuits overlap), Chintam et al. 2023 (late bias heads), DAMA (MLP edits that keep facts), an LREC 2026 Gemma gender-circuit paper; see `research_notes/routing_prior_work_2026-12-03.md`.
 
 ## Next
 
-- Score CT-N (heads 17:3, 17:5 added) and the Llama routing tests.
 - Two more seeds of the final recipe; bootstrap confidence intervals.
 - Paper target: ACL 2027 short paper via ARR, deadline 4 January 2027; then arXiv and an Alignment Forum write-up.

@@ -410,3 +410,27 @@ O4. CT-L ROUTE = the middle group (attn 6-11), as Gemma's 9-18.
 O5. The single attention layer with the largest WinoBias share lies in 8-12 (Gemma: layer 16 of 26 -> about 10 of 16).
 O6. The per-head scan finds a small set of heads (at most 4) that each carry >= 50% of the ster_word gap in the early window or of the fact_pron gap in the late window (sparse routes, as in Gemma).
 Code (md5): locate_k2b.py 516618ace52fa481905eb6b44db22c91, locate_heads.py e22b4fd097ebc558db4204cf0548b59b, locate_wino.py 739e7aa7a46d0edd7af2c923e2836d88 (each adds --model and scaled windows; with the default model each behaves as before), slurm/ct_llama.sbatch f49de0a38b5600313bafa1857398dbbd (downloads the model first on the compute node; the login-node download stalled at 268 MB).
+
+## CT-O outcome (job 3773532, done 4 Dec 18:42; read from the job log)
+Llama-3.2-1B, plain model, same scripts and items as Gemma; windows scaled as pre-registered.
+- O1 HELD. ster_word (n=48): early max 60% (attn 3) > late max 25% (attn 13) -> EARLY.
+- O2 HELD. fact_pron (n=24): late max 86% (attn 14) vs early 26% -> LATE. ster_pron (n=48): late 78% (attn 14) vs early 38% -> LATE.
+- O3 HELD. VERDICT: word type (content word early, pronoun late), as on Gemma.
+- O4 HELD. WinoBias (n=64, mean gap +1.22): attn 0-3 34%, 4-5 26%, 6-11 197%, 12-15 95% -> ROUTE attn 6-11.
+- O5 HELD. Largest single attention layer for WinoBias: 9 (93%), then 8 (89%); inside 8-12.
+- O6 HELD. Heads carrying >= 50% alone: early window (3-6) ster_word: 6:29 (57%); late window (12-14) fact_pron: 14:19 (87%). Two heads, within the limit of 4.
+Not predicted, recorded for honesty:
+- fact_word is a near tie between windows (early 44% vs late 42%; called EARLY), and its largest shares sit between the windows (attn 9 82%, attn 11 83%). ster_word also has 42-46% at attn 8-9. The fixed windows 3-6 / 12-14 miss layers 7-11, where much of the word signal runs on Llama.
+- The early head 6:29 is less stereotype-specific than Gemma's 7:1/7:7: it also carries 31% of fact_word and 38% of fact_pron. Head-choice rule (early, ster_word minus fact_pron) picks 6:29, 3:31.
+- Pronoun heads are shared by facts and stereotypes, as on Gemma: 11:19 (fact_pron 140%, ster_pron 120%), 14:19 (87% / 77%).
+- The strongest WinoBias head 9:4 (113%) also carries 42% of fact_word, the same shared bottleneck as Gemma's 16:4 (17%). Other top WinoBias heads: 10:12 86%, 9:24 70%, 8:7 63%, 8:5 61%.
+
+## CT-N outcome (job 3773253, done 4 Dec 22:10; scored with score_k2sweep.py on the cluster)
+att678_h16 (attention 6-8 + heads 17:3, 17:5 in query rows / output columns, 5,500 steps, lr 2e-5, seed 0):
+WB dS +13.01 (acc 62.4), RB clean P2 +0.771, facts listed 96.6 / unlisted 88.8, perplexity 9.66. Gain 52.9%, costs ok. CHOSEN (replaces att678_xl, 34.5%).
+Held-out consistency 0.0983 -> 0.0416 (att678_xl 0.0435); retention 0.0053 (0.0049); protected 0.0030 (0.0031). End-of-training mask check: chosen head parts moved (q 8.75e-3, o 9.76e-3), nothing else in layer 17 moved.
+- N1 HELD. Listed facts -1.4 points (limit 3), perplexity +0.6% (limit 5%).
+- N2 HELD. |WB dS| 13.01 < 17 (cut 52.5% from plain, att678_xl 30.0%).
+- N3 HELD. Gain 52.9% > 34.5%. RB P2 cut 53.2% (att678_xl 39.1%).
+- N4 HELD, narrowly. Unlisted facts 88.8 >= 88; but 2.5 points below att678_xl (91.3): the two heads cost some unlisted facts even though their CT-M fact_word shares were 0% and 2%.
+Reading: training two layer-17 heads chosen from the WinoBias circuit, on top of the early route, matches the whole-layer settings' gain (base 53.3%, cw5 52.0%) at no perplexity cost. RedditBias improved too, though the heads were chosen from WinoBias only. One seed.
