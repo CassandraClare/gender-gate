@@ -6,3 +6,6 @@ __pycache__/
 /gate_EleutherAI_pythia-1.4b.json
 /gate_EleutherAI_pythia-410m.json
 /gate_allenai_OLMo-2-0425-1B.json
+
+# install lines for the cluster (base64 copies of files already in the repo)
+circuits/paste_*.sh

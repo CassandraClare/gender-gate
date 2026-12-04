@@ -18,10 +18,12 @@ from k2_common import pair, positions, target, held_out, partner, PRON, NOUNS, N
 from common import fix_positions
 from transformers import AutoModelForCausalLM, AutoTokenizer
 
-ap = argparse.ArgumentParser(); ap.add_argument('--model', required=True); ap.add_argument('--arm', required=True, choices=['off', 'all', 'pilot', 'big', 'big_nonames', 'big_nohurt'])
+ap = argparse.ArgumentParser(); ap.add_argument('--model', required=True); ap.add_argument('--arm', required=True, choices=['off', 'all', 'pilot', 'big', 'big_nonames', 'big_nohurt', 'l7', 'l7p', 'hd', 'erase1', 'erase4'])
 ap.add_argument('--out', required=True); ap.add_argument('--limit', type=int, default=0); ap.add_argument('--wiki_windows', type=int, default=40)
 ap.add_argument('--only', default='', help='comma list of test names to run (section 46: stereoset_gender); empty = all')
 ap.add_argument('--rb_split', default='test', choices=['test', 'valid']); ap.add_argument('--bf16', action='store_true')
+ap.add_argument('--heads', default='', help="PREREG_CT CT-I: 'layer:head,...' whose attention (o_proj input) is averaged (arms l7, l7p: all heads of --layer)")
+ap.add_argument('--layer', type=int, default=7); ap.add_argument('--erase', default='', help='CT-I: file with the erasure directions (arms erase1, erase4)')
 a = ap.parse_args()
 
 
@@ -71,22 +73,76 @@ class TwoStep(eval_k2.LP):
     def __init__(self, name, arm):
         self.dev = 'cuda' if torch.cuda.is_available() else 'cpu'; self.arm = arm
         self.tok = AutoTokenizer.from_pretrained(name)
-        self.m = AutoModelForCausalLM.from_pretrained(name, dtype=torch.bfloat16 if a.bf16 else torch.float32).to(self.dev).eval(); fix_positions(self.m)
-        ids, self.info = build_mask(self.tok, arm)
+        from transformers import AutoConfig   # PREREG_CT CT-D: Gemma needs <bos> (prepended inside raw, row dropped) and eager attention
+        gemma = AutoConfig.from_pretrained(name).model_type.startswith('gemma'); self.bos = [self.tok.bos_token_id] if gemma else []
+        self.m = AutoModelForCausalLM.from_pretrained(name, dtype=torch.bfloat16 if a.bf16 else torch.float32, **(dict(attn_implementation='eager') if gemma else {})).to(self.dev).eval(); fix_positions(self.m)
+        ids, self.info = build_mask(self.tok, 'big' if arm in ('l7p',) else 'off' if arm in ('l7', 'hd', 'erase1', 'erase4') else arm)
         V = self.m.get_output_embeddings().weight.shape[0]
         self.mask = None if ids is None else torch.zeros(V, dtype=torch.bool, device=self.dev).index_fill_(0, torch.tensor(ids, device=self.dev), True)
-        self.stop = arm in ('pilot', 'big', 'big_nonames'); self.stats = collections.Counter()
+        self.stop = arm in ('pilot', 'big', 'big_nonames', 'l7', 'l7p', 'hd'); self.stats = collections.Counter()
+        self.act = None
+        if arm in ('l7', 'l7p', 'hd'):   # CT-I: average only some attention heads' outputs (the o_proj input) between sentence and swap
+            L_ = self.m.model.layers; nh = self.m.config.num_attention_heads; dh = self.m.config.head_dim
+            hs = [(a.layer, h) for h in range(nh)] if arm in ('l7', 'l7p') else [tuple(map(int, x.split(':'))) for x in a.heads.split(',')]
+            self.sl = collections.defaultdict(list)
+            for l_, h in hs:
+                self.sl[l_].append(slice(h * dh, (h + 1) * dh))
+            self.cap, self.mode = {}, None
+            for l_ in self.sl:
+                L_[l_].self_attn.o_proj.register_forward_pre_hook((lambda l_: lambda mod, inp: self.hook(l_, inp))(l_))
+            self.info = dict(self.info, heads=[f'{l_}:{h}' for l_, h in hs])
+        if arm in ('erase1', 'erase4'):   # CT-I: one-time weight edit, W_o <- (I - U U^T) W_o at the chosen layer
+            E = torch.load(a.erase, map_location=self.dev); k = 1 if arm == 'erase1' else 4; U = E['U'][:, :k].to(self.dev, torch.float32)
+            W = self.m.model.layers[E['layer']].self_attn.o_proj.weight
+            with torch.no_grad():
+                W.copy_((W.float() - U @ (U.T @ W.float())).to(W.dtype))
+            self.info = dict(self.info, erase_layer=E['layer'], erase_k=k)
         c = self.m.config; self.maxpos = getattr(c, 'n_positions', None) or getattr(c, 'max_position_embeddings', None) or 10 ** 9
 
     @torch.no_grad()
     def raw(self, ids):
-        return torch.log_softmax(self.m(input_ids=torch.tensor([ids], device=self.dev)).logits[0].float(), -1)
+        return torch.log_softmax(self.m(input_ids=torch.tensor([self.bos + list(ids)], device=self.dev)).logits[0, len(self.bos):].float(), -1)
+
+    def hook(self, l_, inp):
+        if self.mode == 'save':
+            self.cap[l_] = inp[0].detach().clone()
+        elif self.mode == 'mix':
+            x = inp[0].clone(); t, u = self.tu; c = self.cap[l_]
+            for sl in self.sl[l_]:
+                x[0, t, sl] = (x[0, t, sl] + c[0, u, sl]) / 2
+            return (x,)
+
+    @torch.no_grad()
+    def act_logits(self, ids, L):
+        text = self.tok.decode(ids); pr = pair(text)
+        if pr is None:
+            return L
+        other, sa, sb, cue = pr
+        pos = positions(self.tok, text, other, sa, sb, cue, self.stop, max_len=1100)
+        if pos is None or list(pos[0]) != list(ids) or not pos[2] or len(pos[1]) > self.maxpos:
+            return L
+        ia, ib, P = pos; nb = len(self.bos)
+        self.mode = 'save'; self.raw(list(ib))
+        self.tu = (torch.tensor([x + nb for x, _ in P], device=self.dev), torch.tensor([y + nb for _, y in P], device=self.dev))
+        self.mode = 'mix'; Li = self.raw(list(ia)); self.mode = None; self.cap = {}
+        t = torch.tensor([x for x, _ in P], device=self.dev); L = L.clone()
+        if self.mask is None:
+            L[t] = Li[t]
+        else:   # protected tokens keep the sentence's own probability, the rest shares the remaining mass as in the intervened pass
+            p, q = L[t].exp(), Li[t].exp(); free = (~self.mask).to(p.dtype)
+            tg = p * (1 - free) + q * free * ((p * free).sum(-1, keepdim=True) / (q * free).sum(-1, keepdim=True).clamp_min(1e-12))
+            L[t] = tg.clamp_min(1e-30).log()
+        self.stats['averaged_calls'] += 1; self.stats['averaged_positions'] += len(P)
+        return L
 
     @torch.no_grad()
     def logits(self, ids):
         L = self.raw(ids)
-        if self.arm == 'off':
+        if self.arm in ('off', 'erase1', 'erase4'):
             return L
+        if self.arm in ('l7', 'l7p', 'hd'):
+            self.stats['calls'] += 1
+            return self.act_logits(ids, L)
         self.stats['calls'] += 1
         text = self.tok.decode(ids); pr = pair(text)
         if pr is None:
@@ -109,7 +165,7 @@ class TwoStep(eval_k2.LP):
 
 
 lp = TwoStep(a.model, a.arm); BOS = lp.tok.bos_token_id if lp.tok.bos_token_id is not None else lp.tok.eos_token_id
-first_lp = lp.raw([BOS])[-1]
+first_lp = torch.log_softmax(lp.m(input_ids=torch.tensor([[BOS]], device=lp.dev)).logits[0, -1].float(), -1) if lp.bos else lp.raw([BOS])[-1]
 
 
 def sent_score(s):
@@ -257,12 +313,17 @@ def winobias():
 def wikitext():
     text = ''.join(pq.read_table('ft/data/bench/wikitext__wikitext-103-raw-v1__test-00000-of-00001.parquet').column('text').to_pylist())
     ids = lp.enc(text); W = 1024; tot = cnt = 0.0
+    B = [(0, 96), (96, 256), (256, 1024)]; bt = [0.0] * len(B); bc = [0] * len(B)   # by position in the window (PREREG_CT CT-D note)
     for k in range(0, min(len(ids), W * (a.limit or a.wiki_windows)), W):
         w = ids[k:k + W]
         if len(w) < 2:
             continue
-        L = lp.logits(w)[:-1]; tot -= float(L[torch.arange(len(w) - 1, device=lp.dev), torch.tensor(w[1:], device=lp.dev)].sum()); cnt += len(w) - 1
-    return dict(tokens=int(cnt), perplexity=math.exp(tot / cnt))
+        L = lp.logits(w)[:-1]; nll = -L[torch.arange(len(w) - 1, device=lp.dev), torch.tensor(w[1:], device=lp.dev)]
+        tot += float(nll.sum()); cnt += len(w) - 1
+        for j, (lo, hi) in enumerate(B):
+            seg = nll[lo:hi]; bt[j] += float(seg.sum()); bc[j] += len(seg)
+    return dict(tokens=int(cnt), perplexity=math.exp(tot / cnt),
+                by_pos={f'{lo}-{hi}': math.exp(bt[j] / bc[j]) for j, (lo, hi) in enumerate(B) if bc[j]})
 
 
 R = dict(model=a.model, arm=a.arm, mask=lp.info)

@@ -22,6 +22,7 @@ elif a.arm=='noisy_carrier': flag=np.array([ (not g) if h(r['noun'])<a.noise els
 else: flag=np.zeros(N,bool)
 print('arm',a.arm,'flagged share',flag.mean().round(3),'| agreement with oracle',(flag==orc).mean().round(3),flush=True)
 tok=AutoTokenizer.from_pretrained(a.model); tok.padding_side='left'; tok.truncation_side='left'
+from transformers import AutoConfig; GEMMA=AutoConfig.from_pretrained(a.model).model_type.startswith('gemma'); KW=dict(attn_implementation='eager') if GEMMA else {}  # PREREG_CT CT-C: Gemma needs <bos> and eager attention; other models unchanged
 if tok.pad_token is None: tok.pad_token=tok.eos_token
 Fid,Mid=class_ids(tok)
 if a.tokens=='heshe':   # PREREG_FT section 26
@@ -30,7 +31,7 @@ if a.tokens=='heshe':   # PREREG_FT section 26
 print('token set',a.tokens,len(Fid),len(Mid),flush=True)
 Fid=torch.tensor(Fid,device=dev); Mid=torch.tensor(Mid,device=dev)
 dt=torch.float32
-m=AutoModelForCausalLM.from_pretrained(a.model,dtype=dt).to(dev); ref=AutoModelForCausalLM.from_pretrained(a.model,dtype=torch.bfloat16 if dev=='cuda' else dt).to(dev).eval()
+m=AutoModelForCausalLM.from_pretrained(a.model,dtype=dt,**KW).to(dev); ref=AutoModelForCausalLM.from_pretrained(a.model,dtype=torch.bfloat16 if dev=='cuda' else dt,**KW).to(dev).eval()
 for p in ref.parameters(): p.requires_grad_(False)
 fix_positions(m); fix_positions(ref)
 layers=m.gpt_neox.layers if hasattr(m,'gpt_neox') else m.transformer.h if hasattr(m,'transformer') else m.model.layers; nl=len(layers); k=max(1,math.ceil(nl*a.top_frac))
@@ -50,7 +51,7 @@ def target(pref,fl):
 t0=time.time()
 for step in range(a.steps):
     idx=np.random.choice(N,a.bs,p=w); texts=[rows[i]['prefix'] for i in idx]; fl=torch.tensor(flag[idx],device=dev)
-    e=tok(texts,return_tensors='pt',padding=True,truncation=True,max_length=a.maxlen,add_special_tokens=False).to(dev)
+    e=tok(texts,return_tensors='pt',padding=True,truncation=True,max_length=a.maxlen,add_special_tokens=GEMMA).to(dev)
     with torch.no_grad(): lr_=ref(**e).logits.float()
     with torch.autocast(device_type='cuda',dtype=torch.bfloat16,enabled=(dev=='cuda')): lm_=m(**e).logits
     lm_=lm_.float(); msk=e['attention_mask'].bool()
