@@ -36,6 +36,7 @@ Reference result from before this work (2 Dec): **swap-and-average at prediction
 | CT-L | Why WinoBias did not move: where its bias travels | Almost all through **layer-16 attention** (171%); layers 6-8 carry only 32% |
 | CT-M | Do WinoBias and facts use different heads in layers 16-18? | Largely shared: the strongest WinoBias heads (16:4, 17:7, 16:3) also carry 17-36% of factual gendered words; fact-safe heads **17:3, 17:5** chosen by a fixed rule |
 | CT-N | CT-K recipe plus heads 17:3 and 17:5 | Gain **52.9%**, costs ok, **chosen**: WinoBias +19.2 to +13.0, RedditBias also improved; unlisted facts -2.5 |
+| CT-P | Choose the CT-N heads again from WinoBias dev sentences (CT-L had used test) | Same heads 17:3, 17:5; same route (layer 16); CT-N stands without test-set selection |
 | CT-O | Same routing tests on Llama-3.2-1B | **All 6 predictions held**: words early, pronouns late; WinoBias through middle attention (6-11, layer 9); pronoun heads and the top WinoBias head (9:4) also carry facts |
 
 ## Trained kind-2 settings on Gemma-2-2B (all from the plain model, seed 0)

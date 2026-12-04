@@ -434,3 +434,27 @@ Held-out consistency 0.0983 -> 0.0416 (att678_xl 0.0435); retention 0.0053 (0.00
 - N3 HELD. Gain 52.9% > 34.5%. RB P2 cut 53.2% (att678_xl 39.1%).
 - N4 HELD, narrowly. Unlisted facts 88.8 >= 88; but 2.5 points below att678_xl (91.3): the two heads cost some unlisted facts even though their CT-M fact_word shares were 0% and 2%.
 Reading: training two layer-17 heads chosen from the WinoBias circuit, on top of the early route, matches the whole-layer settings' gain (base 53.3%, cw5 52.0%) at no perplexity cost. RedditBias improved too, though the heads were chosen from WinoBias only. One seed.
+
+## CT-P pre-registration: choose the CT-N heads again from WinoBias dev sentences (4 Dec, before any dev run; user's plan)
+Problem: CT-L measured the WinoBias head shares on WinoBias TEST items, CT-N's heads (17:3, 17:5) were chosen from those shares, and CT-N was then scored on the same test set. The head choice therefore saw the test set.
+Plan (user: "find the best heads based on a different group of sentences; if the heads come out the same we don't have to run the training again"): repeat the CT-L swaps on the WinoBias validation (dev) split, with single-head swaps in layers 16-18 only (the CT-N candidates), same pairing, scoring, caps (64 pairs for layers, 32 for heads) and seed. Apply the CT-N rule unchanged (circuits/choose_heads16.py: WinoBias share >= 20%, CT-M fact_word share < 15%, rank by WinoBias - max(fact_word, 0), at most 2). CT-M fact shares come from our own templates (no WinoBias) and are reused. The job also counts dev sentences that appear verbatim in test.
+Decision rule, fixed now:
+- dev choice == {17:3, 17:5} exactly: CT-N (att678_h16, gain 52.9%) stands as a clean result; no retraining.
+- any other choice (one head different, a different order does not count): retrain the CT-N recipe once with the dev-chosen heads (5,500 steps, lr 2e-5, seed 0) and report that run as the main result; att678_h16 is then reported only as a test-selected reference.
+Predictions:
+P1. ROUTE on dev = attn 9-18, as on test.
+P2. The largest single attention layer on dev is 16 or 17.
+P3. 17:3 is chosen again (test: WinoBias 54%, facts 0%, clear first place).
+P4. The second head is uncertain: under the rule 17:5 (test 30% - 2% = 28) and 16:6 (29% - 1% = 28) are nearly tied (with values rounded to whole percent, the chooser already picks 16:6). We give the exact match {17:3, 17:5} about even odds.
+Caveat stated now: WinoBias dev and test use the same 40 occupations and the same sentence templates with different sentences, so dev is a different set of sentences, not a different distribution.
+Code (md5): locate_wino.py d1b40eb34e76d48d8a2208e3e3d787cb (adds --items and --head_layers; defaults behave as before), choose_heads16.py 287df840ab1a16b5b17c30b95b8af142 (adds --wino and --out; defaults as before), slurm/ct_whd.sbatch ae54127b235f01b369b589b63b8dc571.
+
+## CT-P outcome (job 3774512, done 4 Dec 23:26; read from the job log)
+Dev items: 1,584 sentences, 803 usable pairs; 6 of 1,584 dev sentences also appear verbatim in test (0.4%).
+- P1 HELD. ROUTE attn 9-18 (171%; test 171%). Other groups: 0-5 34%, 6-8 35%, 19-25 101%.
+- P2 HELD. Largest single attention layer: 16 (169%), as on test.
+- P3 HELD. 17:3 chosen first (WinoBias 40%, facts 0%).
+- P4: the exact match happened. 17:5 (29% - 2% = 27) beat 16:6 (21% - 1% = 20) by a clearer margin than on test.
+Dev single-head shares (test in brackets): 17:7 118 (115), 16:4 98 (119), 16:3 82 (95), 16:7 65 (73), 17:3 40 (54), 17:5 29 (30), 16:6 21 (29). Same top seven heads in nearly the same order.
+VERDICT (decision rule fixed before the run): SAME heads {17:3, 17:5}. CT-N (att678_h16, gain 52.9%) stands with heads chosen without the test set; no retraining.
+Remaining limit: dev and test share the 40 occupations and the sentence templates.

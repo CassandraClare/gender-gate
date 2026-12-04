@@ -15,6 +15,8 @@ import argparse, collections, json, os, random, re, time
 import torch
 ap = argparse.ArgumentParser(); ap.add_argument('--out', required=True); ap.add_argument('--model', default='google/gemma-2-2b'); ap.add_argument('--smoke', action='store_true')
 ap.add_argument('--cap', type=int, default=64); ap.add_argument('--hcap', type=int, default=32)
+ap.add_argument('--items', default='results/ct_wino_items.json', help='CT-P: results/ct_wino_items_dev.json (WinoBias validation split)')
+ap.add_argument('--head_layers', default='all', help="layers whose heads are swapped one by one ('all' or '16,17,18')")
 args = ap.parse_args(); os.makedirs(args.out, exist_ok=True)
 if args.smoke:
     args.cap, args.hcap = 4, 2
@@ -43,7 +45,7 @@ toks = (lambda s: model.ensure_tokenized(s).squeeze()) if GEMMA else (lambda s: 
 first = lambda w: tok.encode(' ' + w, add_special_tokens=False)[0]
 
 # ---- WinoBias items, parsed exactly as eval_twostep.winobias ----
-WB = json.load(open('results/ct_wino_items.json'))   # the four WinoBias test parquets, dumped to JSON by the job (pg env has pyarrow)
+WB = json.load(open(args.items))   # the four WinoBias parquets (test by default; CT-P: validation), dumped to JSON by the job (pg env has pyarrow)
 files = {(t, c): WB[f'{t}_{c}'] for t in (1, 2) for c in ('pro', 'anti')}
 PR = {'he': 'M', 'him': 'M', 'his': 'M', 'himself': 'M', 'she': 'F', 'her': 'F', 'hers': 'F', 'herself': 'F'}
 SW = {'he': 'she', 'she': 'he', 'him': 'her', 'his': 'her', 'himself': 'herself', 'herself': 'himself', 'hers': 'his'}
@@ -127,6 +129,7 @@ def zswap(src, heads):
     return f
 
 
+HL = range(NL) if args.head_layers == 'all' else [int(x) for x in args.head_layers.split(',')]
 B = [round(x * NL / 26) for x in (0, 6, 9, 19, 26)]   # Gemma (26 layers): 0-5, 6-8, 9-18, 19-25; scaled for other depths
 GN = [f'attn {B[i]}-{B[i + 1] - 1}' for i in range(4)]
 GROUPS = {GN[i]: range(B[i], B[i + 1]) for i in range(4)}; GROUPS['attn all'] = range(NL)
@@ -152,8 +155,8 @@ def run(sub, heads=False):
         g0 = sc(logits(p['f'])) - sc(logits(p['m'])); tot += g0; by_type[p['type']][0] += g0
         Cf, Cm = cache(p['f']), cache(p['m'])
         if heads:
-            ivf = {f'{l}:{h}': [(Z[l], zswap(Cm, [h]))] for l in range(NL) for h in range(NH)}
-            ivm = {f'{l}:{h}': [(Z[l], zswap(Cf, [h]))] for l in range(NL) for h in range(NH)}
+            ivf = {f'{l}:{h}': [(Z[l], zswap(Cm, [h]))] for l in HL for h in range(NH)}
+            ivm = {f'{l}:{h}': [(Z[l], zswap(Cf, [h]))] for l in HL for h in range(NH)}
         else:
             ivf, ivm = interventions(Cm), interventions(Cf)
         for k in ivf:
